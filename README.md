@@ -7,7 +7,7 @@ on your device. There is no build server.
 [cppgm](https://github.com/vishvananda/cppgm) is a C++ compiler designed
 for fast compilation. The starting cppgm compiler is a self-compiled WebAssembly
 build. This repository contains the site, workers and static hosting tools.
-The compiler profile uses the official cppgm v0.13.10 export.
+The compiler profile uses the official cppgm v0.13.11 export.
 
 Choose a project and a workflow:
 
@@ -119,6 +119,11 @@ It caches them in `.cache/` and writes the site to `dist/`.
 Serve `dist/` with the cross-origin isolation headers in `config/_headers`.
 These allow workers to share immutable inputs. Without isolation, each build
 uses one worker. The comparison still runs both compilers in separate workers.
+
+Run `node tests/llvm_worker_test.mjs http://127.0.0.1:8080/` with the URL
+of the served site to check LLVM's WebAssembly instruction encoder. The test
+compiles it first in a new Chromium worker and compares the object with the
+manifest. Earlier jobs in the same worker can mask a stack overflow.
 
 The **Real Safari** Actions workflow runs the published site in Apple Safari on
 a macOS runner. It checks both compilers, playback and the complete self-build.

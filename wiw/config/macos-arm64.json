@@ -1,7 +1,7 @@
 {
-  "version": "v0.13.10",
-  "revision": "4c83c8436fad08d87e00bebb36a32d46545c559e",
-  "sha256": "257c046eb0a06de81c065e25b5de96be67c6d51502c517bea6bc0bbe5cbf73f5",
-  "archive_url": "https://github.com/vishvananda/cppgm/releases/download/v0.13.10/cppgm-v0.13.10-wasm32-wasip1.tar.gz",
-  "archive_sha256": "63f75b04c4340e8f737a9855b37aaba7ed3697ea13489717de9e992306a3c483"
+  "version": "v0.13.11",
+  "revision": "583c3b54b95852ea6de8812b1a04b965568d1548",
+  "sha256": "aa850c7e7391f6e4679527bd9765aaf4a4e928682804def100d9a6a870dc848b",
+  "archive_url": "https://github.com/vishvananda/cppgm/releases/download/v0.13.11/cppgm-v0.13.11-wasm32-wasip1.tar.gz",
+  "archive_sha256": "d8d5a7957445c4a3614d8950651f691aed17d1550afc1f6568d55e9177a43b80"
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "url": "https://f93e3626.cpp-inception.pages.dev/clang-seed",
+  "url": "https://e5d0962f.cpp-inception.pages.dev/clang-seed",
   "files": [
     {
       "path": "LICENSE",
@@ -95,12 +95,12 @@
     {
       "path": "manifest.json",
       "size": 3657,
-      "sha256": "46ed96260c8dc41c35c53da7fd0b4c8762bfd38ce456d3815848c352f7f712b7"
+      "sha256": "0fdb446ec04edc4f203a50f39a74c5cbdecb41361f7bd55323b359250ccaeb13"
     },
     {
       "path": "manifest.sha256",
       "size": 65,
-      "sha256": "3e80c468797749f4d6996d1f3e111edd092c94be9d97107fb728011469a4829b"
+      "sha256": "cdcd53a56f538c385e175551da6fc3f8b2dee8b17e41b20cf31bce55bffbfc62"
     }
   ]
 }

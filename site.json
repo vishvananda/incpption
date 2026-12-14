@@ -4,9 +4,9 @@
   "domain": "incpption.com",
   "description": "Meet cppgm, a C++ compiler built to be fast. Fast enough to compile in your browser at 4× the speed of Clang.",
   "compiler_release": {
-    "version": "v0.13.10",
-    "revision": "4c83c8436fad08d87e00bebb36a32d46545c559e",
-    "url": "https://github.com/vishvananda/cppgm/releases/tag/v0.13.10"
+    "version": "v0.13.11",
+    "revision": "583c3b54b95852ea6de8812b1a04b965568d1548",
+    "url": "https://github.com/vishvananda/cppgm/releases/tag/v0.13.11"
   },
   "cloudflare_project": "cpp-inception",
   "artifact_lock": "config/artifact-lock.json",
