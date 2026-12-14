@@ -27,7 +27,7 @@ npm run stage -- --incpption "$INCPPTION_SITE" --alpine "$ALPINE_GUEST" \
 npm start
 ```
 
-Open [http://127.0.0.1:8327/](http://127.0.0.1:8327/). The staging command prepares `dist/`, compresses the compiler, and links to the large SDK and project assets. Build input files stay outside Git. The examples use their qualified cppgm v0.9.6 compiler to reproduce the original objects and executable hashes.
+Open [http://127.0.0.1:8327/](http://127.0.0.1:8327/). The staging command prepares `dist/`, compresses the compiler, and links to the large SDK and project assets. Build input files stay outside Git. The examples use the qualified cppgm release from the incpption site to reproduce their object and executable hashes.
 
 To enable NanoVM, add `--nano-source "$NANO_CHECKOUT" --nano-wasm "$NANO_WASM"
 --nano-make "$RISCV_MAKE" --nano-make-source "$MAKE_SOURCE"` to the staging

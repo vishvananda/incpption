@@ -2,13 +2,58 @@
 """Requalify frozen project inputs with a new published cppgm compiler."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
+import gzip
+import hashlib
 import json
 import os
 from pathlib import Path
 import shutil
 import subprocess
 import time
+from artifact_transport import logical_bytes
 from project_prepare import archive_bytes, digest, save
+
+
+def add_site_inputs(manifest, output):
+    repository = Path(__file__).resolve().parents[1]
+    support = json.loads((repository / 'config/project-support.json').read_text()).get(manifest['id'], [])
+    transport_path = output / 'transport.json'
+    transport = json.loads(transport_path.read_text())
+    checksum = None
+    for spec in support:
+        if 'site_source' not in spec:
+            continue
+        archive = next(archive for archive in manifest['archives'] if archive['output'].endswith('-' + spec['archive']))
+        if any(member['name'] == spec['member'] for member in archive['members']):
+            continue
+        source = repository / spec['site_source']
+        path = 'sdk-compat/' + source.name
+        target = f"build/obj/{len(manifest['commands']):05}.o"
+        template = next(row for row in manifest['commands'] if '/musl/src/stdio/' in row['source'])
+        args = [path if arg == template['source'] else target if arg == template['output'] else arg
+                for arg in template['args']]
+        manifest['commands'].append(dict(name=path, source=path, language='c', category=template['category'], args=args, output=target))
+        archive['members'].append(dict(name=spec['member'], path=target))
+        data = source.read_bytes()
+        (output / 'inputs' / path).parent.mkdir(parents=True, exist_ok=True)
+        (output / 'inputs' / path).write_bytes(data)
+        if checksum is None:
+            checksum = hashlib.sha256()
+            for chunk in transport['chunks']:
+                previous = logical_bytes(output / chunk['path'])
+                if digest(previous) != chunk['sha256']:
+                    raise ValueError('Frozen project chunk changed: ' + chunk['path'])
+                checksum.update(previous)
+        chunk_path = f"chunks/bundle.{len(transport['chunks']):04}.bin"
+        (output / chunk_path).write_bytes(gzip.compress(data, mtime=0))
+        row = dict(offset=transport['bytes'], size=len(data), sha256=digest(data))
+        manifest['files'].append(dict(path=path, **row))
+        transport['chunks'].append(dict(path=chunk_path, **row))
+        transport['bytes'] += len(data)
+        checksum.update(data)
+    if checksum is not None:
+        manifest['bundle_sha256'] = transport['sha256'] = checksum.hexdigest()
+        save(transport_path, transport)
 
 
 def refresh(template, reference, output, jobs):
@@ -25,6 +70,7 @@ def refresh(template, reference, output, jobs):
     for directory in ['chunks', 'player', 'assets']:
         shutil.copytree(template / directory, output / directory)
     shutil.copyfile(template / 'transport.json', output / 'transport.json')
+    add_site_inputs(manifest, output)
     environment = os.environ.copy()
     if 'source_date_epoch' in manifest:
         shim = output / 'frozen-time.so'

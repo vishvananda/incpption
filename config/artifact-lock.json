@@ -1,1416 +1,1721 @@
 {
   "schema": 1,
-  "url": "https://82f2ae60.cpp-inception.pages.dev",
+  "url": "https://f93e3626.cpp-inception.pages.dev",
   "files": [
     {
       "path": "chunks/bundle.0000.bin",
-      "size": 3123109,
-      "sha256": "6212f0bd935f688dfb060a7243405ecabb7dbd5680b9b49c18b1ac3f86e41dd9"
+      "size": 3535321,
+      "sha256": "fd7cf57b1b2e650307cd9d96782137e44faec52429048abcab57f66ad9e29a49"
     },
     {
       "path": "chunks/bundle.0001.bin",
-      "size": 2171347,
-      "sha256": "f57d7b1f85efa685ab70aaefcd80fcc8b3e41b6685de3b5575af24c94899f60b"
+      "size": 2038981,
+      "sha256": "fb747c936591f26a9c3755f848f515c58f4ad26ed0dd7e9aeba21c29e9ea1eaa"
     },
     {
       "path": "chunks/bundle.0002.bin",
-      "size": 4882252,
-      "sha256": "e7929e1c95ebd74ecdb0a0a08b001c5d29a021665e3860631f0ffb60fbaf84c8"
+      "size": 4863721,
+      "sha256": "03b935708f852a7d919723633448c573c43d2542b5f9f481e98724d4af56e9df"
     },
     {
       "path": "chunks/bundle.0003.bin",
-      "size": 2481205,
-      "sha256": "2d70285cd92ba17b7a7be4391ef7b87ef7afe083d5ab0d727f730a3097227350"
+      "size": 2515697,
+      "sha256": "bb56a5719a8063f67c50c4ada6041a27371bf9140e7f0e0164fd33602ff50b79"
     },
     {
       "path": "chunks/bundle.0004.bin",
-      "size": 2464160,
-      "sha256": "8db2815db04db57402ba66412425587d725b3f6a229c85b2414de691fba1c93b"
+      "size": 2469548,
+      "sha256": "348ba7c5e154be38636b48416cc4631b17051b6a9c77fc45894a23aa2d040c16"
     },
     {
       "path": "chunks/bundle.0005.bin",
-      "size": 3844692,
-      "sha256": "2c0fd9fa82ad7bccc5309de685766e25ce2898a29e78b8dab2ae9eda26f926da"
+      "size": 3722791,
+      "sha256": "2cd721ea46bb020c52eb0ea80e0306946d2da23227a18f40a29b006b3bddc1b6"
     },
     {
       "path": "chunks/bundle.0006.bin",
-      "size": 2937857,
-      "sha256": "df5f0286b87fdb8b83f9d4abe86db5354c97ed701ac87cffa0246d0fe30c8af0"
+      "size": 2851823,
+      "sha256": "9f7c16010f8e0ab587c3f6db113e41e78009944166fad540075d1c0cbb815b00"
     },
     {
       "path": "chunks/bundle.0007.bin",
-      "size": 2848329,
-      "sha256": "e738d01b91d14af60b314de37e0a856952c974ad74e4de61fed83f712c8172c3"
+      "size": 2858545,
+      "sha256": "7bdfc32e4f82271fa11d593404281fc1bd85eb14b520f9a4e52e2f79a692dae8"
     },
     {
       "path": "chunks/bundle.0008.bin",
-      "size": 3139589,
-      "sha256": "17ecd79d9b1c1adbc0898f29a605ec326ac9d57dca5c48c665754deacc7df081"
+      "size": 3597570,
+      "sha256": "3a8b25cf9570bfaa80dfc967cd50501e450987b868e878217c27bea1acfe7572"
     },
     {
       "path": "chunks/bundle.0009.bin",
-      "size": 2788399,
-      "sha256": "a4cc4b749838aa38218b2218386c0dcecc948df2c330497427f028c0348709bb"
+      "size": 2791606,
+      "sha256": "d9dc5590913d22f037cfc62aa975f17a9d72dc1e05d090e73c34f3ec61430860"
     },
     {
       "path": "chunks/bundle.0010.bin",
-      "size": 3085441,
-      "sha256": "5440ade4387631b66f6721505ff809fdf9cd8860f3807f052c5f5b2113bced66"
+      "size": 3085787,
+      "sha256": "873433f22d233b0af9596a98033b3e396869237fa274f2e6f7924cc65690137d"
     },
     {
       "path": "chunks/bundle.0011.bin",
-      "size": 2643006,
-      "sha256": "34f4e383d3ac43972524ee89a3d78edbc466438d0d4cb7ee5f77f5748e4a2461"
+      "size": 2629789,
+      "sha256": "f6d61f6bdf5d9da55a29ffe90e56fad3dc74a3119dde7ec63cd3a537cf2b7c0c"
     },
     {
       "path": "chunks/bundle.0012.bin",
-      "size": 2794274,
-      "sha256": "05d6a59178b3c7a7910b4cdaf2c20d25b3142054d2756b0bc44c36a65addc238"
+      "size": 2794573,
+      "sha256": "ddaf1481f775327f10749c43ce7910e5ec72b5c014d58b915d6966183a89dc8e"
     },
     {
       "path": "chunks/bundle.0013.bin",
-      "size": 2794504,
-      "sha256": "26938015bb02a80c7ed8c20204df7367780288abbf20461a0f795df70f235907"
+      "size": 2794943,
+      "sha256": "7cce9cd498260f519e2a454d0387d11c9c62b468533e46cfde9b73771c80896d"
     },
     {
       "path": "chunks/bundle.0014.bin",
-      "size": 2397465,
-      "sha256": "4b0c92ef309cf29adb03251b175f756d9b728a76093a63e26f7198a00edd21db"
+      "size": 2472775,
+      "sha256": "096b0d755938f4de250ece5c765c46953f5ed5d48ddf31b4309e5b89082bfb93"
     },
     {
       "path": "credits.html",
-      "size": 1499,
-      "sha256": "0b0bf04ea78187f8784ce84a66074a7a28eee0cf940cba06e5728d97040c895c"
+      "size": 1501,
+      "sha256": "b1e30638e8321bfde6da1f6d38ec5437264bff5c1ea26c39f5999092d8f9254a"
     },
     {
       "path": "inputs/w1/cppgm.wasm",
-      "size": 13638131,
-      "sha256": "39c32b47a937e71ffbf81f7e3a157db0196d6d4756e55d0d9e5bbfe2ea37553c"
+      "size": 17821342,
+      "sha256": "257c046eb0a06de81c065e25b5de96be67c6d51502c517bea6bc0bbe5cbf73f5"
     },
     {
       "path": "inputs/w1/dev__cppgm.cpp.o",
-      "size": 297461,
-      "sha256": "1aa3f1e94cd2ba7d8ef68aa28ac09f79a7e408fd0df2723967c46344f1f07a87"
+      "size": 321109,
+      "sha256": "60ea2a8dece2ea151f266850a238b0370325e8093f8527542b4747ed3c0883b7"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__abi.cpp.o",
+      "size": 15411,
+      "sha256": "3c2d9c59fe7cb166dcda3c6674a79731d803dbe4d40cc63a244d806cb8b03704"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__addressing.cpp.o",
+      "size": 29181,
+      "sha256": "feb18440e154b4139161403ef20f2134d80c0fcec94f9b8a938540d74af30357"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__allocation.cpp.o",
+      "size": 219896,
+      "sha256": "d5f05052c4800af2788c1597d302d4057703f32168af69d852d2164195e93a3b"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__arguments.cpp.o",
+      "size": 45367,
+      "sha256": "ca0029cbe391cb4a1b47b4784c11a6801bc1f9585c14a27c17b83e85b7b1572c"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__assembler.cpp.o",
+      "size": 316388,
+      "sha256": "c5ed9c6ef216c4e2558325ded763c356868b992296151d29bd05bddaab1e11af"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__assembler_neon.cpp.o",
+      "size": 61806,
+      "sha256": "a061bd01effa621b15602600ffa2172b47c39b219dd1da336408acb0e5af5a72"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__assembly.cpp.o",
+      "size": 102490,
+      "sha256": "cfbc6947887377afee55aff3f91358043fa6a2f7212a9a42d19a152cc18579c4"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__atomic.cpp.o",
+      "size": 16063,
+      "sha256": "1f1ba16bd2d8fa349257516deb14e948a9b4c4f5f31a55b40ab2fa0e5c3a996a"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__backend.cpp.o",
+      "size": 94365,
+      "sha256": "bd938b4c446ddffa7abeecd035b6ef58c84ae700488a68c6f8b9ac615e93a995"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__bitfields.cpp.o",
+      "size": 15087,
+      "sha256": "bd82b74f37313e90a20286b8ed19232556a40ff6ee4bc4c1500d7b667abe6b87"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__block_placement.cpp.o",
+      "size": 51031,
+      "sha256": "8f76b158f423deb96be345899380aa831abc8e07a7636ec2bc893fc1980011b8"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__combines.cpp.o",
+      "size": 16906,
+      "sha256": "9a06a21789b5475604804c298ba6ab4075a647e121698e764658315797dae5cd"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__edges.cpp.o",
+      "size": 58380,
+      "sha256": "df42021ed29e26e68e122e15236d774309703165567dad7cfffefbfd0915b625"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__encoder.cpp.o",
+      "size": 94809,
+      "sha256": "f5f7f32b4bc5e0be9c2541d87f27fcf2bae7e8ba102f9f486f4e69291d0afc0a"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__exception.cpp.o",
+      "size": 26913,
+      "sha256": "079f8067bb3d98cc88226918ecc48bf182c2167092213d61f898f33d98e9d825"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__floating.cpp.o",
+      "size": 29484,
+      "sha256": "e753b02db898d4cf154e5b6f75a1d7a2ec462972101689a5997800fa2b3c5de7"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__frame.cpp.o",
+      "size": 60742,
+      "sha256": "3b6bfb211c5261eac24d0f1cd3027b932054fcff2671dc7efc31180efbfb31a1"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__inputs.cpp.o",
+      "size": 49613,
+      "sha256": "1fe5358833ae8bcef1057e4df3e2dbfa4bba1991a00ae9d0e127693276cd04c7"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__integer.cpp.o",
+      "size": 72866,
+      "sha256": "08b2c13d4d49842f2aea9d06ed340be54372f131c16c6a0e2fcff4265ec9448f"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__lifetimes.cpp.o",
+      "size": 164533,
+      "sha256": "203f0b29a01f4e3b5c6596253138b99fe1e9503acaa082c3b2d4fe1cfbec9218"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__link.cpp.o",
+      "size": 12212,
+      "sha256": "40c8da37d0e41d99e59655ac9c8d39a6f021cb8e0c0f8b90e0727da9f61528d4"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__mir_writer.cpp.o",
+      "size": 44644,
+      "sha256": "7b3919f2c5032089de292f756ffa35cbba7f39668ef9953dcfc2dcf7bf1bbc6c"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__narrow.cpp.o",
+      "size": 33999,
+      "sha256": "86f7a92f3c34e7654d227c989e220a30faded61875d4f059f685f1f9de355cdb"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__object_copy.cpp.o",
+      "size": 26927,
+      "sha256": "ce8be5bf462023ea84cf11e877ddd34698ec0da12b0435bcbb644f6cf84db32b"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__pairs.cpp.o",
+      "size": 60459,
+      "sha256": "dcd4ca45b95434c9a77eae40a11a92515562a5aac0b1a473e92944f854287255"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__products.cpp.o",
+      "size": 11421,
+      "sha256": "83df267a8271831dce008b33a19f94c30fc02bf32e9e21a920f4cc3d00cd568a"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__reloads.cpp.o",
+      "size": 24979,
+      "sha256": "af5f8ddf47f321c9bc780fc838521d5830ad6e70c01f6549252890dfab4d1d24"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__runtime.cpp.o",
+      "size": 29970,
+      "sha256": "6ea868f061978b4e2f31636697f9125722d7a04b7c98792e76304d57025aefab"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__select.cpp.o",
+      "size": 56625,
+      "sha256": "b2bd87fd030c4c5e896000eabd192bb10d8853c7e27faa696e691496fbf93429"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__shrink_wrap.cpp.o",
+      "size": 79680,
+      "sha256": "aa555d0b687f79bb06bb75617c67f754a4bd90d9977e78f7162da2ac3b6c7e22"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__unwind.cpp.o",
+      "size": 31748,
+      "sha256": "c7c8c698269c5bf042d1fddd5fa4992e6d22a437f2ddfb0ece27d4a5bd7208b9"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__variadic.cpp.o",
+      "size": 19445,
+      "sha256": "f4ffefd8ee75d65a61141aca536b72646677255bf0e454dca2aa0d247f4bb460"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__vector.cpp.o",
+      "size": 57474,
+      "sha256": "91f1c942ef86e71b3ddfa163637846a5838520b41f10219362bdd216ce434ba2"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__vector_forms.cpp.o",
+      "size": 13551,
+      "sha256": "75b44169460f798801aaf0ec5402c3d5054535bb938d0668d5a1ea09e7940303"
+    },
+    {
+      "path": "inputs/w1/dev__src__aarch64__wide.cpp.o",
+      "size": 21351,
+      "sha256": "0286c30b162f8ccfd602ab0598feb34e563c296f261e23a73a673d8bf49094d5"
     },
     {
       "path": "inputs/w1/dev__src__abi__itanium__abi_encoder.cpp.o",
-      "size": 59653,
-      "sha256": "3cc6c65681d64bd2bc814ddb0292ff0e97cb676dee0a9ca1f633ad85a786c58e"
+      "size": 60458,
+      "sha256": "710b0164abcaf2d74d0688e0f573207c7ff852275eb6f2cd381762f3a83a6b1f"
     },
     {
       "path": "inputs/w1/dev__src__abi__itanium__abi_graph.cpp.o",
-      "size": 90214,
-      "sha256": "d5533ec183c5e8e244ecc086989da3e717d64afea2ea9139abb2d5604a052049"
+      "size": 89560,
+      "sha256": "7b24efefda5d33b81bfca0fb33d0869479d320904b9821e9e00484ecb3a19b9e"
     },
     {
       "path": "inputs/w1/dev__src__asm__gnu_constraints.cpp.o",
-      "size": 31180,
-      "sha256": "a460659104fc38a2a6d3a230b1b976351b9b0c6311e9471eb9a13295002bf6b4"
+      "size": 48411,
+      "sha256": "db25bf62bdab45d429372c43e3c4b817ae295d3a48a01b137a8cfd0a1171f91e"
     },
     {
       "path": "inputs/w1/dev__src__asm__gnu_template.cpp.o",
-      "size": 28527,
-      "sha256": "680a1ae3ce68db09f811575417d6e273962102203e1babe2235ac3be8d10b19b"
+      "size": 31717,
+      "sha256": "1cc7993ab1a60a216369f11e517ab07051d3d9dcd2cd692f5a874597230c4ee9"
     },
     {
       "path": "inputs/w1/dev__src__asm__module_arguments.cpp.o",
-      "size": 27781,
-      "sha256": "8898cffdd1caced267a1808125cd1b0f5ff85e160a7078b9a51e8f4361a0b819"
+      "size": 30244,
+      "sha256": "96ca844b029e00e8d6ee019d6a07b33dd0cae348c6cc4a899cc4da43fa7bc050"
     },
     {
       "path": "inputs/w1/dev__src__asm__module_conditions.cpp.o",
-      "size": 25085,
-      "sha256": "d5caad3f39fed0ad0aff179aace0e9943e3497eb29e90c89d53c47c737db4218"
+      "size": 26267,
+      "sha256": "7ca5fec907713e871aab1034b5c0dee6df7fd94829101f9209718207619c6de1"
     },
     {
       "path": "inputs/w1/dev__src__asm__module_expand.cpp.o",
-      "size": 69775,
-      "sha256": "eef9eeecc1a6dd7831fb9390fd3520e52329cd563e24cf2e9dd4fb6a0d0ba98b"
+      "size": 138255,
+      "sha256": "b5cf26c3ff3df75115f2361d68caa55d695567e7c83bcbaa552b82038d7d85b2"
     },
     {
       "path": "inputs/w1/dev__src__asm__module_expression.cpp.o",
-      "size": 18547,
-      "sha256": "fb83954834d822e55dac8d95d5eb54c76532a68d610b18d145e15ab42dce6d70"
+      "size": 44174,
+      "sha256": "ef825618b9bdb8ccc652bd23f86afc7dad8e62f4377f77046b65e69dd69f55f0"
     },
     {
       "path": "inputs/w1/dev__src__asm__module_macros.cpp.o",
-      "size": 96877,
-      "sha256": "5c11fd14e5ca3d4365aecc9b8378d4285ba2e32829160dc0773d758669c5a8cf"
+      "size": 97766,
+      "sha256": "8b2e523912d3b49eb54dd70f905de27960006652f770d3b2080c5b5f07208916"
     },
     {
       "path": "inputs/w1/dev__src__asm__module_substitution.cpp.o",
-      "size": 13956,
-      "sha256": "b4338a8ec481a3fac8099d2f7659e64591026458519fcf0c15f31f7bec772286"
+      "size": 14001,
+      "sha256": "058208fdeaa99ac0e38b9e7ae2087cb63a7ecfad6aa70f10bfa84fc6c1b18ee2"
     },
     {
       "path": "inputs/w1/dev__src__asm__module_text.cpp.o",
-      "size": 43143,
-      "sha256": "3f2c6c792741116840d50a3435bea4979b1425261db96189e176714950c1a7d7"
+      "size": 62305,
+      "sha256": "65b210288ddb8cbd95f2da50d7446bf94f7fcee4e33cfb580ee2a2aff5142b2c"
     },
     {
       "path": "inputs/w1/dev__src__asm__parser.cpp.o",
-      "size": 138898,
-      "sha256": "e6cbd27c27af22c514d5838f4a5b227f6cb74a12cee61b1883ce88c9a7e896e5"
+      "size": 186240,
+      "sha256": "c9c330a5623f70650bf555cb7775fff2a4ab8f3835d5b615b77a070c6262c881"
     },
     {
       "path": "inputs/w1/dev__src__asm__registers.cpp.o",
-      "size": 17475,
-      "sha256": "8523b30a32584632ac62ac7e4a2b24ba6ff7d6326c6d36de97e21b36677c597c"
+      "size": 18508,
+      "sha256": "54c23d201752f0ed9293a0a5d69f312a82436d04ade8e76b9481929f8f7cc206"
+    },
+    {
+      "path": "inputs/w1/dev__src__driver__aarch64_environment.cpp.o",
+      "size": 27003,
+      "sha256": "48fdde14a2a1348ea681227bcd9dc3a2e961289f0f5969fd0abdcff69bc9ee00"
     },
     {
       "path": "inputs/w1/dev__src__driver__host_environment.cpp.o",
-      "size": 147201,
-      "sha256": "10f83dd0e61016e2874fef27c4356a2c9abce94fd0f7fc85cc8f42dcb96cddba"
+      "size": 213916,
+      "sha256": "268e6542af6fcd1ac502413976c8bf548da9d7955fea45adb0a62965f21b4035"
+    },
+    {
+      "path": "inputs/w1/dev__src__driver__host_link.cpp.o",
+      "size": 13707,
+      "sha256": "b1567124c37ba1cc78f63de663e2b17eae7f3a432ea17004ce60b6c10c52b7af"
+    },
+    {
+      "path": "inputs/w1/dev__src__driver__integer_predefines.cpp.o",
+      "size": 89149,
+      "sha256": "235d922a71eae8515bf587a3cdddce23f03c4bc00a6164528a5f2896472e4124"
+    },
+    {
+      "path": "inputs/w1/dev__src__driver__make_dependencies.cpp.o",
+      "size": 21481,
+      "sha256": "30a3d3e311fc99f7a165537ebebf8f14d83dde5852662bc176ba856947649d0d"
+    },
+    {
+      "path": "inputs/w1/dev__src__driver__native_assembly.cpp.o",
+      "size": 79933,
+      "sha256": "6568b46cae95df45315f46915674800e9f58e0c228c778cf7a41134c817e4c5b"
     },
     {
       "path": "inputs/w1/dev__src__driver__toolchain.cpp.o",
-      "size": 309009,
-      "sha256": "b10f0e8dce904020cd0c1b1387a3262d022e8d91f061929fec24850dbfa739f9"
+      "size": 478918,
+      "sha256": "ce93891316d889b390308e20252a899a8fa562917b98c1e7ce243f56e0172014"
     },
     {
       "path": "inputs/w1/dev__src__driver__wasm_environment.cpp.o",
-      "size": 22078,
-      "sha256": "d77d00361f77273ef766147e4ccd5fcada73f0742489f43ea9401363ede4f10d"
+      "size": 25544,
+      "sha256": "4e7ad35e64ca13ea62358404ecdffbeed4c55ffdf12e19cc5d99a80e1754615c"
     },
     {
       "path": "inputs/w1/dev__src__driver__wasm_link_options.cpp.o",
-      "size": 13281,
-      "sha256": "bcec6983159b2ce574a45672914c50201eed2df2880a3b5f70c6458df6f9f79c"
+      "size": 13481,
+      "sha256": "edb002ac81ca02d151aa11cfe7c6d465f9292868173dc5ea511d91932c9e7de8"
     },
     {
       "path": "inputs/w1/dev__src__lex__gnu_builtins.cpp.o",
-      "size": 71654,
-      "sha256": "0d1df5285ccb0f220349cf3012ae0febedd36df37106cce8daf0c33c789fdd7e"
+      "size": 79901,
+      "sha256": "a2c400a304f6c0e669fab26b7111edf22b749ffe612ffcbb4b56fb2481fb540f"
     },
     {
       "path": "inputs/w1/dev__src__lex__identifier_table.cpp.o",
-      "size": 12490,
-      "sha256": "60515b9491ff3b29e51c1dcc3345b9cfe27c9b32f91babc5d886d0db97aab8ca"
+      "size": 13505,
+      "sha256": "4172c35166cdb5f2589199f051e6b5d6cd9ee7ce550e5c87be973cb320758cc4"
     },
     {
       "path": "inputs/w1/dev__src__lex__interchange_float.cpp.o",
-      "size": 33012,
-      "sha256": "4b1227383fcedd856a6b9641bea27fad119f628cf7d707ef7e2b9dedcbd5b46e"
+      "size": 32586,
+      "sha256": "31c20bad6c8dc3bd1a442edf940ede8943c49fbf7f51407ada8033c7436c0898"
     },
     {
       "path": "inputs/w1/dev__src__lex__number_literal.cpp.o",
-      "size": 20575,
-      "sha256": "f43c6f5ef95d07f7d911b7a3f997574c85c23351514f9a715ad13121fbb70d60"
+      "size": 19443,
+      "sha256": "98b93a7d826b5b29652ae45e13e2705e795d58b7fc1c0fbd279198048279f459"
     },
     {
       "path": "inputs/w1/dev__src__lex__post_token_writer.cpp.o",
-      "size": 11561,
-      "sha256": "1c8b522a00050a00a55c33bddd0c36a0f40cc9f3d51591ad699159c447511acc"
+      "size": 12886,
+      "sha256": "9459ed5c0ecf464d4f5685d8e8ae494882abfc4a976e0717a28cf488bdcec65e"
     },
     {
       "path": "inputs/w1/dev__src__lex__post_tokenizer.cpp.o",
-      "size": 10607,
-      "sha256": "a5ea771edf51f0e55607d3446aa488702b618832f3bde66dc2405cabbc3624aa"
+      "size": 16090,
+      "sha256": "f0e506446d2d028a6bfeef1afea5d86b11cf529e8099abe7beeea514fabf79a0"
     },
     {
       "path": "inputs/w1/dev__src__lex__string_concatenation.cpp.o",
-      "size": 9361,
-      "sha256": "870d031e1cf525b05ef0791179353b9012d907ca4c567d4566fa1ab9abc339f4"
+      "size": 9584,
+      "sha256": "17f0567ee2f4c8ceee5c642f9f8a872571c33a3daaebdfd43406872c4ea49ea4"
     },
     {
       "path": "inputs/w1/dev__src__lex__text_literal.cpp.o",
-      "size": 8029,
-      "sha256": "33d96c9aae87dc5b7d67e16c942a20d61c9cec15218fa2db233939fa6ff4e16f"
+      "size": 8404,
+      "sha256": "dcf9fb323dcbf44542b2460517bb1f6e4a528fc244af00d5f61ed4cf95e9c06a"
     },
     {
       "path": "inputs/w1/dev__src__lex__token_kind.cpp.o",
-      "size": 22701,
-      "sha256": "6b125ade3b6ecb3f8bb86756b4043a051e884fc8e901e12bb63e97242b151d8a"
+      "size": 24245,
+      "sha256": "902eef9c4db6318fa061f95573ec2e1b5a4248f5949bd6a536f968c5981f0abe"
     },
     {
       "path": "inputs/w1/dev__src__lex__ud_suffix.cpp.o",
-      "size": 3028,
-      "sha256": "e68fdbe10a9267e294a37ffef6b9959244252d91e24f8cf51df71268bd4cbd29"
+      "size": 3075,
+      "sha256": "84fafb61665d9736ebe5d8ec3cadbd897324d8fc65a8df0c3436319dcd36687b"
     },
     {
       "path": "inputs/w1/dev__src__lower__aggregate_lowering.cpp.o",
-      "size": 132170,
-      "sha256": "2eeec28f681118e8e4df9da054d9cc7360631736977d602c95cac51d9eb89c87"
+      "size": 135332,
+      "sha256": "911d2f8bccab0948d7b1c415f8c5ada7ccf005b4257e14617d9a39147b8b6e1b"
     },
     {
       "path": "inputs/w1/dev__src__lower__aggregate_shape.cpp.o",
-      "size": 15726,
-      "sha256": "aca2cdd01f00d14e7601b9e9690e943a577a0b10955c7195b4d2a7da2cb56887"
+      "size": 17237,
+      "sha256": "2c22d3cc7bd3d673e462a2d9b74134ccb5b8f65cf13a1389e70aa26cdfb0de80"
     },
     {
       "path": "inputs/w1/dev__src__lower__allocation_lowering.cpp.o",
-      "size": 55258,
-      "sha256": "7692b381f2e2695eac2a9fa3a2004dfc84580dd78a2a569c2f6fccbe2d8d9c0b"
+      "size": 56856,
+      "sha256": "f694a888a81e4f8173274697619a9c07dfdc63f5a95a8d69a68795899de3667a"
     },
     {
       "path": "inputs/w1/dev__src__lower__array_tail_lowering.cpp.o",
-      "size": 16831,
-      "sha256": "7c72a0f7cf00c076e5d59c44c3a12d377e5e8d678f9ccca11be3e70f75127d71"
+      "size": 17702,
+      "sha256": "23b2a62c9ea6ec4da6646a864732f58356f820d893e016e126a1ed4f94fe9af8"
     },
     {
       "path": "inputs/w1/dev__src__lower__asm_data_lowering.cpp.o",
-      "size": 13907,
-      "sha256": "5f99616e7d523b61a34c17d541198fffa6373ab60a1e6e10d98af599e8d50f27"
+      "size": 14501,
+      "sha256": "b8cfaf893f0880d4d744012d0e0a9b82e38c5afb2a9041c74a522da46dfb50b6"
     },
     {
       "path": "inputs/w1/dev__src__lower__asm_exit_lowering.cpp.o",
-      "size": 18475,
-      "sha256": "5aef90d6404c0723c22503bdd2ec7e33cf323c768517e491622326a7e8f8913c"
+      "size": 18987,
+      "sha256": "d862ed7a936daac7e0ba1f7bb1a5c0d7d4ad31ed32159c0c3f9a4b61d1c646db"
     },
     {
       "path": "inputs/w1/dev__src__lower__asm_lowering.cpp.o",
-      "size": 28973,
-      "sha256": "156f6193f8d91d641c67fef49ea678ea961f716bf1ee0d3a51ae3f52d8f9869b"
+      "size": 31743,
+      "sha256": "7e2f5e86e7401a2e86dbf0fedd83dad0dce0114dae8ff354303359662b09e3ba"
     },
     {
       "path": "inputs/w1/dev__src__lower__asm_output_places.cpp.o",
-      "size": 22219,
-      "sha256": "0a80e371a6bd70cd27edec2e73c67852300ca40919913f5b5d86b2980a2de88b"
+      "size": 23032,
+      "sha256": "9f8110401e7012645c9b7d59e43fc86eb5cb67111b272a295f8ea5f77ed5a821"
     },
     {
       "path": "inputs/w1/dev__src__lower__atomic_runtime.cpp.o",
-      "size": 20097,
-      "sha256": "bc630831235205954ab6fbd6c54c6f3583f67c00662e2b428ec45eeb1a7a6eec"
+      "size": 42377,
+      "sha256": "5ef8891ba9d3cb06527c147014752bd71832f32b7185ee3e520c5de4687295cd"
+    },
+    {
+      "path": "inputs/w1/dev__src__lower__automatic_initialization.cpp.o",
+      "size": 33755,
+      "sha256": "f647211a5a12309ff7e86e07ad821bd3c1d061aad7507440b9d5738a2d65f818"
     },
     {
       "path": "inputs/w1/dev__src__lower__c_compound_literals.cpp.o",
-      "size": 21817,
-      "sha256": "fdcfab3cf091f98ad2fed7b6f3f5fc888cb520abc75bfe1886714944346e3820"
+      "size": 22245,
+      "sha256": "ab6e59a2be8225553bcb73085b77c783bc26ee41eff829d693380b86f57c0a43"
+    },
+    {
+      "path": "inputs/w1/dev__src__lower__c_initializer_data.cpp.o",
+      "size": 180428,
+      "sha256": "b3dd4ce3d49e81f74d0c48ef8d818d3b9c631ece67b94f01cfae256a5d0d1fa0"
+    },
+    {
+      "path": "inputs/w1/dev__src__lower__c_initializer_lowering.cpp.o",
+      "size": 54275,
+      "sha256": "55ac0e421421de069bb97e7213b6dd44b1dc6871d6074a2eacb7995c6c2d4b73"
     },
     {
       "path": "inputs/w1/dev__src__lower__c_runtime_arrays.cpp.o",
-      "size": 20477,
-      "sha256": "90f3f20880b53544c5a8125dad6d37ef21a3541711ed78160c3e518b6fca10b4"
+      "size": 30963,
+      "sha256": "97cac61e1d984b61927553cbfb8307216efd94716e064c6baab747a8d65dd529"
     },
     {
       "path": "inputs/w1/dev__src__lower__cleanup_lowering.cpp.o",
-      "size": 153341,
-      "sha256": "bc3bbd02c0685cd06c7b9269f83bcebe4e26151831a54cb28e11f3a6f130302c"
+      "size": 156883,
+      "sha256": "cf0ad3d0b93e15f7b08f98127575616db60ab645dee7effbb4d88d9ed5bfd94f"
     },
     {
       "path": "inputs/w1/dev__src__lower__comparison_lowering.cpp.o",
-      "size": 10808,
-      "sha256": "a17be19f269c0f145df5bff3b7b7f6b3a0d6d78015b16ab55b39eb7641debe63"
+      "size": 11567,
+      "sha256": "307ec319d41f767be284e11b1e0060cd953a2edaea2934e11a8a7bb69cf9261f"
     },
     {
       "path": "inputs/w1/dev__src__lower__complex_lowering.cpp.o",
-      "size": 43131,
-      "sha256": "8fc75aafd2cca66b6a988846a2e6a45cafa18ec02f713280a426c87f100dc352"
+      "size": 45229,
+      "sha256": "e6fdc940f72f9fd68474b6e7d5c5f8b83f0d844f4597edeaa78cb14dea12b386"
     },
     {
       "path": "inputs/w1/dev__src__lower__condition_lowering.cpp.o",
-      "size": 37176,
-      "sha256": "3e5534372038d12e0595ebf54e1f771a94d10ac4eae9ab1336a8742e409762f9"
+      "size": 38240,
+      "sha256": "7f44e215a5b76c7e8a01258ae9c48c3592c24250a2cb73cfcdafdcb3621ca9a0"
     },
     {
       "path": "inputs/w1/dev__src__lower__constant_lowering.cpp.o",
-      "size": 80333,
-      "sha256": "8e6c102fddd8ace07a28d667cc16cd7530af81ba417b28e94b89db6ab0a7db8f"
+      "size": 82837,
+      "sha256": "0993da4dfdddc7f3b31f612f1ca157f5d667095414b6ad2d944aed0b6b0ce1a8"
     },
     {
       "path": "inputs/w1/dev__src__lower__conversion_lowering.cpp.o",
-      "size": 31365,
-      "sha256": "a60b88d5199fd42e9fc65a2f29f4dbbd667931b74b2753b05607ece0d8ed81ec"
+      "size": 34303,
+      "sha256": "a2f9c4d0c55553c843a5614fdec082916c0578ab724606fc83b4de3525a7a18d"
     },
     {
       "path": "inputs/w1/dev__src__lower__copy_lowering.cpp.o",
-      "size": 74390,
-      "sha256": "dee48ee6d09e0236b7d98ea49f7d02ec1abf42577dcbb1a8a7cbf74cfb01f47a"
+      "size": 76397,
+      "sha256": "d6921dcf3f869c1db18aa8f5c2e33ebace58a39fd5b1044e1bf089544d111e17"
+    },
+    {
+      "path": "inputs/w1/dev__src__lower__coroutine_exceptions.cpp.o",
+      "size": 27452,
+      "sha256": "956a98233edf96a99c597c31bee522dbb3b8110bc86ae6253c156918216e0871"
+    },
+    {
+      "path": "inputs/w1/dev__src__lower__coroutine_lowering.cpp.o",
+      "size": 85313,
+      "sha256": "ad3b0c4bdf6d6e830cdb4eb26251d0758f828c08a28b7b92ab9b3fa72faa2080"
+    },
+    {
+      "path": "inputs/w1/dev__src__lower__coroutine_storage.cpp.o",
+      "size": 70509,
+      "sha256": "743aa3b7fbcd3c70033b724ff2d36cb14c6d7604b57e5d9791841d85c7cfae25"
     },
     {
       "path": "inputs/w1/dev__src__lower__covariant_lowering.cpp.o",
-      "size": 16429,
-      "sha256": "92864b5eb4719c7006b9a31ca9286f3113aca69d60b984005f448da270f49782"
+      "size": 17173,
+      "sha256": "7b2cce6480f9aa7dc6dd45070bb29be820612ffc28ec578f62d05d27a7d22fa8"
     },
     {
       "path": "inputs/w1/dev__src__lower__debug_info.cpp.o",
-      "size": 32321,
-      "sha256": "0784bfda05ec011091b76be1f949eb43890115c6969df3387d2f2b7bb898236c"
+      "size": 33631,
+      "sha256": "ca31000715658b9eac82e1fc89366d67097a10488f6d524c39538eaec1106bb0"
     },
     {
       "path": "inputs/w1/dev__src__lower__debug_lexical_scopes.cpp.o",
-      "size": 14565,
-      "sha256": "b423346cd76d04e483b0299b716e0a4840ba1a4840c659324bb02f7a652d2950"
+      "size": 16228,
+      "sha256": "3cfb547e4b96069ac1468f3dd25761e196543ab3a8bb6d6b77f98b6da5244907"
     },
     {
       "path": "inputs/w1/dev__src__lower__debug_names.cpp.o",
-      "size": 36492,
-      "sha256": "a9af184698fc9e605ea46a6ff59a49a0780666456f4e204a877e5a0d5eca9584"
+      "size": 39267,
+      "sha256": "30c7a48b51a03a8ba4ec40e8ab7794befe689019aa8845b4da074d52dc0a1f7a"
     },
     {
       "path": "inputs/w1/dev__src__lower__definition_order.cpp.o",
-      "size": 53246,
-      "sha256": "6d2f503546d5a841935c0efac8c033cc714f2b94a43cea553ea5d6830978656f"
+      "size": 54960,
+      "sha256": "14022eaed371dd8428ec83e090fc1ece785334f29e01a399e3b016771738ff8e"
     },
     {
       "path": "inputs/w1/dev__src__lower__discard_lowering.cpp.o",
-      "size": 30237,
-      "sha256": "5fa4298567a59bb8f967942fe74727aef596d50628361bd9af0949a9f947e69e"
+      "size": 32702,
+      "sha256": "44f0962057a0ca9866558881a455490cc2e008164a08041f44f330677d1475c3"
     },
     {
       "path": "inputs/w1/dev__src__lower__dispatch_lowering.cpp.o",
-      "size": 23319,
-      "sha256": "45d9eb219a8d4a62a0e53c32309d41c28aa037fcab11053358654269954338c1"
+      "size": 24670,
+      "sha256": "218d0f2009a5905849f81b7ba23788a964630637d93ebecc5e72fc042f824fc4"
     },
     {
       "path": "inputs/w1/dev__src__lower__dynamic_type_lowering.cpp.o",
-      "size": 30861,
-      "sha256": "baddb33136643d8b17b192b148f5e98bf4b0c4535d8c52704e4141060e7433d3"
+      "size": 32248,
+      "sha256": "899fde8169427daaf6c50307a16e94c681f7b3782737c3920b6739f543d56571"
     },
     {
       "path": "inputs/w1/dev__src__lower__exception_lowering.cpp.o",
-      "size": 64667,
-      "sha256": "9c358262a3b09f33133bbaa96f6728446d806f76cc37a7bea542b61493d109c6"
+      "size": 65468,
+      "sha256": "931795695855ef4651a43dc31602be6adc882ea42343865675c6ccc1ee7c66b2"
     },
     {
       "path": "inputs/w1/dev__src__lower__expression_lowering.cpp.o",
-      "size": 176963,
-      "sha256": "b4e65891c462a255b3322508ed6ca78c2b7b7de9804bb98f8369c2233bd614bc"
+      "size": 193341,
+      "sha256": "6ae893666a1e7b0e3c8d6234b8999dfaf421e07eb029290a8c93e84474430067"
     },
     {
       "path": "inputs/w1/dev__src__lower__function_bindings.cpp.o",
-      "size": 12360,
-      "sha256": "f3aa396afa53f0fb42e5f28d414ddecdfbd60aebbb54bd60f1a1da936eb2bc82"
+      "size": 12918,
+      "sha256": "179e2015eecc4e323462b57a96d168d1c9f88df72ef82d2b5c25d00ccff3e6d8"
     },
     {
       "path": "inputs/w1/dev__src__lower__function_lowering.cpp.o",
-      "size": 93075,
-      "sha256": "fd1a614bf3749ebb0b8e5a43606adb02e6c404a8e9eb641661f596c0911d841e"
+      "size": 98815,
+      "sha256": "af65a0fe52547998d1403222f1ff30eb7da78cdcbac01a0dfd43abee53622f95"
     },
     {
       "path": "inputs/w1/dev__src__lower__global_lowering.cpp.o",
-      "size": 196661,
-      "sha256": "0b89ab83ea129a34a0e2c2b8ce7f6b88d72d46c9d1d163fccdd623ef0851a90e"
+      "size": 203887,
+      "sha256": "1367519fcfe5c1b92f66107e3375db3a683364205a4ada4444f71d5864afac19"
     },
     {
       "path": "inputs/w1/dev__src__lower__initializer_list_lowering.cpp.o",
-      "size": 34861,
-      "sha256": "467c30effa9374e465442be139e0a602421c1a96f598898e6e753cdeeaaba2e1"
+      "size": 35552,
+      "sha256": "fff6c5aa144e630891303a7027958527774f041f3ba29f65628d4ee15f49e41c"
     },
     {
       "path": "inputs/w1/dev__src__lower__intrinsic_lowering.cpp.o",
-      "size": 82742,
-      "sha256": "83f8062d19e6b9fa5bd7b408de055567bc7cbcea8c3770f2e5b029c4a0c6046a"
+      "size": 101693,
+      "sha256": "a35296e3837b6f3a29684dda4760ad4667d44ea128d1c435929763b8de4fb604"
     },
     {
       "path": "inputs/w1/dev__src__lower__itanium_layout.cpp.o",
-      "size": 43446,
-      "sha256": "b08bd32620197c416a60d8b235a0cc7e24bbbc0bcfb9a9c1baf29dea690b2b21"
+      "size": 44346,
+      "sha256": "7ff2f6cb10b30a59cc7fec041851254d9ffdbf0f0d2d7b6a0fe2cbf11a5eea30"
     },
     {
       "path": "inputs/w1/dev__src__lower__lexical_cleanup_lowering.cpp.o",
-      "size": 42255,
-      "sha256": "4d631fd9e57f5e067e815474fb6900a659f9ecd94fb4b6a08ffdaf4bca73145c"
+      "size": 43285,
+      "sha256": "c04245b95850699a8cbab7240cf768b0f4c2668a0f624590d4ef786e1b49e52c"
     },
     {
       "path": "inputs/w1/dev__src__lower__local_mangling.cpp.o",
-      "size": 24032,
-      "sha256": "f0be2e0f4c9cefe97f2d90c54bf5c1c23f7ae99f2f63939671ef16a25ea6bbf6"
+      "size": 24764,
+      "sha256": "cf949fa13d934679b8990fa9306593d319de449d99243c178221474d567c5495"
     },
     {
       "path": "inputs/w1/dev__src__lower__local_static_lowering.cpp.o",
-      "size": 63970,
-      "sha256": "7f5aabc014358b72171e3367cef5bff4b2bcc971be18b83749e5fa0dc5bca4f1"
+      "size": 65590,
+      "sha256": "d497caee11c24ef971505dff126fcf19cd37cf7173714a72fbc64f3213262f0c"
     },
     {
       "path": "inputs/w1/dev__src__lower__member_pointer_lowering.cpp.o",
-      "size": 23647,
-      "sha256": "d803eddb4a41697116cd250b9949456e151454a58996608f17cc2aee76dffd1f"
+      "size": 25065,
+      "sha256": "f4aaadd4c8facb5ac69062928e79ef0f79b9c4f5ecfebabd62d6725075e6efc6"
     },
     {
       "path": "inputs/w1/dev__src__lower__member_pointer_representation.cpp.o",
-      "size": 10896,
-      "sha256": "5e24306ec581a39de43848e7e7329caa8ba8ecf63d2e2c5402660d3687cb36fd"
+      "size": 13072,
+      "sha256": "2c4ac2d62ad2dcf205bf1294844da1816edb8bbfdd61a1ff12907e824797dad2"
     },
     {
       "path": "inputs/w1/dev__src__lower__naked_functions.cpp.o",
-      "size": 15301,
-      "sha256": "30394d701b409c99c5c4cb1940f36bd2a362b7eae9da4b1fd61a3552ed8d19f3"
+      "size": 15883,
+      "sha256": "6bc6977358797d0f8377645c155b3c1ebb6cc0f70654d0a6c711c17ae8a7c291"
     },
     {
       "path": "inputs/w1/dev__src__lower__no_exceptions.cpp.o",
-      "size": 12608,
-      "sha256": "dc8338ba63c14e2770330325537581e02b84aafe016eb120fb3d7dfe8b001fdd"
+      "size": 13392,
+      "sha256": "4949e253df975b4ec3ce23b6215caa076721b17818f372b2b03c09b6d2b99576"
     },
     {
       "path": "inputs/w1/dev__src__lower__numeric_literals.cpp.o",
-      "size": 14017,
-      "sha256": "4ea844a088d35a4026079683e6d34cf2447ddef33cf0367fdff9bdf44f83a4e9"
+      "size": 15011,
+      "sha256": "e76e7772e19b88345334737f98cc471566d10a3568048e87e9f27b173e4c0cf0"
     },
     {
       "path": "inputs/w1/dev__src__lower__object_aliases.cpp.o",
-      "size": 36641,
-      "sha256": "5dd8e10ddb0db936a9d0f8edf91f124e745b4439253f7a51ed417c7efb2e6ef6"
+      "size": 43326,
+      "sha256": "6d385f7e69bbd429ab6dd045c2812b19394e5327e3f9712b25a9ea4e73a0bc20"
     },
     {
       "path": "inputs/w1/dev__src__lower__object_lowering.cpp.o",
-      "size": 125759,
-      "sha256": "6517d245b4a4ee43d309836211c9428eb21f10a552772ceac4893a7c96b99425"
+      "size": 138410,
+      "sha256": "78b0491e9826873ddf410eb9ce5e7db2ec2dbd3d1f72436b23b14d14d13b346b"
     },
     {
       "path": "inputs/w1/dev__src__lower__placeholder_mangling.cpp.o",
-      "size": 53267,
-      "sha256": "a7d36e2d68f411163f233f12f5e32e691639620613fd0d3bd45072e5a1681fea"
+      "size": 53872,
+      "sha256": "fc1b0c2015c00c61baea20c4271d1cdae36780cb7bbe49c17c92c969a56cc2ff"
     },
     {
       "path": "inputs/w1/dev__src__lower__program_lowering.cpp.o",
-      "size": 194368,
-      "sha256": "f79f5ea1aaba955c125c688e81955df0762f19792c97d879ccfd9bc9babbbb92"
+      "size": 206618,
+      "sha256": "7da38d07bf01fcabcef30d8ff6d3ab985893e54abbbb983cf6917bbe6691ccc6"
+    },
+    {
+      "path": "inputs/w1/dev__src__lower__quad_float_comparison.cpp.o",
+      "size": 20952,
+      "sha256": "74f2b89bcbc20804023f670be3f88835cbf0e23228c023dba909af5131e81051"
     },
     {
       "path": "inputs/w1/dev__src__lower__rtti_lowering.cpp.o",
-      "size": 55653,
-      "sha256": "d465917a35c303f6dbd9445ce7c72103353cebd99c8c4bc55f88e213bf4f949b"
+      "size": 66674,
+      "sha256": "00eeee690523408d9b3a67a5f6300fd61b7e707f27535239351177345336550f"
     },
     {
       "path": "inputs/w1/dev__src__lower__soft_float_lowering.cpp.o",
-      "size": 60675,
-      "sha256": "43dbd973cc547877f5a985acb695b430fc5b724cdcd1a9bfa2f4c05bec483049"
+      "size": 58481,
+      "sha256": "b18a576619b713b07837f0a8c757fce713f80724ac72592f93a1e730965f01d0"
     },
     {
       "path": "inputs/w1/dev__src__lower__source_inlining.cpp.o",
-      "size": 61291,
-      "sha256": "cc0d61403af0963676871351ac7e8276629f54b335c4a7c664c50944141949e2"
+      "size": 66551,
+      "sha256": "069db8ddd3ca87b4887e7fdbce281f266d94516a2fa196ff45e952e6e6600c92"
     },
     {
       "path": "inputs/w1/dev__src__lower__source_vectors.cpp.o",
-      "size": 51543,
-      "sha256": "d317b46c0d9b2c66c88649f21aa358a8c5876c21194733f85b577e1700ca6666"
+      "size": 53186,
+      "sha256": "333008b710c99b8abfad6ec07689a7eb4c0e893be6425000a22412bcc1df89d7"
     },
     {
       "path": "inputs/w1/dev__src__lower__sse_instructions.cpp.o",
-      "size": 10416,
-      "sha256": "8b48552a28c2b506fbcff794c0b5480c822cd259559e745a042dd24fa20d7c49"
+      "size": 11045,
+      "sha256": "1ddd31880defe22c21d41d1669eec3d2b59c0615ee7d92c1b1524e0941590513"
     },
     {
       "path": "inputs/w1/dev__src__lower__sse_lowering.cpp.o",
-      "size": 70441,
-      "sha256": "4e85fcd0d9d997623127a4c09424a94e111b4ad40e7bf57e036857fd2fab1f98"
+      "size": 71276,
+      "sha256": "1cf1a108322fb2ca0889847c324a58541465fc382e030d22d82811148349c47a"
     },
     {
       "path": "inputs/w1/dev__src__lower__startup_functions.cpp.o",
-      "size": 23792,
-      "sha256": "3f5f4f0feee152ea1f4f5b78e186bac14c5c08fe2c2fe33fef221130c1a680f2"
+      "size": 34230,
+      "sha256": "04fc17f592fc26599e7dcbd843a3bcaeff4413406323b07f5c28de8364bf4b09"
     },
     {
       "path": "inputs/w1/dev__src__lower__statement_lowering.cpp.o",
-      "size": 126530,
-      "sha256": "9902341a4eb2f81ce0ae985c181e9e7f9f3d534474a3d24a52f2fb5a5b78d717"
+      "size": 134943,
+      "sha256": "055ababe7ce7fe042d76779019332400a419a66b893d10196fa1c3eb7ff6dd69"
     },
     {
       "path": "inputs/w1/dev__src__lower__symbol_lowering.cpp.o",
-      "size": 174423,
-      "sha256": "4c25eb50b4d2d8a911508be0a1ad92d70930a9c28a822b17ec4cbab75507f2f7"
+      "size": 194521,
+      "sha256": "39f119d0742c3cddc8b3f072f1e8ca9f7f8b5df0e23dbc145581c09de676ab70"
     },
     {
       "path": "inputs/w1/dev__src__lower__tracked_lifetime_lowering.cpp.o",
-      "size": 31038,
-      "sha256": "52ef88748353e2e1e45fb07f3190ac27ae23aafe783214dd28987aff63ef486c"
+      "size": 31739,
+      "sha256": "e8c8fba42057144a53138da44d119d7ad8e74346ecda46273f73508f72fe80d1"
     },
     {
       "path": "inputs/w1/dev__src__lower__vector_construction.cpp.o",
-      "size": 12890,
-      "sha256": "77b6181f600362822c8c0985f499617a4e4ddb82188db544be01bd96530e353e"
+      "size": 13473,
+      "sha256": "d83a1def32f731853d9296d75d9279904a0e12722eff8099fe2accba235c0268"
     },
     {
       "path": "inputs/w1/dev__src__lower__vector_helpers.cpp.o",
-      "size": 21084,
-      "sha256": "9f534a4e97f4bcb17ec1e8c70dbcd5391f9ce49b0a886a24ab4aa754e0b6155a"
+      "size": 21641,
+      "sha256": "4b5a601a02039f7ac96ae6671541f6e31fcbde2ef18cfa2d72876a80fabc75f7"
     },
     {
       "path": "inputs/w1/dev__src__lower__vector_immediates.cpp.o",
-      "size": 24195,
-      "sha256": "b28648607380756b3fd81a40b713ccf09826515229e0d8839b63531c51cb1dc6"
+      "size": 29530,
+      "sha256": "8094cd6a37a644143e889a2f8fd47022e64cc248df4fea1d52212b1889ebb147"
     },
     {
       "path": "inputs/w1/dev__src__lower__vector_lowering.cpp.o",
-      "size": 77919,
-      "sha256": "4f83fe69e0ea3e20f18e22f0823bbc2a401844a006b5345339af989a63201cd1"
+      "size": 79389,
+      "sha256": "2b2a74ee3ba763efeb0572bfc56f9f5603f68e049f9df5db8d21e89ff077b766"
     },
     {
       "path": "inputs/w1/dev__src__lower__virtual_base_lowering.cpp.o",
-      "size": 105222,
-      "sha256": "ce02fa2ae83558ccc3ae0fee88cbb204c4eabe7424a2f4eb3922e97a0be153f3"
+      "size": 106323,
+      "sha256": "0cd4790b887b55e4c6803caf3fb76e6d5771c97ffcf43716d91175028409db2c"
     },
     {
       "path": "inputs/w1/dev__src__lower__vtable_lowering.cpp.o",
-      "size": 119546,
-      "sha256": "a49125e236168e18df40492b77c035968fddbc07590cb1f48712c0689b77e0a5"
+      "size": 123004,
+      "sha256": "82e7ac5a07de158d38d1344386400a33aa469b0aa7cbe0043028b7b3a634554c"
     },
     {
       "path": "inputs/w1/dev__src__lower__wide_vector_lowering.cpp.o",
-      "size": 36199,
-      "sha256": "c484262f0b60e22c3d5d645f1f2e59ee83c369c03d97e52fc036de7de2104fcc"
+      "size": 37341,
+      "sha256": "c3b1daa41f2b7d129ccba9c4b5096b399b1eb7ea6c2266065a6ddc9f4dafc70b"
     },
     {
       "path": "inputs/w1/dev__src__lowir__argument_facts.cpp.o",
-      "size": 15673,
-      "sha256": "448400e7ccf5d77fcecdf368c7ef7d2daae010caae8fad40781bbf2affe9a196"
+      "size": 17517,
+      "sha256": "ce116a50805e556c74aeff5a5af3eb56f4d0e711d57266b0900bc5944cccdcfc"
     },
     {
       "path": "inputs/w1/dev__src__lowir__assembly_builder.cpp.o",
-      "size": 21808,
-      "sha256": "0c7e252cde5f2a6a35d3e48c571471b14e173f9c0b5c1b85d5134c0e61891d51"
+      "size": 22137,
+      "sha256": "01951e2a46b0b0db896ecd2c10a0ebc60016a32f8b5d9de2e89a0ace2e30cb4b"
     },
     {
       "path": "inputs/w1/dev__src__lowir__assembly_functions.cpp.o",
-      "size": 15616,
-      "sha256": "565a32fef2b69b53be05b1483652ca433fe16e5149b6a10cb674645179aa0144"
+      "size": 16078,
+      "sha256": "cb711c97f06c28cf3188fd0d03ff546c1bace24e0c0c4182c62d19e664390178"
     },
     {
       "path": "inputs/w1/dev__src__lowir__assembly_globals.cpp.o",
-      "size": 8493,
-      "sha256": "1ebab19d6338db61801a92b402d0e9dc0f4354b03f89da9548a55827450cab64"
+      "size": 8975,
+      "sha256": "75b55c846d8fc0db2503dea7826203563fab8e750f980bd0e131ab1ea7bbf32e"
     },
     {
       "path": "inputs/w1/dev__src__lowir__assembly_validation.cpp.o",
-      "size": 17813,
-      "sha256": "86817312c2e95c8ca1351ba233a28ef4937390b586e2064fe400469f1efb86d4"
+      "size": 18382,
+      "sha256": "5d28325311d55141852a05f53c12e68864796335c458272587c2641ce628249a"
     },
     {
       "path": "inputs/w1/dev__src__lowir__assembly_writer.cpp.o",
-      "size": 41368,
-      "sha256": "6efdb2d0c284e253ebc4ab23bdcdacba25638f9fba9d2ff41af7a1feead3eee4"
+      "size": 41930,
+      "sha256": "931cb44e75ac025ad36ff5ad0b53bcf489c6af0dacfa8040f652d106978ca891"
     },
     {
       "path": "inputs/w1/dev__src__lowir__body_construction.cpp.o",
-      "size": 26387,
-      "sha256": "fa2f5a9e66ec48d47457d58383405a98c25eff73b4800dc49bfd8c6b9774311e"
+      "size": 26630,
+      "sha256": "99e67d9e410374c0c618d6b98254394da46801592b597ea7dc6ada5119493c51"
     },
     {
       "path": "inputs/w1/dev__src__lowir__builder.cpp.o",
-      "size": 40847,
-      "sha256": "3581afd4de68bd49c855bff24ee5aaaedf4c7a37cfe50e39d330e1eef4f1c183"
+      "size": 41846,
+      "sha256": "f25fd504972c2b2e75d6701ba6353dad6ace827aea8819e1218db122a34b98a3"
     },
     {
       "path": "inputs/w1/dev__src__lowir__debug_validation.cpp.o",
-      "size": 13056,
-      "sha256": "21430cda98d78694c7157d78c581b93f8f6f94527e500c861b071c6b036d474a"
+      "size": 13357,
+      "sha256": "914d70e850cbe53b797e2ba35479bba09f042884d4158871b50b65ef3c11d85f"
     },
     {
       "path": "inputs/w1/dev__src__lowir__literals.cpp.o",
-      "size": 18231,
-      "sha256": "f3fb74d09dc986101e1b5058122c490132d91b05575b24d795e8cc2aa0ea0ed4"
+      "size": 19354,
+      "sha256": "16ab0858e5203e763cc11ab1fd3e9beccb604fb939e25203c881855595839975"
     },
     {
       "path": "inputs/w1/dev__src__lowir__local_names.cpp.o",
-      "size": 44902,
-      "sha256": "0ab8445907f2497b38556f834feabcadf0d5eb977ec8962041a1c661e2420fce"
+      "size": 45403,
+      "sha256": "2618fe400511b5a4d360b8ce437ec55233b8dc085b26be47a078172f74dbed4e"
     },
     {
       "path": "inputs/w1/dev__src__lowir__name_table.cpp.o",
-      "size": 14202,
-      "sha256": "e8bbcfebb950ee5cbf5fb78fa593848201a2783fa9bfc24aadc4a0c637069b85"
+      "size": 13843,
+      "sha256": "89403638a19b84028ba1e6f50dae4a8dd5ade364af3bdd7599f575f880de2356"
     },
     {
       "path": "inputs/w1/dev__src__lowir__program.cpp.o",
-      "size": 43941,
-      "sha256": "b3b60be56caf705d162992a4689931d5df9955f0bcf213700f6305b13473c0cc"
+      "size": 45737,
+      "sha256": "bea40acc8e2290b0f6aa6aaf0efd46210b7f837fe755023caae22a9a8a411b2e"
     },
     {
       "path": "inputs/w1/dev__src__lowir__startup_sections.cpp.o",
-      "size": 20384,
-      "sha256": "1fc850580aabc26c135cb636891bc31b672ea63df12b0f82110e0e18c2a62e33"
+      "size": 21907,
+      "sha256": "c74a2d5d75ed7581114ee702168494347d52fda449355e695a4e658f18493603"
     },
     {
       "path": "inputs/w1/dev__src__lowir__text_lexer.cpp.o",
-      "size": 11913,
-      "sha256": "14b8bd927fa7a63d9f158d69b69f466ed0430b9ece0848c78200130a5ecb3e09"
+      "size": 12558,
+      "sha256": "5f5bf33ff3c4ec3f3c845cddc82601d6a1d8fa8ae940d46125330175e504b24c"
     },
     {
       "path": "inputs/w1/dev__src__lowir__text_parser.cpp.o",
-      "size": 198923,
-      "sha256": "691dd3b1165931107041a2a5283ee27e3075518092c010a1fda91429985d8c81"
+      "size": 199325,
+      "sha256": "5628c1304089ccbb936b2cf420ddbb90179a78f2fd37383b510bf1af6a1d09eb"
     },
     {
       "path": "inputs/w1/dev__src__lowir__text_parser_assembly.cpp.o",
-      "size": 74521,
-      "sha256": "7b54476c4b2e6c8a310b9132c655af9f837c1a3047133d64a1d34bc0604c982e"
+      "size": 70149,
+      "sha256": "f8796bb9a96dd83692d159b2bb3c7a644b61645941b93695983ff6a3f8c06256"
     },
     {
       "path": "inputs/w1/dev__src__lowir__text_parser_body.cpp.o",
-      "size": 94020,
-      "sha256": "8776d3bd7651e48ac9b9248726561ab133c12d864094297190f578d80a169d6a"
+      "size": 96237,
+      "sha256": "001f8b0266fd9e93a03528ad04e53b9ac7bd508b06a431112ae9e8eff488f34a"
     },
     {
       "path": "inputs/w1/dev__src__lowir__text_parser_debug.cpp.o",
-      "size": 24434,
-      "sha256": "b21052318fa4afa4850fecb1c00927ade44c966f19b43b0387c06ef95b0516ab"
+      "size": 24832,
+      "sha256": "7c197096f93e37ba6e03d51be6af2903ebf0b858cabfca4a290fe4888ae2a6b5"
     },
     {
       "path": "inputs/w1/dev__src__lowir__text_parser_debug_scopes.cpp.o",
-      "size": 13925,
-      "sha256": "3336cd844cd374eedb7a3dc14783f4c6ec8fd35c12afac06bc18166254d4052f"
+      "size": 14378,
+      "sha256": "e5b1f6c653a86d3228f3d5b8c7077bd839818c1640c4aa8e8d108193f93d89ab"
     },
     {
       "path": "inputs/w1/dev__src__lowir__text_reader.cpp.o",
-      "size": 16717,
-      "sha256": "48606198801dcfb816a8cdd3fbc16a26bbcbdd3023a9dace0d3a5b8ca9b383a8"
+      "size": 17242,
+      "sha256": "6c372ea33774aa3e20a8ccf306c611e178c13ceb9fce3ca76052e87dc4b81d4f"
     },
     {
       "path": "inputs/w1/dev__src__lowir__text_writer.cpp.o",
-      "size": 112713,
-      "sha256": "c0a35a745ff190f171f197c926025a159afbce4fe7dd327baeb00d04e46ece55"
+      "size": 115448,
+      "sha256": "84dfb1c1dc4e77a2ac9b553902c89eea39731510253e9f68d27eb59eae708a07"
     },
     {
       "path": "inputs/w1/dev__src__lowir__validator.cpp.o",
-      "size": 80220,
-      "sha256": "00fea54641dd94b7c44d71a313a4524fa3aacf3f1cba22a052d81e7c6e3f8155"
+      "size": 87266,
+      "sha256": "75ffd409a1af9bc539a6032dd1200ecae9fe73ac21c62494682dc6b4bca2adf0"
+    },
+    {
+      "path": "inputs/w1/dev__src__machine__block_layout.cpp.o",
+      "size": 62753,
+      "sha256": "f56a84fdcf056db71145be97cd662c0a553f2643e7ec9eb9dcfa2449876be79c"
     },
     {
       "path": "inputs/w1/dev__src__machine__call_arguments.cpp.o",
-      "size": 10401,
-      "sha256": "50e6d4e67d3adb11a2a57496e7c6664ede3916548acc9e0e3ac75f0c1ed8393d"
+      "size": 10863,
+      "sha256": "e3d6a6764c18cd713f5f4153719e1c601529d0af9489895d5fe0aa8c4c730d9f"
+    },
+    {
+      "path": "inputs/w1/dev__src__machine__exception_layout.cpp.o",
+      "size": 21757,
+      "sha256": "966493d7d2c3beb49470a99595f565dff32a7f158f91558dcf0fe21e3d1d264b"
     },
     {
       "path": "inputs/w1/dev__src__machine__exception_regions.cpp.o",
-      "size": 47011,
-      "sha256": "7172cf8a6ab858205d733c28b5b196609ca36c7a4958e79feb56b1624eedd29a"
+      "size": 49447,
+      "sha256": "a22926bc8164af2048afe8b7927971252d4a639e0636d19b75afa2020b36bdc5"
     },
     {
       "path": "inputs/w1/dev__src__machine__exception_tables.cpp.o",
-      "size": 33995,
-      "sha256": "c626b53d0b42ecdc0ece211bb9512e1186d562db56931afeca74c057ac25841f"
+      "size": 36962,
+      "sha256": "a071f4fbb7558eb8e57722e07959559c05a0782a65be907a2f0cd6cc199d01f0"
     },
     {
       "path": "inputs/w1/dev__src__machine__frame_lifetimes.cpp.o",
-      "size": 14701,
-      "sha256": "50237e1f8492b88b1c0125129f0106a7fd04fefa88bad1949352ba32fba77bca"
+      "size": 19411,
+      "sha256": "9ec8ed98ee45fdb4059d6c381c2c690e1973c40cf139457fbefafd98c1954e0e"
     },
     {
       "path": "inputs/w1/dev__src__machine__global_data.cpp.o",
-      "size": 22641,
-      "sha256": "f80f60d66412f77d6605a5073f40e9ab93a024e85058b8efd43f545040e92bd1"
+      "size": 23351,
+      "sha256": "f4f7e2d3ef720729d17d1c47fb1c954d4d751fe2da40c49f91905b4a723d6f16"
     },
     {
       "path": "inputs/w1/dev__src__machine__phi_inputs.cpp.o",
-      "size": 21812,
-      "sha256": "1c25efed71c78cf1df361c8edcf3b50d87d6245917885fb777d3d4eb80df2cd3"
+      "size": 22159,
+      "sha256": "52dd1678d8b8813d0cac56221b8a79ee5699fcc11c0d0667a05f194405f1a733"
+    },
+    {
+      "path": "inputs/w1/dev__src__machine__register_pressure.cpp.o",
+      "size": 15737,
+      "sha256": "35e9e8d53bab71b66a0e55a8b4ba96250f9a6337dbd56f2f35b63a2d081b3168"
+    },
+    {
+      "path": "inputs/w1/dev__src__machine__shrink_region.cpp.o",
+      "size": 12409,
+      "sha256": "a1f57a71b0f3597f1cde3841913a30a10d30e0224ff6be9a765e0a30447d409c"
     },
     {
       "path": "inputs/w1/dev__src__machine__switch_plan.cpp.o",
-      "size": 18893,
-      "sha256": "d794ccb2627ad5f2db02537cd835c17b4968254b177191dd78eeba5d551aa00e"
+      "size": 19491,
+      "sha256": "3a42dec7c76c7227012d39a054a5baa3854a42e0e731300fd4634c0fd4a9a834"
+    },
+    {
+      "path": "inputs/w1/dev__src__machine__wide_helpers.cpp.o",
+      "size": 26545,
+      "sha256": "18c2bd915bda1d0c59bbf6536959cac94863470b039eb40138a9626df94332ec"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__binding.cpp.o",
-      "size": 44448,
-      "sha256": "750c8451d1109f134e27d1d57c4b7c779d03de22343216df596dcffb5791219d"
+      "size": 79415,
+      "sha256": "0c8efec5f110b94d79da999bc9cc884d8ffe9123ec173e3713b2b0adc33c1d37"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__bit_forms.cpp.o",
-      "size": 15871,
-      "sha256": "b0d1925fdece3322e730efca67c11f368296376220ddb0c05362dcb3970dab5c"
+      "size": 16961,
+      "sha256": "8f2a6406427a745a38966286f009b8633a26d00f499668dc0a15b3bfd1672472"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__constraints.cpp.o",
-      "size": 36230,
-      "sha256": "8f3e6ea4eb7fa6d0f616258765ecf669f870281c7f405893cb72a804ec905256"
+      "size": 42604,
+      "sha256": "cad448fcea5507c6c8bbb6a47230b154851e38da40359a4e54de276438b5d11d"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__control_forms.cpp.o",
-      "size": 18364,
-      "sha256": "2276bf3fbbec2016683c1995111d618430b154f357cb3b27e01a44eecc4c883c"
+      "size": 40310,
+      "sha256": "16a5304b91c78a8dbdaab79b24d31b33a639967cf9bd0631a1b648116cb03805"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__encoding.cpp.o",
-      "size": 36851,
-      "sha256": "1ba0b3bbb36b83374440a67bed496ab16496aeb3509e1bf77eb6b32851ad6604"
+      "size": 50003,
+      "sha256": "4a1cf80eeb9c799ed0a6f08b89d849b6c6aea63083e9d9b929d671448d64697b"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__environment.cpp.o",
-      "size": 25303,
-      "sha256": "89e7c74daea6800108463b97612b800ce5b40364cd9dab048596a63a46ab722f"
+      "size": 27503,
+      "sha256": "59e7784ec5fb49f3e174dd414e72174c52c00a35cddb09e94c3136f6969c0cc9"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__evex_forms.cpp.o",
-      "size": 43807,
-      "sha256": "59d2da74116faf97096e22f2e1a85ce33ffba54f90252eed6352aa60885dcb44"
+      "size": 48047,
+      "sha256": "00a8ce9d14bbcb2f4f3489069b4f616e8b9a8ed4f29341f08af2009780473614"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__exits.cpp.o",
-      "size": 37243,
-      "sha256": "dfef5b947f8ed7e495a5e27881f8deb1e8bb1f59b78b37aa6d531f49802a56c9"
+      "size": 38043,
+      "sha256": "a6a7ff1a14534d18d8a55f1e46c86a7fe1dc2a6867f743e0a9cb34397aaac541"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__extend_forms.cpp.o",
-      "size": 12332,
-      "sha256": "237fbdac812e1abaeefd41249c511b65c01063be91b02560d721f989c78aec98"
+      "size": 12881,
+      "sha256": "df10f3fa378ebf5c57bd4b401dcf8c9fc2c867987e69a760891f5d08f13b4bb1"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__forms.cpp.o",
-      "size": 25044,
-      "sha256": "90f337a15a3d48c714104bd4f7eca28f49ccb617bcf2c26bba7facf0a42676d6"
+      "size": 42255,
+      "sha256": "d520d01463a0362fd2acd777f7b593688f5894ff82842f710e54603c5bb7c346"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__functions.cpp.o",
-      "size": 29613,
-      "sha256": "2c2afea16088d2a847e244e72ae3e8e270b57e047a68f180804296b6a5a81ff2"
+      "size": 32386,
+      "sha256": "90fd99930ea189ac5101183dd710c1713b1147aec4b2ca3279f5bf96be7f6534"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__integer_forms.cpp.o",
-      "size": 17199,
-      "sha256": "11910fb37f86504d1b6871c24d1f5decf7f37474f249cd6e83e2aa883a6c42b7"
+      "size": 18553,
+      "sha256": "c36326062ab6fb894f440f48e6e0dcfbce491c1c3673d432b42e98c19c5c969d"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__mask_forms.cpp.o",
-      "size": 16923,
-      "sha256": "b06452f07167168854cae2a56d8a4db7ce39f2e6466e801d937370dc1073da11"
+      "size": 17491,
+      "sha256": "dc5e86edf03607c4c474fd5b5842f55270e8a756b6081af1818d98acdf601d25"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__module.cpp.o",
-      "size": 71462,
-      "sha256": "9929389790f8cd16ffce7bd5b71b73e4036a48cef4679d3194f3f68003af7576"
+      "size": 194522,
+      "sha256": "0b42f0d164260435563781eae8fa699b19d831b71af48cd8a5926184807e9c0b"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__module_directives.cpp.o",
-      "size": 64925,
-      "sha256": "d923d810ee69a7962d51237c190fa8dab429782ddaa70d19e3b653c1979cd6ff"
+      "size": 149091,
+      "sha256": "3decf7bc0278f7048adec0b33058d1cde0106a3a9659386faf97956a95fa7c9c"
+    },
+    {
+      "path": "inputs/w1/dev__src__native__asm__module_layout.cpp.o",
+      "size": 51788,
+      "sha256": "27268bc124eb823b4eca463d3c2d3cb3a50d0460fb63bc189335393f7b695629"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__module_symbols.cpp.o",
-      "size": 38509,
-      "sha256": "29ffe93e4cedeac5fb62e50dcba7ad2c874e65409c288b8be73222e55cb8f7a6"
+      "size": 81363,
+      "sha256": "1b5f6b423972608ab60dd15dbfda89807d856125ef5f4f67166ab7921544374e"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__module_unwind.cpp.o",
-      "size": 45836,
-      "sha256": "d9a333fe78521dfa6512396d719a3830d764860acc832d689c8a67f27fdb3992"
+      "size": 55428,
+      "sha256": "6af31d823827955dd6d6146b194bbb0c9660ba024cb71afde19e1d2a1dfe45f9"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__operands.cpp.o",
-      "size": 17103,
-      "sha256": "6de552caf5606c989b3702fa90902b6f99ced90331e2110bdebaadbd08f7b5e6"
+      "size": 18097,
+      "sha256": "2d4d47b86a4719437fe8caa61c91254ef863e3b5271a3677a8dc6a9d650db29f"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__unwind_parser.cpp.o",
-      "size": 41125,
-      "sha256": "6ca15ef2dc276f0b187fb612902423f7d4a8b57feb88e83a157a952b8ee32b5f"
+      "size": 45291,
+      "sha256": "3834fb76dcb172bf8c64e8826d236b5f5f0b09db9d723dcd98a4b188a8017550"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__unwind_rules.cpp.o",
-      "size": 17327,
-      "sha256": "b63585630352c6d9ab237c7928c063077a0695c50fc590896071f3a762baa9ae"
+      "size": 17450,
+      "sha256": "7c9280cd49f06f19406d8cc069f67f2a85a7ef9bdc454fa2987134b5e74aa6fe"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__vector_operands.cpp.o",
-      "size": 16847,
-      "sha256": "cf78ed0cca9c849bcbec6ca55a05863aba1653da6ba822d18d1ce6dbe30cc6bc"
+      "size": 19325,
+      "sha256": "ec2e283b249f57b15faaab49a793206719fd9d98034da6922548a43d4bb797b4"
     },
     {
       "path": "inputs/w1/dev__src__native__asm__vex_forms.cpp.o",
-      "size": 36661,
-      "sha256": "1fae7d36d2a2fe171e14d4d5adcad0a23c1a16f27933dcb29d002963aca125c1"
+      "size": 46416,
+      "sha256": "3a70bc2dd385dc7d025f74f13414eedf63247928a46db6d8f1e23612fbd2fca5"
+    },
+    {
+      "path": "inputs/w1/dev__src__native__image__arm64_macho.cpp.o",
+      "size": 35877,
+      "sha256": "73a07d25c5232d0137bca8f5c68788a87073798f4aaef6f66609c77af3d8c1bd"
     },
     {
       "path": "inputs/w1/dev__src__native__image__executable_file.cpp.o",
-      "size": 27797,
-      "sha256": "46755253bbc0169630631fc1e213023ff42128814e27eb797a2d4e4078b3bb2e"
+      "size": 28531,
+      "sha256": "f49f1b7e7158ae1b008973f3be7a14e4c60afed0baadf0e23bc870c78821181a"
     },
     {
       "path": "inputs/w1/dev__src__native__image__image.cpp.o",
-      "size": 31934,
-      "sha256": "9d1b04456bde2ebe1864d78bdc7cb286fd7f8fd5de2e2a9d1d63d8a69d3c910f"
+      "size": 33766,
+      "sha256": "bedeac63c35d9425f8fd647bc3d1a9884d1418ac34e48e1796b2142e770bc37c"
     },
     {
       "path": "inputs/w1/dev__src__native__image__macho_executable.cpp.o",
-      "size": 29691,
-      "sha256": "a2198cd3ddbb1f27eaa2fd359f9fa4b2301949efb7170d2998db0a7b3db27942"
+      "size": 30225,
+      "sha256": "994b94c9dc6d4c29b6d57d34d833d769b15f4584cc2eaad667667ea45a1e440f"
+    },
+    {
+      "path": "inputs/w1/dev__src__native__image__macho_signature.cpp.o",
+      "size": 12936,
+      "sha256": "015e98aa35c16ab19bfb4ffea7c0a2c364dee99037872405ca2827186f87edd2"
     },
     {
       "path": "inputs/w1/dev__src__native__link__linker.cpp.o",
-      "size": 97348,
-      "sha256": "2d9360050bf2b8c78e7126a25408b6ed19f7e0ea640d637e1f4b5cb78cb5904e"
+      "size": 111699,
+      "sha256": "1b5cb464f94c5b2798fcb4b5f340f4a8ae75f054befeafd0b2fc53fc12bdbf95"
     },
     {
       "path": "inputs/w1/dev__src__native__link__routine_builder.cpp.o",
-      "size": 25789,
-      "sha256": "5318a58b9559bd1270e736497f3eb9ba5a083f1ecb5eb8f3d9299d004100bc4c"
+      "size": 26133,
+      "sha256": "fec2bb58c33f7b185a000c1dab0e0970aa9c8890efd6a7019e57bc91ef57c6de"
     },
     {
       "path": "inputs/w1/dev__src__native__link__runtime_library.cpp.o",
-      "size": 125467,
-      "sha256": "353e17ac6452f2bba32f9b2bfd5acbf7516976a641dfc682dcb4e6c2bb5e11b9"
+      "size": 131914,
+      "sha256": "f11bb10015f1fe0d57ad52354823cc6a73094eecc790a4fefac5e82bf98f97e2"
     },
     {
       "path": "inputs/w1/dev__src__native__link__runtime_support.cpp.o",
-      "size": 446484,
-      "sha256": "36855f988d667bc261077ec32c9f960c4af333c82458427f3f4a3746c2d6cf2a"
+      "size": 447578,
+      "sha256": "65db9eedce6e6516a9e162a0976275158cb6847ff0e7e181a3b2fdb50b29abd3"
     },
     {
       "path": "inputs/w1/dev__src__native__object__dwarf_bytes.cpp.o",
-      "size": 5483,
-      "sha256": "b1bd3877fbc65dbabcea7ed38bc1286b2f1229ce260e5336b26bceaafb9974a9"
+      "size": 5411,
+      "sha256": "0eafe156320150b6b49924200a726c0d60890ff094e312847b7a4de220a9cf0e"
     },
     {
       "path": "inputs/w1/dev__src__native__object__dwarf_lines.cpp.o",
-      "size": 32785,
-      "sha256": "a1b1aab2d5dfe8761085358b90de17e4c1e2a9cc5c58eb50fb8403ba50821512"
+      "size": 32976,
+      "sha256": "10c64015962e3bf67cc87b6e406cf1d9e4406ed06c50df198c969b6158479282"
     },
     {
       "path": "inputs/w1/dev__src__native__object__dwarf_scopes.cpp.o",
-      "size": 31020,
-      "sha256": "f3042ff1363acb437171e6c4b6d73d9c3db4cca5ee190613a2c33e4259da2c8d"
+      "size": 31178,
+      "sha256": "d1fa3fb6b981005c0b8ccde0efe96da2a6600691a243099b7ccaddfdf7416765"
     },
     {
       "path": "inputs/w1/dev__src__native__object__dwarf_types.cpp.o",
-      "size": 33966,
-      "sha256": "26a35bda930053cff5e7e80bb575b7ca346ddea0ecc09ec3146ef27f837fa6d0"
+      "size": 34265,
+      "sha256": "be72b4c2938b60712f384088e40e68dd6337db06449a2e50362f14b9458816a0"
     },
     {
       "path": "inputs/w1/dev__src__native__object__elf_object_reader.cpp.o",
-      "size": 39388,
-      "sha256": "77ced5e44a73700fa67fe5e22a457c1c1cf7e8a2eea98ad0855abee8dde6b621"
+      "size": 40479,
+      "sha256": "eedaf62bc0b8c5846297244e461ccb9b05e9ea93a723c1dee92035af9dadc13b"
     },
     {
       "path": "inputs/w1/dev__src__native__object__elf_object_writer.cpp.o",
-      "size": 62549,
-      "sha256": "cbefe30c83228c016c96b3dad206671c6a38257216faf907a306632d55a3ffcb"
+      "size": 218318,
+      "sha256": "3be9b508979d63757ad34fe3319125ca36194e9a2053a7d25f44d7555a1fd9b5"
     },
     {
       "path": "inputs/w1/dev__src__native__object__function_census.cpp.o",
-      "size": 8737,
-      "sha256": "47686fb02350db65c2b62b69504fd6ce6552f89d645122b20700af2bbc24fbd8"
+      "size": 9219,
+      "sha256": "1554d7514e84c17addb7d082f6d321092478d32ce77f822a298e046398371260"
     },
     {
       "path": "inputs/w1/dev__src__native__object__host_unwind.cpp.o",
-      "size": 83514,
-      "sha256": "a362a53ad7957a173f1cbe0e13b1bea9bf222ac101eeed3f183736699063b762"
+      "size": 95109,
+      "sha256": "bf0aec3cb2ccba84f06b05f173bcf8305b094d3f8a2775e59c2d1d7fb6f006af"
     },
     {
       "path": "inputs/w1/dev__src__native__object__macho_input_relocations.cpp.o",
-      "size": 9261,
-      "sha256": "a307075406f20c5d2895f3d056200b144855bcb9444112a72e06d5c1f6aedc70"
+      "size": 10728,
+      "sha256": "3d928f705b4bee9958035c082edff96c61ca21f3eda9691462d06c45c557f41f"
     },
     {
       "path": "inputs/w1/dev__src__native__object__macho_object_reader.cpp.o",
-      "size": 50685,
-      "sha256": "5388e155ea144953633ae7c6924b3e11de8a2a9cff1f84b469b2cac41f65ae91"
+      "size": 54428,
+      "sha256": "c18a7f9b09ac174abcf2bf26f8105e60f20206b40a8713c394021371fbf19efe"
     },
     {
       "path": "inputs/w1/dev__src__native__object__macho_object_writer.cpp.o",
-      "size": 70108,
-      "sha256": "a556f1200ed63df26b646abffddcd8e2eb8ce4a6073a5a71e4ac889d8f4eed11"
+      "size": 71750,
+      "sha256": "b746eaaec4a95f111650e543ab15232136abf0994ffd5f5cb16aaf98f5f89189"
     },
     {
       "path": "inputs/w1/dev__src__native__object__macho_relocations.cpp.o",
-      "size": 20612,
-      "sha256": "61d2a6e03fecd013b5130c5722f1aaf1f7370c2b228d29ee3459b7ad991d6779"
+      "size": 23120,
+      "sha256": "fda139988fce10a6d69fa95471644bf8d6b8190d3b4057e76bb8329b9e7ece34"
     },
     {
       "path": "inputs/w1/dev__src__native__object__macho_sections.cpp.o",
-      "size": 53591,
-      "sha256": "919e5d33933f07691e7001c30b69ba6aecfccc9557b47fbe5a51c6f0479a126b"
+      "size": 69040,
+      "sha256": "50e49d0f8666700ba3683a97926d8f9f719849e6c06152cd8d42d373890d0498"
     },
     {
       "path": "inputs/w1/dev__src__native__object__object_compiler.cpp.o",
-      "size": 157819,
-      "sha256": "21dc4ececa049e5cd37cd061e628004727d43c33fba7cf56c148e48e5bde0e83"
+      "size": 206096,
+      "sha256": "bb490147ace837a791d0c182459f33ef80b446b3d270bc954ce2307d643a091a"
     },
     {
       "path": "inputs/w1/dev__src__native__object__object_file.cpp.o",
-      "size": 17227,
-      "sha256": "629d2f53a907ee729644fbb7f60a087f8917e1d65d1dbd6173bd592290f636c3"
+      "size": 18167,
+      "sha256": "1a245a96fe8d990ce7e9329c7f2d3fecd3a42e77ed501ea254afd2d30cf8ea7b"
     },
     {
       "path": "inputs/w1/dev__src__native__runtime__cpu_query.cpp.o",
-      "size": 20930,
-      "sha256": "7492b81af74bde21543cfe446fb38face16e28204a2d022ee1b1ea15e1d09749"
+      "size": 25550,
+      "sha256": "1ae296a4310b5549cbf6a1eca4fcc0d88eafe7633a80d592360629169b7227bb"
     },
     {
       "path": "inputs/w1/dev__src__native__runtime__runtime.cpp.o",
-      "size": 71851,
-      "sha256": "4cb93282be1601243fb6b0cfb34a705ceb1376c429c895fa210dafd315091321"
+      "size": 76770,
+      "sha256": "a1f94a71528aad828c0b2eb1ae14499a02e32efed096fda4749ce93a20ca13d9"
     },
     {
       "path": "inputs/w1/dev__src__native__runtime__tlv.cpp.o",
-      "size": 16783,
-      "sha256": "9947e5cb2f2bf653e562db28f4301009a7e9f38d3a0672b49b76c80688849548"
+      "size": 20722,
+      "sha256": "a48f9cad5438f98c27d3eb8d17f8df4062dd9e68ec39141556a939a056d6ae31"
     },
     {
       "path": "inputs/w1/dev__src__native__select__allocation.cpp.o",
-      "size": 121691,
-      "sha256": "6f570d6b7516f8ae80f5c3d69218bbf7aae237072c5eb846601618a9cd4f4b0c"
+      "size": 122922,
+      "sha256": "f8b3b542e95db3a03a846dcb088f5b9260eb64c2e0e0f28a5e5324144ab87064"
     },
     {
       "path": "inputs/w1/dev__src__native__select__analysis.cpp.o",
-      "size": 207903,
-      "sha256": "358466a8e18d0755ee6c32f86ee489c161dfe275d09263ca1ed8abbe3833f75b"
+      "size": 205679,
+      "sha256": "f4fb94be4fcfb8c142e76885b91b7d6bec3099e939a6d2d0086bb99e883d0e77"
     },
     {
       "path": "inputs/w1/dev__src__native__select__assembly_transfers.cpp.o",
-      "size": 30018,
-      "sha256": "eaadb5e4bf0d1aa4ebbddc8d5e5a9f3d654d12e975ef4271d44bcf1bff553ae3"
+      "size": 30868,
+      "sha256": "f41935210a8c57b35e05c82c41b601ef9bbe24e6c15f63933f843445053ca8d1"
     },
     {
       "path": "inputs/w1/dev__src__native__select__block_placement.cpp.o",
-      "size": 85974,
-      "sha256": "83eebaee46830445db3a558918a441a7139301c0868d70a985ffddc1fcf120e7"
+      "size": 85354,
+      "sha256": "fb30956fe299869d9810253f7774c09c624ab991163e686c301c0781da8be032"
     },
     {
       "path": "inputs/w1/dev__src__native__select__branch_layout.cpp.o",
-      "size": 39930,
-      "sha256": "c7b607be15240bdb910519c581ddbe981e17253524d51a98b8c4e1cc87292ac2"
+      "size": 40280,
+      "sha256": "49e8f2ddd730c3fa99096f1acebb505062a5c33599a3de756c0a8f48e7d4938c"
     },
     {
       "path": "inputs/w1/dev__src__native__select__call_abi.cpp.o",
-      "size": 24991,
-      "sha256": "430e218daed7fd4e5059fe3bb5509b8aaf7e1029c0b326a30a33210a276f3a47"
+      "size": 29224,
+      "sha256": "db44cd09ace3b447fc29748ba2338865ef12575cc524d443ace667d2ec94469f"
     },
     {
       "path": "inputs/w1/dev__src__native__select__constant_stores.cpp.o",
-      "size": 12022,
-      "sha256": "9c8d540f3e2de92526e986a8cc4d6ded51d2e934521538dbde90bbe8a9c908b7"
+      "size": 12504,
+      "sha256": "4d16fd818cefe82e7967f16d0a5edc330ed13ab5d9ab468507ef139f73fe8e6c"
     },
     {
       "path": "inputs/w1/dev__src__native__select__division_width.cpp.o",
-      "size": 22456,
-      "sha256": "1303bfc9e62e4a1e30a9402888b1228b401266ad7f5533c66c3d5280e44eafa2"
+      "size": 23035,
+      "sha256": "6e102cae62684972d1871f234207feffb0f6267a50502de2458f4d92645ccc24"
     },
     {
       "path": "inputs/w1/dev__src__native__select__edge_moves.cpp.o",
-      "size": 22170,
-      "sha256": "0580f4046d526327fe845c8fdc99bb903fbb9e87aa8cf92e416827a4c8a4a0ef"
+      "size": 22427,
+      "sha256": "a8809e553b4c05fbe44f86170d22472cd35b5c6d2b25eedf842f364556cada2a"
     },
     {
       "path": "inputs/w1/dev__src__native__select__emit_assembly.cpp.o",
-      "size": 47085,
-      "sha256": "6fa0131ef8b554060df12afaf8b3e56bbf5d9c59f117556fe2caec00a29a2423"
+      "size": 58466,
+      "sha256": "dd71dd46531df6a110c99512d6d32edd08881c19070eaa633aadba3bcc780dea"
     },
     {
       "path": "inputs/w1/dev__src__native__select__emit_calls.cpp.o",
-      "size": 116219,
-      "sha256": "cbd07ad0f5126754dc2904e364c081f2ed7703b807d88a4ce9a864a31ae62236"
+      "size": 119715,
+      "sha256": "a0a4fb113270b1bafd182081cf26d14088a8d7001816b8c1ee3f429b7152cabc"
     },
     {
       "path": "inputs/w1/dev__src__native__select__emit_control.cpp.o",
-      "size": 94526,
-      "sha256": "910a2cbc409e6eb6c4edf4c22301fe492d33e6534bf4bc73e92d63c089fd53f1"
+      "size": 95774,
+      "sha256": "b08d77f6e26912dc8c9e8edc2ce07474aadf17e0b409767b70b8990318dcdccc"
     },
     {
       "path": "inputs/w1/dev__src__native__select__emit_convert.cpp.o",
-      "size": 18973,
-      "sha256": "face106cc8be63c89881ea2a08cdfca8bd35e023e49b79c34eb55c57e6081b84"
+      "size": 19745,
+      "sha256": "234ba843dea755e57e595c48ff7d9962bd98ede2b084462263d0ff2832db1ca2"
     },
     {
       "path": "inputs/w1/dev__src__native__select__emit_divide.cpp.o",
-      "size": 27648,
-      "sha256": "aa284394903ceffa509719217096a38dab46f476c49f5f4f22b258fc15afd728"
+      "size": 29753,
+      "sha256": "34c442ccfe26ac3a1f07aa2425e5f5491036d1f6547e19e402ad612b05adb892"
     },
     {
       "path": "inputs/w1/dev__src__native__select__emit_memory.cpp.o",
-      "size": 26608,
-      "sha256": "895af998cd29797d06098890394b527e0ad672b930fbc872192ed8e51c2107f4"
+      "size": 27626,
+      "sha256": "6e4154f5d05c48f736bf8ae13e805efef4a656ddd2a69bc37882a82a8ccfe0d7"
     },
     {
       "path": "inputs/w1/dev__src__native__select__emit_values.cpp.o",
-      "size": 74321,
-      "sha256": "913bdf345e248c56abab708a1fe1add8e4e74f42791e0ba438eaf7a8e42fd6d8"
+      "size": 78996,
+      "sha256": "e2b3821998a69179624bb21850b0241cc771fc02fe80b935498728b6e75c3a8a"
     },
     {
       "path": "inputs/w1/dev__src__native__select__emit_vector.cpp.o",
-      "size": 17133,
-      "sha256": "5cc4594f931a9ea770ebf8755f9dfc84230355b5534563ba9e80825ae0373ebe"
+      "size": 18116,
+      "sha256": "004e67a208ed69aab09f6024ede73ba71d215be95675d5c2e8c998a08f18fd71"
     },
     {
       "path": "inputs/w1/dev__src__native__select__frame_extraction.cpp.o",
-      "size": 16766,
-      "sha256": "f8b63bbb80f5959b05aff4ce1a88bf3b5b03037178ad25a90bfffb1afe0e9802"
+      "size": 17111,
+      "sha256": "2c08ce3629a7620930e62580580d882922d646dc14b955a77245916f33aa28ba"
     },
     {
       "path": "inputs/w1/dev__src__native__select__frame_layout.cpp.o",
-      "size": 135987,
-      "sha256": "14e2fbc5d1c389043ea762ab30c4833ef1a1bc85ec2605d0464c75c3156e2b6f"
+      "size": 192984,
+      "sha256": "2fbda02584ae68cf4c00316d8b9a325bfa92a07d71f58001ff8f9f3181bba48c"
     },
     {
       "path": "inputs/w1/dev__src__native__select__global_allocation.cpp.o",
-      "size": 70720,
-      "sha256": "d1a6a16d15cc38187fcbe46fd9c849219f8185df101a69d1b4a22ddf10e500e8"
+      "size": 73466,
+      "sha256": "d37180478839695e691fe23adf65fa1f8c97954f4315efe4b9de59e1aec542a7"
     },
     {
       "path": "inputs/w1/dev__src__native__select__host_eh.cpp.o",
-      "size": 21888,
-      "sha256": "c25f50dc14e4af9e0edb5ab17e29671faf3aa4883624287574e7d3a32f51b745"
+      "size": 22443,
+      "sha256": "2bbeadad99e6f75e57764620bd532f7f6913af18e24d89c8a1329fd5bb172197"
     },
     {
       "path": "inputs/w1/dev__src__native__select__host_eh_tables.cpp.o",
-      "size": 10622,
-      "sha256": "355c59fe5fb82e92f0b1969b0ad4bf7f2a754e68846df5a90061d7ac9ea6c571"
+      "size": 11207,
+      "sha256": "6923010d778ad34f723917b5fca751a2fadaec3084e04cf48407b6afbc7883b6"
     },
     {
       "path": "inputs/w1/dev__src__native__select__loop_layout.cpp.o",
-      "size": 21629,
-      "sha256": "fe768018e381c0f3c190f614697e82f860da12f6a8d2659fac27b3e68f00959e"
+      "size": 22010,
+      "sha256": "97c62fb47b22cfdd9b83d9242374d2f2189f590d83065a7a182b442845c26b78"
     },
     {
       "path": "inputs/w1/dev__src__native__select__loop_split.cpp.o",
-      "size": 79493,
-      "sha256": "7010cff0880afeb9564d1354582920b860dc85ff40a414260adb89c0485c68c7"
+      "size": 79605,
+      "sha256": "b3ddb3c380eafb85b73affa00f19a16966dbf0a33681ad8ee5136aa9e147a043"
     },
     {
       "path": "inputs/w1/dev__src__native__select__mir_cleanup.cpp.o",
-      "size": 148887,
-      "sha256": "704d5803f785e6779f049244fd4068115cebc26fd2c2fe068b4bad6b4e1c04ed"
+      "size": 153625,
+      "sha256": "b9121212da0029053f1687af99b2383051cf33590d1233ade765b809df8a81f9"
     },
     {
       "path": "inputs/w1/dev__src__native__select__mir_facts.cpp.o",
-      "size": 9415,
-      "sha256": "7df3727b4cd83dc76264938b9341615bd5880f44299421430a2f57f201206e0b"
+      "size": 9897,
+      "sha256": "0f3d7c3f2119da593af33bccd8ad0b417d03bb1a74fb3520c9742504b24c5e87"
     },
     {
       "path": "inputs/w1/dev__src__native__select__operands.cpp.o",
-      "size": 90232,
-      "sha256": "1bdfe46aaa79bdd6a0c145b8a78a17ad38e640991b5fa050fb99f7b138a2304c"
+      "size": 93123,
+      "sha256": "fba2c121cc9d2c7d44ca7439f23a01526be25351a6fad65e7b481369aca1b1ac"
     },
     {
       "path": "inputs/w1/dev__src__native__select__register_allocation.cpp.o",
-      "size": 300071,
-      "sha256": "26a39e35bbb465a2a28cf04e12e7f0cf72fd6b6f4928daea8b7bcf01849deb3d"
+      "size": 324559,
+      "sha256": "349229a48b5cf5ea229d89ba3297a0794f19b5c24550df117237fd76be872592"
     },
     {
       "path": "inputs/w1/dev__src__native__select__selector.cpp.o",
-      "size": 22561,
-      "sha256": "02f722cee24349bc785cd7c1d6ab0677a5b5f21bd7bfc6a3055239116aee7647"
+      "size": 22968,
+      "sha256": "5cc03a09b1abad0014105ec5fb5c11b8ab08094e1baa1566e583201bd1bc7177"
     },
     {
       "path": "inputs/w1/dev__src__native__select__shrink_wrap.cpp.o",
-      "size": 58640,
-      "sha256": "f22cb45a1689a97da5446198def7264692731161cce159181b6f6424a4005462"
+      "size": 54125,
+      "sha256": "da3ae7142ed261270586c21669943fb0ef019b3301bba2f7c1cd0ba9779615a0"
     },
     {
       "path": "inputs/w1/dev__src__native__select__upper_halves.cpp.o",
-      "size": 19817,
-      "sha256": "bd19095e1c83539a2a5fcd8dd2b87349764a46ddaa3c93b33c9d6da211fe04f4"
+      "size": 20278,
+      "sha256": "fb11496507ae14e172b88d54cb6abc8ad9c0e32aa547db40a04e938533f6e192"
     },
     {
       "path": "inputs/w1/dev__src__native__target.cpp.o",
-      "size": 2565,
-      "sha256": "50510346c414f897551ea4dec50869f269107e4c9137dff524c9efdc379a0e85"
+      "size": 2765,
+      "sha256": "75f8d572036235ec1b80dafd78f20465cec42f64fdd6567b7d9eb14c2b00acfe"
     },
     {
       "path": "inputs/w1/dev__src__native__x86__assembler.cpp.o",
-      "size": 43000,
-      "sha256": "b61c5bf6e565f8c9f9f79320aeaef7dc8b71c50e9e1b5c8c14aa7675476a846d"
+      "size": 87360,
+      "sha256": "1b1e14b1428a25a8996b6fe44b8fe56191e9933c9afe6fe3c0bf31d17940daf6"
     },
     {
       "path": "inputs/w1/dev__src__native__x86__emitter.cpp.o",
-      "size": 110921,
-      "sha256": "e81c854fd379d369688778fe6167118008cc11eaa6b1541411fa7bfd04a03f2a"
+      "size": 131646,
+      "sha256": "0c18a3a45692b48d09f259fe8f8c009505ff1fe9db510e009e1e77b32ed9fcf5"
     },
     {
       "path": "inputs/w1/dev__src__native__x86__emitter_floating.cpp.o",
-      "size": 30392,
-      "sha256": "b3769e04a20de8a807831a578cf45014912d4775f1e84ab08f45c65185c49b15"
+      "size": 36467,
+      "sha256": "64fbc026da77ff786c543b28e4ea797f1dfb6838517708375d41a8167cc9e575"
     },
     {
       "path": "inputs/w1/dev__src__native__x86__emitter_memory.cpp.o",
-      "size": 42519,
-      "sha256": "4a70015e16095a10a8d21ebadc21121e2a5d7089dc1574482bb22c239d473187"
+      "size": 50216,
+      "sha256": "da6a8d17b25a7582de6a5a28444d1bac744286fa5dc82392cbadb157c3f32c78"
     },
     {
       "path": "inputs/w1/dev__src__native__x86__emitter_vector.cpp.o",
-      "size": 19795,
-      "sha256": "dc3036bd9ed75829800f1e39790195561fb13f82ccfd55cde9e104340cc0f0e8"
+      "size": 21590,
+      "sha256": "1a9966be4ed85b4d83f102fd5f668df84337541ca8800ceb2bb303e5902c1d72"
     },
     {
       "path": "inputs/w1/dev__src__opt__address_sinking.cpp.o",
-      "size": 34768,
-      "sha256": "eead24bfded1bfd206256ffc8c872984a99ff31ff4cbbdf75302cafced3d8b22"
+      "size": 44768,
+      "sha256": "bc12355129ad1c61eb51a809bc302c868093cf2daf5e59fbe8fe88dcca02e7fc"
     },
     {
       "path": "inputs/w1/dev__src__opt__aggregate_boundaries.cpp.o",
-      "size": 30978,
-      "sha256": "a86a3f32740c2abb2d0638d093d8b59b382ab3907332f3dfb4e07459ac174f79"
+      "size": 33003,
+      "sha256": "4473d67a677e3532ce2ca7684d36d06e0403cfe498428873730ae9ac64bb9d86"
     },
     {
       "path": "inputs/w1/dev__src__opt__aggregate_slots.cpp.o",
-      "size": 189889,
-      "sha256": "b8a64e413ee3130d50ec70c95e7692c5543ea787efc88f1d700c35b2ef2a6a6f"
+      "size": 196780,
+      "sha256": "8a75039281d6c7bd1f81adefba02621332b010efd9404dbe8d54c4aa0f1d9274"
     },
     {
       "path": "inputs/w1/dev__src__opt__allocation_origins.cpp.o",
-      "size": 21408,
-      "sha256": "148e694be36654b4e182a0c8d44051e8e3797a6bc715ef6b2feb955c5c4f07d9"
+      "size": 22078,
+      "sha256": "29efb1f9cacb6049602d369696602e5be407417f89536a803138e125c500a8fa"
     },
     {
       "path": "inputs/w1/dev__src__opt__bit_recurrences.cpp.o",
-      "size": 35690,
-      "sha256": "69c8080845234301c21329e1bcb3b39bcd0036f602077c655fd5ccd64662ff43"
+      "size": 37957,
+      "sha256": "d7ffe7e3f68e5221d9af833ff62fd565f818d68bcbd970cd4686ec05c23a4df7"
     },
     {
       "path": "inputs/w1/dev__src__opt__block_lanes.cpp.o",
-      "size": 96574,
-      "sha256": "ab7024af5867873bb2182c17624b384f80669c611d3f0817ed47ac368bd00681"
+      "size": 135524,
+      "sha256": "56d41ba7088a1b66e1dad36f515a7730d84e480c1242f5f276e4dc75c4443766"
     },
     {
       "path": "inputs/w1/dev__src__opt__call_graph.cpp.o",
-      "size": 45302,
-      "sha256": "acecb3a92975c53cd0ca872fec3b55815e963a56f3d18ffd70b2f01ef5672400"
+      "size": 58282,
+      "sha256": "81362c0f397dd8a41760566dc5b1f41b8c718de93df6f82b79e0a71f87b13ef0"
     },
     {
       "path": "inputs/w1/dev__src__opt__cfg_cleanup.cpp.o",
-      "size": 74836,
-      "sha256": "bd1ff7daade8c34b2ccf126252183cae0423cf9f43a6e451775282d09cd62e4e"
+      "size": 81594,
+      "sha256": "904aac1f0045c807b5d1f31b5857da4c1808054310e116ed4d150cc20b7ca9c0"
     },
     {
       "path": "inputs/w1/dev__src__opt__code_sinking.cpp.o",
-      "size": 76807,
-      "sha256": "785be612436f9551ef499b95de0f416e6748d8ca945226a1935783729155717b"
+      "size": 79525,
+      "sha256": "43d7ad45a769647ca431d302d9ab00fbe75107d2eee149093f6e869afc053f47"
     },
     {
       "path": "inputs/w1/dev__src__opt__constant_propagation.cpp.o",
-      "size": 45200,
-      "sha256": "cc3c61ee5f98c7a44712fa7619c5c489e00520e759c14564cdde9309bbc5232b"
+      "size": 45558,
+      "sha256": "27340caab656ea6078f0f5cbf78370cb3d2f6afdb5ecfd69620c349145afa0ff"
     },
     {
       "path": "inputs/w1/dev__src__opt__copy_coalescing.cpp.o",
-      "size": 75208,
-      "sha256": "ec38252d75f3863cb44ebdcd837785cf42d1bccc621db887763e85fcb5b4c6e1"
+      "size": 77063,
+      "sha256": "4f6d8342f43f4a2ca7373b94f9f0f4473746a988ec22d5eb20fc3130b9063f78"
     },
     {
       "path": "inputs/w1/dev__src__opt__counter_ranges.cpp.o",
-      "size": 29440,
-      "sha256": "ae44550ff0c3b211295b2ed047f97b7b4c8845fe479a8e41d5fdf6272c264d52"
+      "size": 31331,
+      "sha256": "1ed6357a2808d8b9ad0de902c90e0da1041f131e0a03dd178412c084c2509fd0"
     },
     {
       "path": "inputs/w1/dev__src__opt__counter_widening.cpp.o",
-      "size": 37272,
-      "sha256": "6e1d0e30cef5af3eace182c03c009ea315484a44488b0f510e5dbc58c27339dd"
+      "size": 79571,
+      "sha256": "752807dffcb6efc8ce8c789abb0f4d5d8df3ed5a96d8991a366ab350a32a81d6"
     },
     {
       "path": "inputs/w1/dev__src__opt__dead_code.cpp.o",
-      "size": 13583,
-      "sha256": "ec1e0a9808525a3c186bb5dc2fc0d52a1e42311421fabfe7f7204b9a9b8d828c"
+      "size": 14155,
+      "sha256": "7978b91b6ad97625e97ad5201eb928af3e81b39eb78ec8e6edd695a54fa084e0"
     },
     {
       "path": "inputs/w1/dev__src__opt__eh_regions.cpp.o",
-      "size": 26934,
-      "sha256": "c507d910c91e31c383f39bf8d82db9184db4abb75c31db5186f2110f38c60971"
+      "size": 31036,
+      "sha256": "2ccd2213c6747daff1ebcc7406a949559c01e29bba7e2e1a3c33e26c15af6967"
     },
     {
       "path": "inputs/w1/dev__src__opt__field_access.cpp.o",
-      "size": 50298,
-      "sha256": "938778d82d9dcc409a8f81c24307adb17b7703f252a08ccc2ff79223ccb20e41"
+      "size": 51055,
+      "sha256": "eba864ba90cf4fb040905027dd90991dc081100ee34a9026e8f4681dd6888166"
     },
     {
       "path": "inputs/w1/dev__src__opt__fixed_allocations.cpp.o",
-      "size": 17960,
-      "sha256": "5c55430b69f6e4575357435d1ad7f8f0538f3b49647c8ec356969f64a3722b4e"
+      "size": 18776,
+      "sha256": "5e92a310efcbcd2f89400be521c895abb1707653e1b24c0369adaf428cc90167"
     },
     {
       "path": "inputs/w1/dev__src__opt__function_ir.cpp.o",
-      "size": 107869,
-      "sha256": "af7fac7c8bd7bdd96192e53f71a25d016fec116ca2ed6c236e89c9ed2b773a4b"
+      "size": 125729,
+      "sha256": "9d60140762b04486a414b208613791334dc097eb0b7db29aeb3b239a52b38f36"
+    },
+    {
+      "path": "inputs/w1/dev__src__opt__guarded_records.cpp.o",
+      "size": 21392,
+      "sha256": "212419f04df8d656309ce79d383938d0725e15592a2357987241df6acfd57475"
     },
     {
       "path": "inputs/w1/dev__src__opt__inliner.cpp.o",
-      "size": 181638,
-      "sha256": "3ebd4d05455a99c82ec445d318ea0d9225398d55f5e41bc4345e27a8041961ea"
+      "size": 205506,
+      "sha256": "84cdab6360889d8bde28a6202972412278b8272538b1cf005ca46d3e7cfee872"
     },
     {
       "path": "inputs/w1/dev__src__opt__integer_patterns.cpp.o",
-      "size": 48510,
-      "sha256": "c777ab30fdf009f798ca3eee202ffd7b36329f01ffeb1b8fc38227203d55ce7f"
+      "size": 62454,
+      "sha256": "6a2ec6d398bf0b3b3f324d870968f6d84eb978807b7bed0517f25fc3298a3058"
     },
     {
       "path": "inputs/w1/dev__src__opt__interprocedural.cpp.o",
-      "size": 100362,
-      "sha256": "e3d4be05cb3c2306941f93b8892ad61a11e4dfb46bbd5b899865245909c69ac8"
+      "size": 108117,
+      "sha256": "d810548ecfdfa9eabf98a0c97d26173aaf7f46de07fe23c206b2e7bae0f4ad06"
     },
     {
       "path": "inputs/w1/dev__src__opt__jump_threading.cpp.o",
-      "size": 257548,
-      "sha256": "c1c9f185c222dca57876317287ecffd3eb4c604a7de3c792e739a815f08a9574"
+      "size": 268227,
+      "sha256": "6bdb8e34450c83f1f7b2143fee198c6db566999154940110e5ca72b34a1cb8e3"
+    },
+    {
+      "path": "inputs/w1/dev__src__opt__known_integer.cpp.o",
+      "size": 20146,
+      "sha256": "2caa8846bf5c7898f4fc4a81c21cd5b83edf61a2f8b97c6be230852a7cc425c3"
     },
     {
       "path": "inputs/w1/dev__src__opt__long_latency.cpp.o",
-      "size": 23740,
-      "sha256": "17c49bcb59ac5310ddac26df6d2e3d40e3cbf5048223be8225ff32d05ac9da00"
+      "size": 24492,
+      "sha256": "0e4b6ca46eb1093f83a1c74a3df65730dc172c704e1d8e8bc66789013656fb82"
     },
     {
       "path": "inputs/w1/dev__src__opt__loop_interchange.cpp.o",
-      "size": 51984,
-      "sha256": "7495ed48efbd86667868f78693156f8b479e80f846d805bd0eba08c09a6acaa8"
+      "size": 54243,
+      "sha256": "c523e8eb402861d2428d3cf32604723161a3b3e5f972272caac46c38f1f00d36"
+    },
+    {
+      "path": "inputs/w1/dev__src__opt__loop_lane_packing.cpp.o",
+      "size": 72424,
+      "sha256": "920db62be9cf93e04eb922002f1be02f783f643dce54768969a6eb07249ddffe"
     },
     {
       "path": "inputs/w1/dev__src__opt__loop_literals.cpp.o",
-      "size": 21027,
-      "sha256": "ca4ff6ddbfe8fcbe9b64d4a7f219cefcf6e96da2c00b479a3448c49acf7c7790"
+      "size": 31719,
+      "sha256": "f8519ea183919db330a6801f20c50550fbc6e928c4d1f9e80dc8da5cba34ed93"
     },
     {
       "path": "inputs/w1/dev__src__opt__loop_load_cache.cpp.o",
-      "size": 24153,
-      "sha256": "68af498cf3c87da32e7eeba74080e50ca007626b1c0e29c583a94e2b4edc90c5"
+      "size": 46051,
+      "sha256": "0de3eb57e16aeddf65e31e5c8b3de8d9b85d1e52ddb8e9bb5465d4ea29afba93"
     },
     {
       "path": "inputs/w1/dev__src__opt__loop_motion.cpp.o",
-      "size": 22196,
-      "sha256": "7019b070d78b97177e3c8ba1a81d64bd2d6f9dddd1e2b13c01268044e4467aec"
+      "size": 42443,
+      "sha256": "3b61f66dc379a1d55fd68b075f36b02ca37b6a183ebae77aea91921c11957563"
     },
     {
       "path": "inputs/w1/dev__src__opt__loop_passes.cpp.o",
-      "size": 273864,
-      "sha256": "fde29ea963b16552442a319d70f963e554c16c25412247786eda9b420f11c96f"
+      "size": 261986,
+      "sha256": "3585e836662bcbe71619eb4a476e35c0ff943afb24f18e34d68ec17a51802925"
     },
     {
       "path": "inputs/w1/dev__src__opt__loop_rotation.cpp.o",
-      "size": 58889,
-      "sha256": "ba702a57fa41f5588a34cf0db88474fb2d21b9e277ccc68bbf7c9fdcaad133c7"
+      "size": 67113,
+      "sha256": "08ef95436a98f8ddef8bf1805b1c7c82974378797bd17e12c0e8cb5543f8ce87"
     },
     {
       "path": "inputs/w1/dev__src__opt__loop_unrolling.cpp.o",
-      "size": 99026,
-      "sha256": "2c726ef5fd8c00a0910d0a965bc748f7f671d42d3217d34f7b46f74aedec9f75"
+      "size": 167462,
+      "sha256": "877b1ba6e908dd585a2a5f448bb5095807560a536923f585779e499f317a91bc"
     },
     {
       "path": "inputs/w1/dev__src__opt__loop_unswitch.cpp.o",
-      "size": 50958,
-      "sha256": "82b0e816f59487ad593f1267d65734317cd67a9ae4ccc396f7b19c7dcacba3f4"
+      "size": 52091,
+      "sha256": "4df652e1b6707ea3fd0c2170daa4fc310af2db63187732e487ddcfa4cc550c52"
     },
     {
       "path": "inputs/w1/dev__src__opt__loop_vectorizer.cpp.o",
-      "size": 215302,
-      "sha256": "44db34605ed53030d2b1a6967f8b97647b6dedda9291fc5f12e56f6e66e00685"
+      "size": 230447,
+      "sha256": "65f14adcc0ed8b13425bc2753725f3100f3dfa0752c21e351760a1808d162112"
     },
     {
       "path": "inputs/w1/dev__src__opt__loops.cpp.o",
-      "size": 58776,
-      "sha256": "8fc39e8c20428aaab9a7e2e86da0d92991cfaefa1adf2f58317808a1bc8f0f2a"
+      "size": 71370,
+      "sha256": "8873aabad2008dd2f71003fb761484af3dc81fa1cf8e37b1e80860c22ac7c841"
     },
     {
       "path": "inputs/w1/dev__src__opt__math_calls.cpp.o",
-      "size": 39587,
-      "sha256": "0fb0fce73467f3ade40b4012c5e3c3b65340407e5e47ca7f24d11ebfb582edb4"
+      "size": 69032,
+      "sha256": "29e65d54384ec40925391f95bbb0587a221e47bb067e7292337923d9c33f0d58"
     },
     {
       "path": "inputs/w1/dev__src__opt__memory_forwarding.cpp.o",
-      "size": 205242,
-      "sha256": "fcb0cfc30ba1fae4ef1e8c54384061543b14ce390a846fa950a3346f5d2ec609"
+      "size": 209102,
+      "sha256": "c239f77ad06242a050bb155bbe3230204a9af710ab811e7e6c1ee44e5775a50f"
     },
     {
       "path": "inputs/w1/dev__src__opt__null_edges.cpp.o",
-      "size": 17634,
-      "sha256": "84f798fef3d744e42365218816d5551f45170ed1a58b3b4ca39f44b996e5acf6"
+      "size": 18218,
+      "sha256": "1c3a8efbcb5317ed7e55b242146a85f140c4f48cdd83ba06b3bc4d5cfa16bb0c"
     },
     {
       "path": "inputs/w1/dev__src__opt__object_aliases.cpp.o",
-      "size": 9489,
-      "sha256": "7e26edc323176fdab13a88a1bce7cbbab034582509bcd9404b1e0e64b491fda1"
+      "size": 10049,
+      "sha256": "0f8482ac4b8e786b7739b45b72fade5b2b8c333f42ea0019b00d8ab7b8d035af"
     },
     {
       "path": "inputs/w1/dev__src__opt__optimizer.cpp.o",
-      "size": 127022,
-      "sha256": "cb5021057bc894f63a8b37e8d2d4a5198ac6bd1c0e46e70b83c1b2634841bf78"
+      "size": 147293,
+      "sha256": "b773362b187397fc1da1616cd9672f0e32db02152966d78d03aa85e02af6d5e7"
     },
     {
       "path": "inputs/w1/dev__src__opt__packed_loads.cpp.o",
-      "size": 10872,
-      "sha256": "edddc2ae15d74433838d9c0a0d836bcb1f2ba1ecb28b78377e6049f819a9aa17"
+      "size": 14838,
+      "sha256": "a9252720dab94e2b038b429a3fef80f2c913825f005e796c8464e88a95cbb7a0"
     },
     {
       "path": "inputs/w1/dev__src__opt__phi_equivalence.cpp.o",
-      "size": 45872,
-      "sha256": "e1f304318ab5fc79992538d0873d8f3c335b2690771d78ec21a02f2679df6d09"
+      "size": 52555,
+      "sha256": "3e4a3fe3e171f97f844eaf598bd36b8635c87ec4fbabb83f517984ff80dc178f"
     },
     {
       "path": "inputs/w1/dev__src__opt__private_allocations.cpp.o",
-      "size": 67769,
-      "sha256": "24bf4cfb8f06440e48089c61b20b2383670776d01a12a66af288081e4ebd05fc"
+      "size": 71705,
+      "sha256": "124dd1ff0a6ccba17edf36e7678c0899239e075368fff8303f226346bacec18d"
+    },
+    {
+      "path": "inputs/w1/dev__src__opt__private_snapshots.cpp.o",
+      "size": 42738,
+      "sha256": "beb90c5b4c4a400770820526d0d6bb9707d24d9ba1b05accd036056e37075d00"
+    },
+    {
+      "path": "inputs/w1/dev__src__opt__query_groups.cpp.o",
+      "size": 24247,
+      "sha256": "c085dd4b29a9a3efdb8ff71ad64ea80f5311e72f680a5c6a7a403d10d90bd6f5"
+    },
+    {
+      "path": "inputs/w1/dev__src__opt__reader_counts.cpp.o",
+      "size": 32560,
+      "sha256": "143a6cd002fd06686951a5a091841bc7d7cd049832cb27b3e84cbc23f18639f1"
     },
     {
       "path": "inputs/w1/dev__src__opt__return_tables.cpp.o",
-      "size": 81421,
-      "sha256": "8d5507f72f717cf600ac0f4ad22fbd8c067f50bf73b063dcd584f9225a50b167"
+      "size": 119025,
+      "sha256": "fded13dd52efb8a4c3730df95726e184cce2440c0da809af7c111561cfaf4fe0"
     },
     {
       "path": "inputs/w1/dev__src__opt__scalar_fold.cpp.o",
-      "size": 29009,
-      "sha256": "b3573483160656a30497616d44147c51a0c57d0c76d3f7f582e7ef98cd4998e2"
+      "size": 32292,
+      "sha256": "1553656a20959aa7d8d941a6e7b1a8a80a822664f3f95e4223ffc78213968ea3"
     },
     {
       "path": "inputs/w1/dev__src__opt__select_formation.cpp.o",
-      "size": 90526,
-      "sha256": "ac4462c372c73e5ffffde181b87ee58c04303bbfb53411fccbb1bd4da4f997e7"
+      "size": 95423,
+      "sha256": "2ea31bf178c78bfb1e0f5c41f1c5c570bffb7551df7fbedbb4462d63c5c02c76"
     },
     {
       "path": "inputs/w1/dev__src__opt__slot_promotion.cpp.o",
-      "size": 95471,
-      "sha256": "a57ccdbe2da6dbe4c684375a650e63dc0693093ed2eed1d01ac42a13f58ff8bb"
+      "size": 100455,
+      "sha256": "e69e3518470e7670c4a8eb8636449ce50fab7728e4c19997690b2ef5730295f9"
     },
     {
       "path": "inputs/w1/dev__src__opt__static_init.cpp.o",
-      "size": 49837,
-      "sha256": "a571183e36869a2c63dc2b56126ffd2d66f0ddf8c5ec9d622f660514133e2f2c"
+      "size": 50533,
+      "sha256": "ed8ea9d62f12110e41a2f7c3579ffc5365ac6fbd05a69ac8a38b11816c5969e7"
     },
     {
       "path": "inputs/w1/dev__src__opt__store_motion.cpp.o",
-      "size": 63360,
-      "sha256": "79100610cd206971cac24b8fe6efb4634364ecb5792df0faf5641daee6fb213e"
+      "size": 67419,
+      "sha256": "adcc699b8fe972fa545b2fe322bee1563928912536075e4b56e6eaf06512a38f"
     },
     {
       "path": "inputs/w1/dev__src__opt__strength_reduction.cpp.o",
-      "size": 43416,
-      "sha256": "4018f9cdadad3d6f05eb38587ad4c2a53dd2bc0a6b1259680cf173f321f07dee"
+      "size": 54485,
+      "sha256": "844bd55402d220b34cdc3a7989f012ba192fd267df29c314c00977c07df64b42"
     },
     {
       "path": "inputs/w1/dev__src__opt__switch_formation.cpp.o",
-      "size": 155263,
-      "sha256": "f1216ef5733025b1530cfb7ea5c4230b1457548a328335cbaf57182b45c971f4"
+      "size": 177461,
+      "sha256": "c568a485d51f7a74cff546daa692463d030e7dcfc7a8c1466f45e1767a861d5d"
     },
     {
       "path": "inputs/w1/dev__src__opt__tail_recursion.cpp.o",
-      "size": 35984,
-      "sha256": "d30f8dca0a2f7fc458ca197dd41fda65d2eb841db961575230f097b23b0e032a"
+      "size": 35710,
+      "sha256": "fd7cf31619a999ef8a9f7fff14bcb4ad25759b8998e555c240f7ca10ec731de2"
     },
     {
       "path": "inputs/w1/dev__src__opt__target_cost.cpp.o",
-      "size": 20726,
-      "sha256": "9a673c631acfe5f1af3ebb24262e6642d2fc63f8e1e2952b977a64aacd1d4aad"
+      "size": 21261,
+      "sha256": "530948ed1f2c06d573cfaeee5d63514c4ce94c8d3d6c57237d75aaa74795902a"
     },
     {
       "path": "inputs/w1/dev__src__opt__test_merging.cpp.o",
-      "size": 59503,
-      "sha256": "43ea21a0787c48dd2ff0210ce03825d2876b72132e3db76c3fab6cf45300eb3b"
+      "size": 60010,
+      "sha256": "9f2db95f78a0bae5cd88dd9fedae15eeb05f226c5e356b78014f9e9447fa2024"
     },
     {
       "path": "inputs/w1/dev__src__opt__unsigned_ranges.cpp.o",
-      "size": 18350,
-      "sha256": "b51749b7f9b5257ad996a3e7f4b701ca02624a07234ee71017cb5b90a4ed8984"
+      "size": 19032,
+      "sha256": "8b986d9b9979d9645c9cab16ab928dadd951bef4862708b163232f672543d64f"
     },
     {
       "path": "inputs/w1/dev__src__opt__value_reads.cpp.o",
-      "size": 9914,
-      "sha256": "fe0f0c6379661173d98ac3f91c9ad51ae31cf6607500025aadc56af595ecfc29"
+      "size": 10464,
+      "sha256": "804e5d27a7661c060ef79c43868bd8ddd65be35b75b15ae2fec5f28872d15ef2"
     },
     {
       "path": "inputs/w1/dev__src__opt__value_simplify.cpp.o",
-      "size": 162426,
-      "sha256": "248fa1c9a5fb1a8c1868af7b7a74312de6671e1429d8b1d2a6293663604d6444"
+      "size": 164604,
+      "sha256": "0403621566e4a167ce9ea71e57d2dc088f678ed289f10f0e4b400420265534d2"
     },
     {
       "path": "inputs/w1/dev__src__opt__vector_lanes.cpp.o",
-      "size": 5901,
-      "sha256": "0c5dd8c94e901a09b706dc52f8a3e34579265bee551906a6f540bf6e95c46a04"
+      "size": 9509,
+      "sha256": "f3c79fc19628e6686956d2904a90e1317784d720cb3802b5e4de1fed16cdf7d7"
     },
     {
       "path": "inputs/w1/dev__src__opt__vector_literals.cpp.o",
-      "size": 21557,
-      "sha256": "951dff0223ea1d1abeae84750e03e53569d43556d9fd0816d5462fb0c9a01cfb"
+      "size": 22275,
+      "sha256": "0543cc1612944b0fa6d41fddc495f8788d9388eae55711e6e096a3d7d9d33a72"
     },
     {
       "path": "inputs/w1/dev__src__opt__virtual_calls.cpp.o",
-      "size": 43448,
-      "sha256": "081b0d01ce5a491a0eed3502d446910505721953b231bb91b7144ed4565293a0"
+      "size": 44284,
+      "sha256": "10e71c2f23455e9ede61f92f44e8b6c0321339b7f0a2ffc9188303de2fa6cacb"
     },
     {
       "path": "inputs/w1/dev__src__opt__wide_integers.cpp.o",
-      "size": 72317,
-      "sha256": "3774c2a30ef1b98990c7f9b5deaa9fd93ca0f6f5973fae5ceb09ce1d38a7be9b"
+      "size": 74328,
+      "sha256": "8c62b6cd348c7a1d0e3e049235f6d1ea8df26a5d047d7135337c8c5de2e5f9fb"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__expr__controlling_expression.cpp.o",
-      "size": 18276,
-      "sha256": "5da8bb47336540ace1a2fb20f6c5af36ba3c6fefc35cda9f946fc37503b2b0ea"
+      "size": 25372,
+      "sha256": "2b418569c7a88fed87b5ace83342064793df97e65d006d2b5764f5968597c318"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__expr__pp_arithmetic.cpp.o",
@@ -1419,538 +1724,608 @@
     },
     {
       "path": "inputs/w1/dev__src__preprocess__lexer__char_classes.cpp.o",
-      "size": 1952,
-      "sha256": "bffeb142543fc6d63019bd667eb411acf033e8cb1409ac90907a5e160a861588"
+      "size": 3820,
+      "sha256": "daed4b56ac12cfbab8598e9e136eb48e04c8f4b3e9a921358106251b548de5f2"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__lexer__pp_lexer.cpp.o",
-      "size": 40722,
-      "sha256": "105d0b2d13588aba652ec331948a5d4e8596eda62a15931f41e057e682150347"
+      "size": 56953,
+      "sha256": "7b3b84a86a742ef5308bbb95d10e854d33e385a374f009df773ae2d7a44006bf"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__lexer__pp_lexer_literals.cpp.o",
-      "size": 24546,
-      "sha256": "781e95294c3a86cdab492efd444598fb02e5770c6fee94e89316ab763d43bdfe"
+      "size": 25746,
+      "sha256": "6f8f3f5018b603707b653576e5ff88d7eed3c16ac961c44baad3f075a928910d"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__lexer__pp_lexer_punctuators.cpp.o",
-      "size": 18270,
-      "sha256": "3718f78b6f1f30e707479e40321bd13e1b60c79c33e24eaedafff16fbebd4573"
+      "size": 19036,
+      "sha256": "40ec783cbcab1a4564e41ad4ff425302f13dd19009b5892d3d61df7afce9f1e3"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__macro__feature_probes.cpp.o",
-      "size": 17266,
-      "sha256": "9c63e2a97b2741e289a139ad72884f783f9085a592ead873c1f72eafb6f64802"
+      "size": 22280,
+      "sha256": "0559a75a1034126e62ca2e934f0b07e2c85bfcb598502c1a5210b0f6cca76674"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__macro__hide_sets.cpp.o",
-      "size": 17207,
-      "sha256": "7b4bbffb5c33f8287ce13d9c459b751511b2d800d9597ae293cd0bd0a0f01859"
+      "size": 17015,
+      "sha256": "c2a3059f423c9ddc609e8c3fb58462c6df559320c06f4baa566bf72474f7c402"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__macro__macro_definition.cpp.o",
-      "size": 17151,
-      "sha256": "855414f1e8b424bf829efb715ca6ba16234d31ed45b5917d3e8fead65dd4f716"
+      "size": 40473,
+      "sha256": "3a57a71893716aa520067b6d74ad7b40eaef2f5018a4ec0ec3fe61894c22b993"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__macro__macro_expander.cpp.o",
-      "size": 70331,
-      "sha256": "06fb7de7b80ae61413d8400cf31acc5f0be7de07742f200eac343491adc01ece"
+      "size": 100091,
+      "sha256": "a345ff93dcdfb52ce3c2d59ea052fea1d1beeb7351d34f5ce654a4683c682bf4"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__preprocessor.cpp.o",
-      "size": 110970,
-      "sha256": "c298efdc20bc5d1fb234e2c69646ee55bef754dd424b2281500caa708ed9aed8"
+      "size": 174433,
+      "sha256": "464d92ada87b79adb6bb0975691ef1146ad813e4727ca79e120aa56936c6992c"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__preprocessor_directives.cpp.o",
-      "size": 69882,
-      "sha256": "6ef985414e6e0d041a93522556e580836b67412ff6eab0708c7939ca1bd9f4ef"
+      "size": 100012,
+      "sha256": "de96a6509d579193ed959c5eff946b93999b5e75e04a94769a66ee6517c7b1c2"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__preprocessor_names.cpp.o",
-      "size": 3632,
-      "sha256": "4e025f6bf2b1ef449db5a436f2dfaa264e11687974841974a7ca2a7d19a61b4b"
+      "size": 4079,
+      "sha256": "b13b444e3a33b77d9cd76ba0e8ec6f217dc9db2e6a09a1d18dc3f92495d1b9a3"
+    },
+    {
+      "path": "inputs/w1/dev__src__preprocess__resource_embedding.cpp.o",
+      "size": 45684,
+      "sha256": "79b50e4d1a35d8f515ad601deab88e6bf04311e3f567f67f7bb31e3889ca1d9e"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__source__source_buffer.cpp.o",
-      "size": 38774,
-      "sha256": "9813577b07f53e2685575de1a50ddf7f2dac90d3aff8d4c71c1dac7fbbad99fb"
+      "size": 40249,
+      "sha256": "6366b8a8c9070661dbf12b16a3f76677e766c3d0a39da2d75cd7ad29b9b31688"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__source__source_files.cpp.o",
-      "size": 42388,
-      "sha256": "ea5608a2e018fa75ac84b68648bcddb1c4c6421333910262104f339a927e207e"
+      "size": 48116,
+      "sha256": "eb398f9084965c29f50e94237987337690cd4ad8e57962afe714d84b8a8489a2"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__source__source_stack.cpp.o",
-      "size": 19997,
-      "sha256": "33c723674f1972c01bc5bb32e6d5a069b8bd96977b3685811c205448b7cc8b8b"
+      "size": 21834,
+      "sha256": "8047ab2a3bc05ebac44689a9d8c9f0a05a00b790ead54e7b5f1793039f2ed24f"
     },
     {
       "path": "inputs/w1/dev__src__preprocess__source__translation_reader.cpp.o",
-      "size": 9247,
-      "sha256": "48c8f9a75bca07289639804b164d67c17057782b98c1167813aea561f9e880ff"
+      "size": 12618,
+      "sha256": "a9b49b5500098a760bc5041c1ab841c6f63a0b46b8269a548e36a4def898ec41"
     },
     {
       "path": "inputs/w1/dev__src__sema__abbreviated_functions.cpp.o",
-      "size": 7860,
-      "sha256": "5aa9c14798f98419c05a9dc82b520ea70eebc8b7efecc22460c0cf8712a1464c"
+      "size": 9845,
+      "sha256": "c27b5bcc93682fb32675d81d59db62f229b752bdddb8e3156abc89f55e77ad0b"
     },
     {
       "path": "inputs/w1/dev__src__sema__aligned_allocation.cpp.o",
-      "size": 15751,
-      "sha256": "efc9d7ddff411c22fea07668fe390beac091837746a92ffc86bb97097d1dc45f"
+      "size": 17774,
+      "sha256": "8c13d746801b6fd3b3b411fb947cae96b19cd62a7d11968eb4c923eb41ead642"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer.cpp.o",
-      "size": 155041,
-      "sha256": "32ec2580934bd97712f9deab8b2cb2f3e7a4ed425ddb92e3609e109457fdd52c"
+      "size": 173318,
+      "sha256": "d53420025d91699ad13c097c0d878d44a40f78ab36a20c87bd3377064e99cfe0"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_access.cpp.o",
-      "size": 56531,
-      "sha256": "c9fa81f0553277543dc36433b7a9246e329cda2509297c4c659ad073e9cadadc"
+      "size": 59437,
+      "sha256": "53ea79b9139a46ddc1807e326274905c0a51eb5d95ec49263082794f81a1297a"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_asm.cpp.o",
-      "size": 39841,
-      "sha256": "010b1025800268714ff459ccb830f3c4a9f1e9ee6d627314663443e8795dc32b"
+      "size": 43536,
+      "sha256": "9724f674f28ecfd5effb4cb96fe669defb94b23b22a201393a140af56b246558"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_asm_data.cpp.o",
-      "size": 7594,
-      "sha256": "1c8beabfc1e7a451a979000de512729508cfb04980db3fdce4d517676b528601"
+      "size": 9579,
+      "sha256": "4143953b9f52ad41f11871c77ac7de205b58ab1dcd975e70a49dd6ab5dae6ed1"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_bindings.cpp.o",
-      "size": 33153,
-      "sha256": "a1ccedb361a5fa2c60f58f761b67bdce32706112449ebe41f22e18ed0e8c7e83"
+      "size": 34583,
+      "sha256": "5bf2f029c793af099b8e914a78e3a7336f8731350fe849247a9a222a7089818f"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_bodies.cpp.o",
-      "size": 89926,
-      "sha256": "0e20c5ec9ba9996cfa65276f737ecf8f8131433d06132ceaa2d50b2a6e1becf5"
+      "size": 124785,
+      "sha256": "a3bb6150c3013f57935e613fd23fcf12850a66c4db89ce316ddd4eb223e339a0"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_builtins.cpp.o",
-      "size": 70427,
-      "sha256": "fd325acee01319b0bf1a46780c7f8b631837bff8c948c57dc5ab0d62f9c793a0"
+      "size": 87936,
+      "sha256": "10db47b40e0d57ba69d76e2a44c1a07ed41b4e0827dcb3d692eddd48212bce9b"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_calls.cpp.o",
-      "size": 76252,
-      "sha256": "cdbe0ee2bd45ce666d1fc8d54031bbd1ce0d8234363f6dad868eed9dbc741ed7"
+      "size": 88419,
+      "sha256": "52a495e7c24d8aad1063c20ce20f4abe06a24e8f4d6aa4572e283587e36094b2"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_classes.cpp.o",
-      "size": 74140,
-      "sha256": "2922a0661b13f3ec9eecf55c31d2b225316c834428d80271be98a6a69c1a505c"
+      "size": 113627,
+      "sha256": "fca862839edf8da70a9bd9646cf267ccbac8ba977444448be12d0b023200f629"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_constexpr.cpp.o",
-      "size": 37016,
-      "sha256": "ae14b0ffe0c8815e827f41dbe88c1f9412e970e9fb67b020816d614f1f204048"
+      "size": 44375,
+      "sha256": "86c19626e792891b7eb6aa72b49949905b491c3f05420519d2a655c59058f9ed"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_construction.cpp.o",
-      "size": 92022,
-      "sha256": "bf68374ba39523aa4691997b13400c456097f8671392043dc56abe92aa75f148"
+      "size": 97512,
+      "sha256": "5c409f33d0b9fcb5cfe356db0bc357e7d40b824bcc9dc85a9784e1e9c81bcc00"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_conversions.cpp.o",
-      "size": 73500,
-      "sha256": "1529ae5a35d4f8daba0416db95bbca6cabba49166517e1d7e91067c90bb29ffe"
+      "size": 78381,
+      "sha256": "50ebce6dfb6ac60889f2eab67a6a09b51524a1054c5f6bae7cbb7dff67c9ae13"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_copy.cpp.o",
-      "size": 23643,
-      "sha256": "8bf7d14bdd51bc2f7e3d1541b7fe29ce2af8e99fa4eb48a70be237b2c580f5e4"
+      "size": 25943,
+      "sha256": "3abf47970bc64be28d84b6f800a51529b688d8c8c55064ac05fd9279635fd8fd"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__analyzer_coroutine_allocation.cpp.o",
+      "size": 18898,
+      "sha256": "ddef10e6300adb72968c9893ede17e42ffa600f0f82249e11ba2c46f1e7b954e"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__analyzer_coroutines.cpp.o",
+      "size": 59964,
+      "sha256": "fb5b888976f79ab51d54d3bc79f771ad6587b8f83a2f1c817c9829ffe9d45200"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_declarations.cpp.o",
-      "size": 159738,
-      "sha256": "231ddda534c3a3f7bc2e4733bff0572d89c75daf1e0ffb52726554aad29450a6"
+      "size": 198187,
+      "sha256": "91900d9061b36613c57591557b14d99f965fec5feced343d942af08215dafd9a"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_exception_sets.cpp.o",
-      "size": 23913,
-      "sha256": "b9145c08f9eaa3d49a7e06f454699b37a8660ac9133ecac607468c52239fbe96"
+      "size": 26195,
+      "sha256": "5a7c77b4eb8597e0b518b7829c255a81042cdf57e2e72e3bb18bdf23069d0535"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_exceptions.cpp.o",
-      "size": 71124,
-      "sha256": "88bd21215a42ba9d28902ce9fbf931b1c461280858acd8729a25a0ebd1e5b056"
+      "size": 73328,
+      "sha256": "a05e432e51aeb39b846ddf04c6f833ceb02743dadca188aebccd2fa35c763768"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_expressions.cpp.o",
-      "size": 124149,
-      "sha256": "65c93aa0587d90ddd874171c9ac28fee2e8db90dc0a060e9f2cef6da43dcf0f8"
+      "size": 130760,
+      "sha256": "1bfea0a1c367dc6af06cb6a2456360685124c20bf55afa9adc470643809f1564"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_handlers.cpp.o",
-      "size": 15102,
-      "sha256": "beb6edadbee1f4d3174fe55455c8ebe872f309e5fa3e067d0aef33dc406f805f"
+      "size": 17081,
+      "sha256": "693820f0547391172f209c1ce00d088a52b7ba5cbdbe4045aa3332b439420a28"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_initialization.cpp.o",
-      "size": 72236,
-      "sha256": "eae3733f51f52a6555c5a9477eb376cfb9e3059d62e21a497f0df5a88bfba7f7"
+      "size": 79219,
+      "sha256": "f6f3b3288653c6684cc731c563ab843bd55a6b4229b02acfa16b5803f25d3ec1"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_initializer_lists.cpp.o",
-      "size": 25268,
-      "sha256": "ffece468f7aee9b40c398ac5a72f454b365ce3a371f17f50dafe45019b68fff6"
+      "size": 27520,
+      "sha256": "1c640cfbd388894ca60cc412c889f7371d5386a4c57811f7dd4de6120cfa4714"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_lambdas.cpp.o",
-      "size": 73368,
-      "sha256": "5af23ad79561ff7ae39d3bb12d536d6c2fc4cf14cfed79c427a63d7a3e903494"
+      "size": 75592,
+      "sha256": "09e5f02dc3468abd3ae02203040d318178b7002a54003538bc9129015196ca5d"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_literals.cpp.o",
-      "size": 27259,
-      "sha256": "3b722a2f30e891d3b84d4676132b34ab8dcb72d6d1e35be609ae6220b9975e99"
+      "size": 32372,
+      "sha256": "00026a5d7b4d20637fdaad3e884a44ce2c77d59f80d719414a93e9da1040b288"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_member_pointers.cpp.o",
-      "size": 40279,
-      "sha256": "ea3ec8a0a204858e3703dd8a158619414f0fc42897eb0ec4b5161b03bb3b8aeb"
+      "size": 42827,
+      "sha256": "bae8f40fece0f25c1a0ec4d6e8454c0a2119e2a12a8705c39eccd4149c6dc0ff"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_operators.cpp.o",
-      "size": 43824,
-      "sha256": "b52e0d5eeb5ad945f7f62368c2c9ae23d1c9059bf89b16a8d27dff7665e4a720"
+      "size": 46364,
+      "sha256": "8bf6fbab773a1e06f873a2a5c821da88904aab5367ab0c7a4fdd1f99f945ab83"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_range_for.cpp.o",
-      "size": 37634,
-      "sha256": "dafdcbe0c6346ea6340e35dc48df9a4da9f5cee1a07608fdaeacbb3f0f563692"
+      "size": 40320,
+      "sha256": "4a2a9117d225d49c09c20317c7385fad07e97102ef9ae420a3038175b5e8d08f"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_rtti.cpp.o",
-      "size": 18580,
-      "sha256": "628d22394e95055aa38cf5e4142f161ab030eaeb95888389456ef9fa1b4d2913"
+      "size": 20505,
+      "sha256": "91392b8efb09617368004a012d3d701caafd48e8c841c97458df5220dfa65a63"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_traits.cpp.o",
-      "size": 77905,
-      "sha256": "a9f0920cc90ccd87f447057740d4cb746baffcec6974a91fcc71c562b3282fef"
+      "size": 89246,
+      "sha256": "b3f63cfc058e76f0f3d4b642539d4d24efcc7be2ff04d599ac6fbd665d1346ea"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_types.cpp.o",
-      "size": 74002,
-      "sha256": "00a2f228bde59b8a0ef781917a142c503ced0a32bf21e37e3a50f511710f6303"
+      "size": 95054,
+      "sha256": "cf3334d626d65851a29207c4895f254ee642942c66de880aa766efeeddd6f59c"
     },
     {
       "path": "inputs/w1/dev__src__sema__analyzer_virtual.cpp.o",
-      "size": 70387,
-      "sha256": "7710d00e7282f7cabc24ef11df716cb68394415917231a1f9e731c999238763c"
+      "size": 72339,
+      "sha256": "77478ae8fa241e927d57a449afa076bf5ce01b7a542d048a78c5fa90a13a0ad7"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__c_constant_expressions.cpp.o",
+      "size": 23737,
+      "sha256": "41f48c75bc529cf01060aed5382fb8d25331c613890008fca91658d697fb2d10"
     },
     {
       "path": "inputs/w1/dev__src__sema__c_designated_initialization.cpp.o",
-      "size": 18043,
-      "sha256": "6fb9245f3df9d4463b28182e9255cb4426ed1d0f0b17bb15419ea98e73c582ad"
+      "size": 164110,
+      "sha256": "23f3350ed9cccf19b755e4652c536edecd3d5e2b24de9674ad0ff6df7558fabb"
     },
     {
       "path": "inputs/w1/dev__src__sema__c_expressions.cpp.o",
-      "size": 10639,
-      "sha256": "8ba152fefd2d3ef25d5a1cf3722b31d4f3373499d332dc1bffe8093ec763ca67"
+      "size": 23901,
+      "sha256": "71240d25ca7b9168e2e0422703cf2f79c9cc4b2eab6a0977fe861c8223740c5e"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__c_function_linkage.cpp.o",
+      "size": 18191,
+      "sha256": "ee3ad5c075cfe2602cb69c6352b5b0ec8c76958a999ab98d69e8f7a0498c96d4"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__c_initializer_intervals.cpp.o",
+      "size": 49515,
+      "sha256": "063cdf3bb45a873d8322a4c3032aeeecf2ed65079257272e9ce0c1258a9328b2"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__c_initializer_rectangles.cpp.o",
+      "size": 44861,
+      "sha256": "146d47ae494d670a1587fd82ce140dc5b566321e8912b665802db9684f2f9a51"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__c_static_initialization.cpp.o",
+      "size": 33319,
+      "sha256": "5ae782bda44c5986becd3a03f958173be832f730e068e961ee407ba02b9eda99"
     },
     {
       "path": "inputs/w1/dev__src__sema__class_deduction.cpp.o",
-      "size": 14847,
-      "sha256": "8707a9284e9f294722cdb9da2519e10aac6d608b36d94453c2a30284bd6e1a9c"
+      "size": 16979,
+      "sha256": "f3c6bd103524175f249b2b216c23226c43c030dad90dedd41ff02a4872f75402"
     },
     {
       "path": "inputs/w1/dev__src__sema__class_deduction_guides.cpp.o",
-      "size": 26470,
-      "sha256": "2b56bb26dcd5c0baf83d8e83d065eca3c4a95ce2b332404a0b91ed207022646f"
+      "size": 28390,
+      "sha256": "bf568972e2ababd8e51465b3bd38301dd6eef458a9fb4658d71b9e0b2cb11ba2"
     },
     {
       "path": "inputs/w1/dev__src__sema__class_templates.cpp.o",
-      "size": 211059,
-      "sha256": "a1bc0a6bca87da9ef3a92dce882309a58e4a839cc922b4f39c473cb694d69e98"
+      "size": 216966,
+      "sha256": "da4768f909047c0ea77a05150be20b27d12d4642aa9db1c88b2f19ba880a415e"
     },
     {
       "path": "inputs/w1/dev__src__sema__comparison_operators.cpp.o",
-      "size": 13421,
-      "sha256": "45593c661c902bb18c7ee11f83c0d92e744181a76b3336daeda1b15c7fc722dd"
+      "size": 15421,
+      "sha256": "d6097942fb54b8016b07e46975432ba2f4920f9fbd1c01da536174fa2e9849d7"
     },
     {
       "path": "inputs/w1/dev__src__sema__concepts.cpp.o",
-      "size": 20723,
-      "sha256": "b6f375f9ff1aab99df36357d5805e9edb1193fe9ccba272b3d53c6ec36695cb0"
+      "size": 22733,
+      "sha256": "0040fbb5e54492d4a8e400d858d243332a896e83fff06c9e4ca940f9f2bd96d1"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__constant_allocation.cpp.o",
+      "size": 21560,
+      "sha256": "d0b33f48ffbafa7209e58910e0c84f16b43dbfb9a83b98bebceb90d42e4ee371"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_array_storage.cpp.o",
-      "size": 14625,
-      "sha256": "6e4957df04647ced4e30f5b26fbc463c545750a6683c94e2e878e766a7919c4c"
+      "size": 62807,
+      "sha256": "5c91cc86a9967fc9a15b5c533795aa3666abde92ab26a31a323e2d5f21bf2b22"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_class_storage.cpp.o",
-      "size": 17578,
-      "sha256": "057ed9955ca9327b2e136c5b043df3e82b0fca234a488b2daab80b71d8af5728"
+      "size": 19905,
+      "sha256": "5d83536e2b26b69f04f4e6e44f2f8816e3855a193d601959a66935b812096616"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_closures.cpp.o",
-      "size": 11419,
-      "sha256": "866e75f1c3caf50b31ddd9354ce28de41ae2594d820aaeaf7ce2b201dc8b791d"
+      "size": 15294,
+      "sha256": "52addfda6a72038b678ec0cf699cabcca6872080c34915d9282eb17001ebe9c7"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_comparisons.cpp.o",
-      "size": 4147,
-      "sha256": "56c8917b04d7c68c05899f544b6a9e8ea8fb45ffe58f04ef46952cbc1839cec6"
+      "size": 7504,
+      "sha256": "09988f92ee01a3174cd069c885e449244d2a566404345d17bfc580eecd3b0538"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_complex.cpp.o",
-      "size": 39333,
-      "sha256": "e44e999bc18069005277310e5e6e89f0bd2242fdeaf2d4050e17ce569ec9e204"
+      "size": 42968,
+      "sha256": "da11c92baa474813e68bc252323658ca03f3b394157855786ed02d63cdb899a9"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_construction.cpp.o",
-      "size": 42783,
-      "sha256": "4dc52a71ab247ace5d24dcca22c6226a79f73203759f8051257ee91cc6196dda"
+      "size": 66425,
+      "sha256": "a6be162ac609978497565972f43b45e89bf9d30cec7f217c14037dcc59c89274"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__constant_destruction.cpp.o",
+      "size": 21511,
+      "sha256": "2a3f835b1521fd214135159f1c74a6002caa5fc62f72d8f807c966f42cb10a88"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_evaluator.cpp.o",
-      "size": 62254,
-      "sha256": "e481ac5cec6ea2b9a3b384684ca9d0c66b120027b59b78fa26bf0723c0cf788d"
+      "size": 67089,
+      "sha256": "af80bf6f90ba7721081376049e41765a8e7397231ad3f22f9f2e933b8d38292e"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_expressions.cpp.o",
-      "size": 117488,
-      "sha256": "1a5432db8aad9a76a15a8225e30f85b34a2dd67c9ec2dcf4111d075cf9dcd95e"
+      "size": 133202,
+      "sha256": "0303304fe071312cbb165a312bee9aaa9e45c21e7cc108085580dc65c70ea557"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_floating.cpp.o",
-      "size": 5285,
-      "sha256": "553bed0d268ee29b066c3214e0615eadc869573de490fe5e78e93f90d205e492"
+      "size": 10730,
+      "sha256": "c3a561d2064972d6788476528bdb30c59fd68e95fff413bcb827ade300bd12e5"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_interpreter.cpp.o",
-      "size": 129438,
-      "sha256": "3e2481d2a5a0e43966b48d0beaa6e47c15979e2ac5542d88c82d67d068137b6e"
+      "size": 148445,
+      "sha256": "0aedf7cf7730e96368acf1911324211d9f1979b72736be8dabb29cff8f359d49"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_memo.cpp.o",
-      "size": 15466,
-      "sha256": "c05f856bbfccf24d7c06579c68f4e60ab3969ed3a3d2a99bf91fe4f3a90e4096"
+      "size": 18808,
+      "sha256": "fe8854dea7f0d1c8458e4a8e1ad35ad37d282d0d503d6555a82c2229d16bf9fc"
     },
     {
       "path": "inputs/w1/dev__src__sema__constant_statements.cpp.o",
-      "size": 71148,
-      "sha256": "e18de13734794297cc038ff31923e1748168f459f3615aa9fa1520a4daaf7f2c"
+      "size": 83294,
+      "sha256": "3f6a1dfe781e984efc977f9ee54ec2f3c7ce30a8d9e4c9fa8531e41c487c4294"
     },
     {
       "path": "inputs/w1/dev__src__sema__constraint_normalization.cpp.o",
-      "size": 46152,
-      "sha256": "d7ab5373749f8996d33889c7a064840c4c7419d0bd42b5229f884ede5f8b3614"
+      "size": 59337,
+      "sha256": "31cdf847e605f9eb6eaf28fb58c79d79e95d9749d049db8d49a724e9602446df"
     },
     {
       "path": "inputs/w1/dev__src__sema__constraints.cpp.o",
-      "size": 21171,
-      "sha256": "0b76e4e4576f1f0d384595f772a606b3821cd40bdff7c35c9948b27497fde3f1"
+      "size": 23805,
+      "sha256": "4e2cdc5ba1a970191c3e1819921fc0d0a40443c3530d217cd9aca530d7bfb07d"
     },
     {
       "path": "inputs/w1/dev__src__sema__conversions.cpp.o",
-      "size": 24899,
-      "sha256": "cb6214d1c6e8360910d0e19d336c37252a1cd360f6a9a594b41853199927b819"
+      "size": 67374,
+      "sha256": "953fa37e2493555937f2388f161cdcb094ea2bd41384c1060c7efea9e645fa1b"
     },
     {
       "path": "inputs/w1/dev__src__sema__declared_deduction_guides.cpp.o",
-      "size": 9856,
-      "sha256": "e212a5f5f9a463987d5e438a14e07bcd3a287da1e9f163bd31c064ace2a1141c"
+      "size": 11851,
+      "sha256": "ff373293f472cdaf31734abaff1a0b876ceeadf89f1e5a53a950d5c788599c61"
     },
     {
       "path": "inputs/w1/dev__src__sema__default_comparison_fallback.cpp.o",
-      "size": 9910,
-      "sha256": "5dde7d99ea255171e8dace5872e756416b10500ff5bb6197b2f50a9670ecdbe0"
+      "size": 11896,
+      "sha256": "a0269be676256f18983181eed9c0b5eb9d175258be256649b51fdebf404c35a0"
     },
     {
       "path": "inputs/w1/dev__src__sema__default_comparison_shapes.cpp.o",
-      "size": 16746,
-      "sha256": "598b2fa75cf3f88159cc20bbefdee151dac99a91f7a063ce00fdcd288b37a851"
+      "size": 18944,
+      "sha256": "1824e27e2b0c263367afeff1fd0056c112dc3786c9eec148b5497dff2fd0c7e2"
     },
     {
       "path": "inputs/w1/dev__src__sema__default_comparisons.cpp.o",
-      "size": 37608,
-      "sha256": "d75eb070c0fff7c2d63e0369df95f7c7105b639a687a92482d1eaba30eded8b3"
+      "size": 39572,
+      "sha256": "9513faadc90acbf13e169a91940cd45d2b85512a00a8a4ff1ba88d5d01171bf9"
     },
     {
       "path": "inputs/w1/dev__src__sema__floating__binary128.cpp.o",
-      "size": 7681,
-      "sha256": "81886feffaeccf642f00650be9c0fa0c0d9b6c64b8df23e7c3cc66d132d1804d"
+      "size": 7684,
+      "sha256": "baf95e5a1efac424773853493458b47d460c5149584edc88ab1cd97e6ad42293"
     },
     {
       "path": "inputs/w1/dev__src__sema__floating__binary128_host.cpp.o",
-      "size": 4158,
-      "sha256": "49b3112a734e0332a47405176fc1f40afdf24cb6b2b7add1d8b03c422f37fa29"
+      "size": 4069,
+      "sha256": "79b8ea24909c57df23fcdb9b08c5ae1ab5969114c3bd1a1a2f1490f6e6e72f39"
     },
     {
       "path": "inputs/w1/dev__src__sema__floating__binary128_wide.cpp.o",
-      "size": 2921,
-      "sha256": "773ac9eb799620d290c495579cc2c1b2752f523131abbe33e6cf334eb67a7c43"
+      "size": 9948,
+      "sha256": "d9a475a422a30d1340df0843e1ec0f266ed3700158429fbe548fded574a741e6"
     },
     {
       "path": "inputs/w1/dev__src__sema__function_constraints.cpp.o",
-      "size": 17000,
-      "sha256": "7dca5ccfef14a4c23ad52a8d087d0c70d62abd1b20cabdd0253b8523d2529c96"
+      "size": 29613,
+      "sha256": "38fcc0431491c1710033f8fa4246653197772c06cfb3d504c4b3cd32462af863"
     },
     {
       "path": "inputs/w1/dev__src__sema__function_templates.cpp.o",
-      "size": 114500,
-      "sha256": "ad66f30804ec8ea0f5c27da73c5f36d0c003d104f17a7071e6a4863d07471b1c"
+      "size": 122553,
+      "sha256": "d352af8f7b95736fdafd1746d4e9311587103a32e7cdabc5b14b95bceb36963b"
     },
     {
       "path": "inputs/w1/dev__src__sema__gnu_mode_types.cpp.o",
-      "size": 10149,
-      "sha256": "0f081e4a0e8fa13dffe037f742c393de1c9fbb8e6d71ad3f42d81645a91a44a3"
+      "size": 12243,
+      "sha256": "3fee3802cf8f50dc8fcce2543befcfe9491e9abd85d093455fade60c8992b3a9"
     },
     {
       "path": "inputs/w1/dev__src__sema__immediate_functions.cpp.o",
-      "size": 17118,
-      "sha256": "e82b1e1dbbf16c4aebcf049a438d530c4966c09b000c3bd61accb698c17a14b6"
+      "size": 22471,
+      "sha256": "a357d5e40aef1c9f0ecc52098f25f8058e8b9a668572a4282265b6b2161ca936"
     },
     {
       "path": "inputs/w1/dev__src__sema__immediate_names.cpp.o",
-      "size": 18345,
-      "sha256": "21e4538439b9d51d096afe1f4938cbeb0d0c1a683f865f3c074d1f54e1707f51"
+      "size": 20290,
+      "sha256": "1084c573023256248a23c9f4a03376de473b70ff90c8706cce0536d09bc7851f"
     },
     {
       "path": "inputs/w1/dev__src__sema__integral_arithmetic.cpp.o",
-      "size": 14678,
-      "sha256": "31069a3f2ea89431e55f8d87b6e1abf78dfb7382ebbbcfe5001f471ad6b5b1d4"
+      "size": 17215,
+      "sha256": "21b94906061f44ea5b1f71ef1437445964f8c1a9a1eea454a286d2f54facbd79"
     },
     {
       "path": "inputs/w1/dev__src__sema__lambda_initializers.cpp.o",
-      "size": 6955,
-      "sha256": "6cc71dbd7e9dbad1940522a1d1b151f53a687f9f74c1f21899f194d864684d66"
+      "size": 8944,
+      "sha256": "9e782ee4e0e2b4d38336c318f0b667ceafca4200254d37b1bc0e503d76f95575"
     },
     {
       "path": "inputs/w1/dev__src__sema__layout.cpp.o",
-      "size": 47043,
-      "sha256": "3563671ccdda94f844efc641f6383aba9014beb2dd24669bb5751116294250e8"
+      "size": 57590,
+      "sha256": "7c969c5995ea7541e2076b357b230a98e4b50bfbae86001c81ddadf2d3badd22"
     },
     {
       "path": "inputs/w1/dev__src__sema__lookup.cpp.o",
-      "size": 85288,
-      "sha256": "d3176aceba18f55bdfbe3fbfd645f78e1bf9cc3c12137d348cf4ab9aa3cc70fa"
+      "size": 96440,
+      "sha256": "60e0f5d699c36d2a2886c961ef8816c3ea18e342660417897d84ecaf56be8f6d"
     },
     {
       "path": "inputs/w1/dev__src__sema__naked_functions.cpp.o",
-      "size": 7043,
-      "sha256": "b66a8d31c615f5d76a27c2123c088bff1b7d68464eaacee05ac221e638bd8dd1"
+      "size": 9028,
+      "sha256": "c8509f835f9543b5f34947329973117b4982adf0296842892930f330641a6280"
     },
     {
       "path": "inputs/w1/dev__src__sema__object_aliases.cpp.o",
-      "size": 14464,
-      "sha256": "5aae6d489c219afae2f1bd3bcd7554433ebd6df355a79131517a6b1ec59bb681"
+      "size": 17019,
+      "sha256": "792fe5acd14dd22cd6552b3b9765947a088014d4cd0aece63a1bec2b6e04bed0"
     },
     {
       "path": "inputs/w1/dev__src__sema__placeholder_constraints.cpp.o",
-      "size": 11947,
-      "sha256": "88347e7c2de9a46cf48ea35ee4219f7c583b6ef8b2779dab431cedc79f574b6b"
+      "size": 13889,
+      "sha256": "33fa6bc45eaad69db495a19855ae7fa0d3bdd00a14a2a42bcfb910dfd5c69717"
     },
     {
       "path": "inputs/w1/dev__src__sema__pretty_function.cpp.o",
-      "size": 48649,
-      "sha256": "d7b9a07367f2daad6328ef14eab09f030dbe0fd8c3f7a1cde3c11c3b9af4e81b"
+      "size": 55080,
+      "sha256": "0cabec92d308091d1b30a3ecbd3f8f352994b3bfbb80d27f8b9c2021d01994fa"
     },
     {
       "path": "inputs/w1/dev__src__sema__primary_bases.cpp.o",
-      "size": 40520,
-      "sha256": "42e606167b4c55d50d9f29b32966115bddd7c4667d4608faa05def4ac729a067"
+      "size": 43130,
+      "sha256": "89e3edaa24cf6e26f2cd73b2aa905028c7f2ca9b39470867fe00faa4084ee46f"
     },
     {
       "path": "inputs/w1/dev__src__sema__semantic_dump.cpp.o",
-      "size": 43169,
-      "sha256": "3ac2565343ddb0aa9733b78f6667aa098a5a0cd970996a9101374769d9722acf"
+      "size": 51924,
+      "sha256": "76c7493fd58c5b2f00332dfd79d09e0c68f307237312ef29acb9a3b69e3e425f"
     },
     {
       "path": "inputs/w1/dev__src__sema__semantics_dump.cpp.o",
-      "size": 93291,
-      "sha256": "5408066d119579a3bbdaba4d8e29f6137483143767d8b083cdd1cb158fe8f501"
+      "size": 97132,
+      "sha256": "70cf366cb5ff182bd74661423d9d6122103c9990c5ca52017ab5e554a063433e"
     },
     {
       "path": "inputs/w1/dev__src__sema__startup_functions.cpp.o",
-      "size": 11645,
-      "sha256": "7a4751bd8f138a6c5e6e1ee081efd0faf4f42cc693021c299b8b947c6a0845b5"
+      "size": 14450,
+      "sha256": "5e68eb86a9bed7a68e8b861ed3360a1132573ea715d4b3da48ad09defffad02d"
     },
     {
       "path": "inputs/w1/dev__src__sema__string_literals.cpp.o",
-      "size": 16206,
-      "sha256": "7ad1a33548270638cceaf83ad4905c2f0f8fb618dfcc84836fb6c2e2fabf021d"
+      "size": 20380,
+      "sha256": "a3acafe2fed1fdda846d3efd93c10d35e70dd25a21f3543d45089260aa69240d"
     },
     {
       "path": "inputs/w1/dev__src__sema__template_addresses.cpp.o",
-      "size": 23029,
-      "sha256": "7bbbd91c519ac49b2feb3061e8f1b9ba1fd7abe5f1fafae04444d6e49bfe08db"
+      "size": 34626,
+      "sha256": "05fa9f208eaa710f912ff613383e022dc27e1a103a6b31429319f5c7f776bf02"
     },
     {
       "path": "inputs/w1/dev__src__sema__template_constraints.cpp.o",
-      "size": 27210,
-      "sha256": "d46a97f4cc0c12955b9fa59e0ec78ec37066b73a93f778af41d9c8a38beb7887"
+      "size": 30688,
+      "sha256": "ab8714d597637c1ae6dbd42a25278983f455347aacf77547c198867c91c4a1e4"
     },
     {
       "path": "inputs/w1/dev__src__sema__template_dependence.cpp.o",
-      "size": 17030,
-      "sha256": "ffa669e0664ee76a3da1314bdb836b22c13dfbcf7205ca8bed4099a1ccec732e"
+      "size": 19375,
+      "sha256": "d69f01aebcf53ef1ad5bd4d06e715e9ede228f5ad5bd21f70eae2f781b76fa92"
     },
     {
       "path": "inputs/w1/dev__src__sema__template_fixed_expressions.cpp.o",
-      "size": 15615,
-      "sha256": "d53afb46c137b77854b3adec2eee0187f0b2a6822cc9980a99bfaf897da4d001"
+      "size": 17654,
+      "sha256": "c09c8f3bfd75c4813c121b27d9d27b746f6fe23f039f83499748a7c33b4e0c66"
     },
     {
       "path": "inputs/w1/dev__src__sema__template_names.cpp.o",
-      "size": 90753,
-      "sha256": "d7f4a070d77ca3326516dca64259ba97f1d90a6ac4245706f79f605b1a12821f"
+      "size": 94688,
+      "sha256": "f1ac4547531775cf588b4e5f0a8d3c90b6650ece7c10aea803f8bd92280b9f11"
     },
     {
       "path": "inputs/w1/dev__src__sema__template_packs.cpp.o",
-      "size": 66365,
-      "sha256": "7f0819b725189d493d70313cd10ce965872682ec4bab7172b0452b577243a80c"
+      "size": 69016,
+      "sha256": "a3833563ef38a1820bfb61f67f5df9bb677e5af15bb7a512437cf913025957cd"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__template_parameter_objects.cpp.o",
+      "size": 21273,
+      "sha256": "0c444203896d90b57ad8633b50dc806b67c176d08b37c1231d7f487d45b6a99e"
     },
     {
       "path": "inputs/w1/dev__src__sema__template_placeholders.cpp.o",
-      "size": 111877,
-      "sha256": "23316e474328d06d91c23be67c07ecde1c3661b8efca642a58876dd02ba13867"
+      "size": 117670,
+      "sha256": "e09ed8b8936b3fdb61734af2610e27bbec46028f1fb62b78bf051d8bde4dd967"
     },
     {
       "path": "inputs/w1/dev__src__sema__template_specializations.cpp.o",
-      "size": 91984,
-      "sha256": "448fcabda206a10b526522fde0ed9b2055ad7862b80d5497e33ffd7658c90fdb"
+      "size": 98181,
+      "sha256": "c5794645137a251544b1281501dee1a0f1bf2e392dabc3ffd12970eca50a977d"
     },
     {
       "path": "inputs/w1/dev__src__sema__three_way_comparisons.cpp.o",
-      "size": 10626,
-      "sha256": "143fcf253432f07b79b45c64175d2bbd855ddeaea5f93a1ee91b1b19f166fe00"
+      "size": 12612,
+      "sha256": "9a9ca1ac3f4a2a9668f344d9417852d29d4d9c781ae0e439952b3cc1bb336f82"
+    },
+    {
+      "path": "inputs/w1/dev__src__sema__type_generic_math.cpp.o",
+      "size": 22510,
+      "sha256": "a65a9ad3abf12cdbd8b7dd4c0029c5d7ce6d4eda1c026c3830699ac5c0356581"
     },
     {
       "path": "inputs/w1/dev__src__sema__type_table.cpp.o",
-      "size": 26727,
-      "sha256": "5ebec0aec444bbf989d02d530ae3961f99771e1b736a74a8d93ef133e41a5026"
+      "size": 42478,
+      "sha256": "959b5afaf89a05495e918e99171fce332071d57ac065ef179802d4f464c9874a"
     },
     {
       "path": "inputs/w1/dev__src__sema__variable_templates.cpp.o",
-      "size": 40761,
-      "sha256": "dc9cd6de98dd9f1bb11e666e81b7d1f071c4612165dfab42c68f02da483ccef7"
+      "size": 43237,
+      "sha256": "ae1c2ba4190635966831f15fcfece528e01ddc2cf2d75275310e6cf9313b2d75"
     },
     {
       "path": "inputs/w1/dev__src__sema__variadic.cpp.o",
-      "size": 1922,
-      "sha256": "aec95cf7ab7ee4b4be40a32d62388ccacd3fced12f7e1fc2962f68991de77456"
+      "size": 2904,
+      "sha256": "f83bc763a98562d6cbc0382c718b5809e03be8ce21357ae05570998d8d0c08be"
     },
     {
       "path": "inputs/w1/dev__src__sema__wasm_bindings.cpp.o",
-      "size": 17506,
-      "sha256": "c27e263b93e1a09d43893ec6125beff751e630608546311b1e517a768922c78a"
+      "size": 20399,
+      "sha256": "299141265577cf4d6373eb0ee375922c2c87257fe20e4aeec46d5029bebaf263"
+    },
+    {
+      "path": "inputs/w1/dev__src__support__archive.cpp.o",
+      "size": 17630,
+      "sha256": "9b364ee2cd0b3dd62f5ea86ef29476b1db2b2c71efba7e51f4ad7f0c9ddcc538"
     },
     {
       "path": "inputs/w1/dev__src__support__memory__arena.cpp.o",
       "size": 2544,
       "sha256": "07bf08e72fded4288d18f4f937791b63e735f0ac840e50b36b04810183706019"
+    },
+    {
+      "path": "inputs/w1/dev__src__support__unicode__identifier.cpp.o",
+      "size": 69921,
+      "sha256": "fee86fd41315a48587a180389d7c33c83461c8ca93afa5698c46782aade8e049"
     },
     {
       "path": "inputs/w1/dev__src__support__unicode__utf8.cpp.o",
@@ -1964,458 +2339,483 @@
     },
     {
       "path": "inputs/w1/dev__src__syntax__ast_clone.cpp.o",
-      "size": 148716,
-      "sha256": "53bab89ed693afc82fc3d2f177b60b3d7570f4a27e22b7e6afcf2b17e63568e0"
+      "size": 154340,
+      "sha256": "138218a2b2862e31e63c5d9e4e52cc879340779ed2e6cd84428037fe06d17731"
     },
     {
       "path": "inputs/w1/dev__src__syntax__ast_clone_lambdas.cpp.o",
-      "size": 22452,
-      "sha256": "2a444a19f03c1cbdf52ab4d4ac6bfb1c3096a579d7afcce11b0c8482c4ee781b"
+      "size": 25547,
+      "sha256": "8474eef6a6fbfcc5ebc0904f8a43fcb13d6f80442addcb58aa3e4ccd8fd11965"
     },
     {
       "path": "inputs/w1/dev__src__syntax__ast_printer.cpp.o",
-      "size": 219589,
-      "sha256": "67bed220f361b3c9e5dfef18c2460d06a06a6baa812f420069e1535b34d8bae4"
+      "size": 223854,
+      "sha256": "c5239a887a46f54d6966aca8400dc28ee033ff6fae5c1f179a83ad6e92f5de07"
     },
     {
       "path": "inputs/w1/dev__src__syntax__ast_render.cpp.o",
-      "size": 45700,
-      "sha256": "6859f14a547e758960a44db2be529abfa07600285d4e8093cad336ceefb3982c"
+      "size": 49279,
+      "sha256": "3527e7e3cde18c0606435e2cc37128debe016afd159d903efc0f9c0dbc10d477"
     },
     {
       "path": "inputs/w1/dev__src__syntax__generic_parameters.cpp.o",
-      "size": 11235,
-      "sha256": "306dc9e4b520dd287a75348d7df25778db2e63113b1354ce72213307f6c61584"
+      "size": 11445,
+      "sha256": "4fb85c292d43d2112c7a0127b568aede89c96251414f210ce7fda773cc9c5c6e"
     },
     {
       "path": "inputs/w1/dev__src__syntax__name_scopes.cpp.o",
-      "size": 53451,
-      "sha256": "3313bd0575dbdf888aa8cdcd38771509e572bb9c464cfb55548895b796cfdf22"
+      "size": 53733,
+      "sha256": "3900d4fffc124632029c06fd8529045040103c9437135f708ec7e916f5e5cead"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parse_token_stream.cpp.o",
-      "size": 13577,
-      "sha256": "46742ae74866131a2fd0c56e90bced68c565fb178de98a623cb03e86ea2d173e"
+      "size": 19351,
+      "sha256": "a270c8dce696b0444262a0fa248ce37560304a4ab2eddc7f6f5e7c27e8d3f285"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser.cpp.o",
-      "size": 48083,
-      "sha256": "29e340f5edcebfa467df061d3cb2b04388cd942414cb4bd36de0aa94c17aa08f"
+      "size": 51122,
+      "sha256": "82d1b144c467344bb164301d49eb1b03f1ce66a52be66c175742e349c8af8b92"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_c_expressions.cpp.o",
-      "size": 12970,
-      "sha256": "9c500f529c6edda400ce90b4d014959991fed0f8f3c372da271321d068562b4e"
+      "size": 15739,
+      "sha256": "df713c3bc813e4983bddffa93b9632326f60472f58c994e28d55bee3a7369bdb"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_c_functions.cpp.o",
-      "size": 10966,
-      "sha256": "a504051743ce5010c2bc6285ef5ccf62ffad351999fdfdc4f49a4a2703f7630b"
+      "size": 20836,
+      "sha256": "ef939f6c8fdded88c88602d5c3194a1df59f369960bdf48b291e9e7c6af41037"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_constraints.cpp.o",
-      "size": 23136,
-      "sha256": "adae255b9311cb6b02a75af84afb48c2ebdd037639d412e2c0939593240bd60e"
+      "size": 24702,
+      "sha256": "5c14ec2fa9a10c2e58506f26e068ca01399189b35dac0c7b01ccea2c223a9d5f"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_declarations.cpp.o",
-      "size": 114287,
-      "sha256": "c273a4398e8dbd3723723f6153cd2557892ad3fa99b01c15865dd747df6471ca"
+      "size": 126176,
+      "sha256": "3c7ccce2cdc1be8594dccd0619947835bceb82c092d13b6eba54fc8243d7d154"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_declarators.cpp.o",
-      "size": 93383,
-      "sha256": "ce01b45d20dc86ce9ffbf8badbbf862552b0d03969d5de9415c6136c82b093e3"
+      "size": 103807,
+      "sha256": "faf62b321f1dc333195d0f264144a6d5c93cd7738d3a24acf4772fcb3ac497f8"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_expressions.cpp.o",
-      "size": 145519,
-      "sha256": "aad19310891583396baef85fe89e33c9d5bfdd8b442a3c9f8ab418d11ca3d177"
+      "size": 154809,
+      "sha256": "52c6f731fdb456d945ce9c6d2ac3c10f8b52d0d86644e182322f2216ec37aa4e"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_names.cpp.o",
-      "size": 78520,
-      "sha256": "7b1fea5ff49c1e1378b82ac053c7c8f556fd96cea6e953b97ce59e9e1eac5832"
+      "size": 78704,
+      "sha256": "4e74a2478b975e8efcdb50c59894d89f9a3ef4dd752eb523836640b3f8fd82f0"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_specifiers.cpp.o",
-      "size": 97615,
-      "sha256": "8c737c75da4127d2f9f5ff6cddc415f0cccb9ea40b6de8c966e30b576f06b1b0"
+      "size": 109275,
+      "sha256": "a9887b4f86aad0edff6c03e0d1df28aea6c4240c5f6998a3ca1e380c1398069a"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_state.cpp.o",
-      "size": 56319,
-      "sha256": "5b451043a41e0d31c2a23cb179cd26a3fbd9ba33b6e7a2d8d1cb53149cca6c3d"
+      "size": 59403,
+      "sha256": "0cae67ec67b590d4edbca6775051a88d652776fd8a8de7960e1dc179625682c1"
     },
     {
       "path": "inputs/w1/dev__src__syntax__parser_statements.cpp.o",
-      "size": 107210,
-      "sha256": "71422215bfff976ae27c7b2378e479180fcb2c1709e2d0ac7e1e4172689e630d"
+      "size": 128639,
+      "sha256": "c8a715eab5a97ec24cf498601ce5e695157bac64bac3d5182f241052a2c223ae"
     },
     {
       "path": "inputs/w1/dev__src__syntax__syntax_unit.cpp.o",
-      "size": 19619,
-      "sha256": "3bdb381ebf9881a762b6c5debbd126da4d48d4d94d0432360d3c7325d106e1d0"
+      "size": 22251,
+      "sha256": "9ba576fa21d689441c42737795b6e6f581cb77775f783a60a2d31865563f0348"
     },
     {
       "path": "inputs/w1/dev__src__target__target.cpp.o",
-      "size": 9022,
-      "sha256": "69d8c296b3ab8d7a731d349e6f699dbd4b8d6687009c8fd5f8f7afadd81ec5ff"
+      "size": 13305,
+      "sha256": "62e5f5f456c38760a79ee110d7d78fc6bdf0264c7bb4316ac588507861e5b76e"
     },
     {
       "path": "inputs/w1/dev__src__types__fundamental_type.cpp.o",
-      "size": 3882,
-      "sha256": "0b2e1f5a2ce2e0b8fb3f6c2ebb155054b1eff4b590cd854e7da4334747332915"
+      "size": 4807,
+      "sha256": "543044f106c553fff29c9f73fe8872e4b9268b7711fb479778cae99081a88113"
     },
     {
       "path": "inputs/w1/dev__src__wasm__abi.cpp.o",
-      "size": 14656,
-      "sha256": "b1f49963e5c93cc70876209afe62d7e50fca7f1e5038f55de1f70efb6893f022"
+      "size": 15138,
+      "sha256": "678a53811cf64848bbb78fb8cfac519d50a6e7ba59c1bb339d6ec5a14c9f41b9"
     },
     {
       "path": "inputs/w1/dev__src__wasm__archive.cpp.o",
-      "size": 72686,
-      "sha256": "4188920dea234f0d324fc570dd037a27db98a87fdbed0ade7e771738f5fe9627"
+      "size": 42478,
+      "sha256": "cdc4584ade4d6bccf5e8c60e4a4154d1cc0605f28b0ccac1e3a64066ce22aa5a"
+    },
+    {
+      "path": "inputs/w1/dev__src__wasm__assembly_data.cpp.o",
+      "size": 44117,
+      "sha256": "96a9af5530eec59e927d618f86a46889182dfb631fc9b4f01b6d04b23796267c"
     },
     {
       "path": "inputs/w1/dev__src__wasm__assembly_instructions.cpp.o",
-      "size": 56472,
-      "sha256": "8d16c9e471ba3383c43ded1284506f752cb96aa12e3695bb781592f5fa66525b"
+      "size": 58747,
+      "sha256": "9ea44d93fbb1a639034f20d6cfc267966a2793748eb4a10894f42da6d1c7e3d1"
     },
     {
       "path": "inputs/w1/dev__src__wasm__assembly_object.cpp.o",
-      "size": 71515,
-      "sha256": "b54469ac73572a2b7a29c9183874cf908e5ebf1413338def28e91f519655f7e4"
+      "size": 81752,
+      "sha256": "7c8dfaa88182ec9d02775b20d099566e83d94538bbd2cd52f1388a1b271e18b1"
     },
     {
       "path": "inputs/w1/dev__src__wasm__assembly_parser.cpp.o",
-      "size": 61067,
-      "sha256": "554a3f7827046113b14bccfcbd4368dc961a23e997d211ed2c8882d5ec1e8760"
+      "size": 67525,
+      "sha256": "db2dc4ebffc0dbeee807ba3f6b67d3f3de9de0b423caf5f41c348b7a89581213"
     },
     {
       "path": "inputs/w1/dev__src__wasm__assembly_tokens.cpp.o",
-      "size": 30536,
-      "sha256": "ce6502e908533bff503906421d5d348426a049367d51b1a58a77c87c6a84f5ed"
+      "size": 31016,
+      "sha256": "4d354c670bb6b2941e11d7f55f17fb1a1f6640a23f4590e3363628f07ebdeb27"
+    },
+    {
+      "path": "inputs/w1/dev__src__wasm__assembly_writer.cpp.o",
+      "size": 187405,
+      "sha256": "943ea84530153a3694675be5c746333f2b15ea5d4fa26385ac3cc7889ce80ff9"
     },
     {
       "path": "inputs/w1/dev__src__wasm__backend.cpp.o",
-      "size": 43886,
-      "sha256": "ab1a866c00904ea63452304e5325c18787e2532661ee7a9c39fb0d6433b2e887"
+      "size": 41041,
+      "sha256": "851eae50be24f8bdf8f93d72fff7a21285098d3154b822951a7152e994c449d4"
     },
     {
       "path": "inputs/w1/dev__src__wasm__bytes.cpp.o",
-      "size": 21123,
-      "sha256": "e41ed95cb4999d49ec9080f66fe4d005bb627ea6651c4464398964b3162a770e"
+      "size": 22355,
+      "sha256": "5435be4de3203d767d7100941b17d7e1fd2c812cbd84dc62733dd128ad8f9324"
     },
     {
       "path": "inputs/w1/dev__src__wasm__control.cpp.o",
-      "size": 20083,
-      "sha256": "e3d3e3b89d10c6ae9112ad1d64a26825f013b1c8b08916d4f4926adfa07219bd"
+      "size": 20767,
+      "sha256": "fd85b24df0343df8cc2fdc8137d33efc740208025ba4175d414c4b4263781949"
     },
     {
       "path": "inputs/w1/dev__src__wasm__control_emission.cpp.o",
-      "size": 35105,
-      "sha256": "a0c5d1a963176aff68af5111098bcb3f858d0b83907c6d64b64bc204ae9c1c84"
+      "size": 35818,
+      "sha256": "6d0f3cbb5d269f52c6b3dcd5a9bfd7280347725a0a575b9d216e391d83a63880"
     },
     {
       "path": "inputs/w1/dev__src__wasm__control_regions.cpp.o",
-      "size": 50780,
-      "sha256": "eae999a4ba8514e5afe623491e989ba6b3730bda648d50afb91f1ccb61a607d9"
+      "size": 51602,
+      "sha256": "e61472c23b34a463257c8f34ef851467d9e7d36459d4bd84b7ba40e6dc2c8eb8"
     },
     {
       "path": "inputs/w1/dev__src__wasm__encoder.cpp.o",
-      "size": 36772,
-      "sha256": "e83d7735eea10393cdbe1d8896aeb7ffd3661a023f835c5ea2b114de7648ec5e"
+      "size": 37607,
+      "sha256": "0db2e91f87b13c5aafd90e056296d8e305bfa94cf5251e62f89b141ae5c6a4dd"
     },
     {
       "path": "inputs/w1/dev__src__wasm__exception_payload.cpp.o",
-      "size": 19544,
-      "sha256": "706afe1bb55aff12ee2ddd5873b43bc9c092dfb0d8589e78d1cec906b050f7b8"
+      "size": 20384,
+      "sha256": "1f21f9954a96c5430850b5b8999d859f25b242c33491db57f49c839d3d74b0a3"
     },
     {
       "path": "inputs/w1/dev__src__wasm__exception_plan.cpp.o",
-      "size": 49589,
-      "sha256": "550399bc480a2abf719ad85b05f3834956aae3caa3b5530dd708a52ffc6d8849"
+      "size": 39874,
+      "sha256": "3b4c55f3655918eb83b5f55678b621d91f47698bd108b6570c7e0a465e1ab2c7"
     },
     {
       "path": "inputs/w1/dev__src__wasm__exception_runtime.cpp.o",
-      "size": 14674,
-      "sha256": "28e391703990d7d3fe9485d06783da8eb6bdee3231ee30c2aa5ff319d8dd9b4d"
+      "size": 15247,
+      "sha256": "82b12eb706ada97d0d514ea3afada9bb3960ed4d4a4ba9cfc5eb389ec3ddb1d3"
     },
     {
       "path": "inputs/w1/dev__src__wasm__finalization.cpp.o",
-      "size": 21889,
-      "sha256": "5755abf988db917d2006f45ef1d56b426fc5fbb8ee6854acee5b40cc5288b118"
+      "size": 22413,
+      "sha256": "78f93734e3afdef90678b14de32547038749a00cac65edbd1791e27213a553e9"
     },
     {
       "path": "inputs/w1/dev__src__wasm__frame.cpp.o",
-      "size": 52164,
-      "sha256": "0ff3ea27b90715cd681e1135e4fc012375d505b6a76e40cfe5b6c8ae490ab990"
+      "size": 58952,
+      "sha256": "66b084a2edaec99b0d3945f50f8b89d13ec5ac81ed1f70853d5bd51cb0655a03"
     },
     {
       "path": "inputs/w1/dev__src__wasm__link_data_exports.cpp.o",
-      "size": 28418,
-      "sha256": "d16d8863290b7ade2ba44400dd70f10dc125bc148e5eb5ee16331c7e63a42d56"
+      "size": 29214,
+      "sha256": "84f6f4ea1f236758bec4f83f29f8a2978780b551f7219b62c8caf667c3ecaff3"
+    },
+    {
+      "path": "inputs/w1/dev__src__wasm__link_folding.cpp.o",
+      "size": 20041,
+      "sha256": "d8868beddeb281d6c194d6da69096414705eeb813d63be5a028f362311cb83a3"
     },
     {
       "path": "inputs/w1/dev__src__wasm__link_globals.cpp.o",
-      "size": 55951,
-      "sha256": "cb228ebb2125e852bcd1a720b0ed8bd73eeca6bbdc806a425b87098d822401aa"
+      "size": 56650,
+      "sha256": "8db27fb5234cb8785afc880cf0419f27ec77851ffdff292adc9ea7955ca461ab"
     },
     {
       "path": "inputs/w1/dev__src__wasm__link_output.cpp.o",
-      "size": 69657,
-      "sha256": "2ba1bec7259388d4e7f5eef4a9090864a43d3c377855096314428ed0ad6ae4e0"
+      "size": 71042,
+      "sha256": "ff5c898fe639c79dbcd5cf2322605db544f941c974bdbec21be8fc35af17b26f"
     },
     {
       "path": "inputs/w1/dev__src__wasm__link_relocations.cpp.o",
-      "size": 33681,
-      "sha256": "a34d5e15276c8b616328bc897eefbe94f304a4c0f77301da911e94bb3bcc4adf"
+      "size": 53000,
+      "sha256": "d2e54f2a0e7cdff72c524b2f87a7062dc1834b355b1986f05d93360d5a6e3bcf"
     },
     {
       "path": "inputs/w1/dev__src__wasm__linker.cpp.o",
-      "size": 101249,
-      "sha256": "18e3811ca1ddde690cc4ce3a7b8c3b46934e68f90acb8f40f1b869eb0b76400d"
+      "size": 104782,
+      "sha256": "d589e76f35eceb00bb19a8e16448c07444ac5ec3591e45a7c5e1d1c33fd0ac3d"
     },
     {
       "path": "inputs/w1/dev__src__wasm__local_cleanup.cpp.o",
-      "size": 26445,
-      "sha256": "5dd637234f2910983f856d9186f6a51f1c2320b415fbf283e5ab3588a7ec89e5"
+      "size": 30519,
+      "sha256": "f49b855d44cd0d58f3db0f46602c012381a5705efbb232bce2401fcd19c5424e"
     },
     {
       "path": "inputs/w1/dev__src__wasm__local_lifetimes.cpp.o",
-      "size": 57560,
-      "sha256": "5a0c2f31cd448354feeb780dd80c1e6b811cd9c7a4826fb81f24ceb36a2b396c"
+      "size": 56767,
+      "sha256": "10829d631281c7ec3b1318cac1a7f22aad7302b73872d96e0dc4695d92cede46"
     },
     {
       "path": "inputs/w1/dev__src__wasm__mir_facts.cpp.o",
-      "size": 15854,
-      "sha256": "3e99a969ac457f0f6674b01eb06c3a92456818e59746ad864c2fac441872c7c4"
+      "size": 18845,
+      "sha256": "6a93e4214d73d4161745e68f03d56ab421a03421587373bf90d5bd496d7cfc43"
     },
     {
       "path": "inputs/w1/dev__src__wasm__mir_writer.cpp.o",
-      "size": 106506,
-      "sha256": "171030b43dc244ee0e7db24753ea1fa1c5bf70bbb71e1cb3be24915f193c4b23"
+      "size": 107143,
+      "sha256": "c98327514114b3e7f9d293bff628e3a23c60487476fd37b8d43dba0a1e89a606"
     },
     {
       "path": "inputs/w1/dev__src__wasm__module.cpp.o",
-      "size": 65162,
-      "sha256": "4e0009fecda4cd595d5fe7e3d8ba995521bc0fcd06bb0ec92cf13bb238f1a51b"
+      "size": 69596,
+      "sha256": "93f277b04b5e2c3e62332687d0bf195a429e04aafe9da40d63b417a1da7f8b3c"
     },
     {
       "path": "inputs/w1/dev__src__wasm__nonlocal_jumps.cpp.o",
-      "size": 49348,
-      "sha256": "a542487b9ad28d1b73c8351d0c8ba15e4ead90b24d469a374186d4005e6ed1b5"
+      "size": 50904,
+      "sha256": "2115e0e1f2f029880c1b238fef33618ab713feac0f4ad28626b3023e943af729"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_aliases.cpp.o",
-      "size": 17981,
-      "sha256": "e743b0bb1993521578bdc6a776ea42e674b567871bdfcfe0442a8f1e444e91e6"
+      "size": 18437,
+      "sha256": "7ab6aeccfff5dd09d85cc4c3010a4ef7bf69b5c2a93b7a0974b9ce7eaf96ccc8"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_code.cpp.o",
-      "size": 115350,
-      "sha256": "da89038d2d07b4d1cd02243339ac86a1115c5ebac0944a2b13d808f9319c8a9e"
+      "size": 116145,
+      "sha256": "e86568db051e74685164d9114b148f1d55a398ea358e5b19220ee6b82598e5a3"
+    },
+    {
+      "path": "inputs/w1/dev__src__wasm__object_compiler.cpp.o",
+      "size": 20504,
+      "sha256": "22f04a68676e840b3a0a706fd7093477de68919c9270c778c63ed84157f5723e"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_constants.cpp.o",
-      "size": 30843,
-      "sha256": "37165290328b207b6a8e9d082dbc5eb299c9af3c7d56567a258583479accc6e8"
+      "size": 31117,
+      "sha256": "8b80d57f5fa2f938136972bb029fa4ded1d65037bc371c587b91916964b0312d"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_customs.cpp.o",
-      "size": 24223,
-      "sha256": "8e688c023cc16f0bbbc6b6b64c9fca68268b2d140888f62d9a86f4dcb7ad20ea"
+      "size": 25434,
+      "sha256": "fe34886523a37249db255acb395ebdd23f1fafc63b94c9966072feb710b373e4"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_elements.cpp.o",
-      "size": 32803,
-      "sha256": "9f1f032132600080cc177a3f7ad4082090c0b04c7671f270b03db825a2f1c92d"
+      "size": 33354,
+      "sha256": "48a2c6c8da2c0b67972f19cd89d55a2fe6204f8133c733a4482c2f1356983fdf"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_expression_validation.cpp.o",
-      "size": 13321,
-      "sha256": "81f3555f89d4050751c5d4d67bd28c25802ee2f77c4bca97898a06b030215374"
+      "size": 13789,
+      "sha256": "a0a54499c8fe2381d0518be687a78a554b83516e0592e411bc638f7cfb001148"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_features.cpp.o",
-      "size": 21213,
-      "sha256": "f7804e2c66932e7e0f924545c6bacf5553e5f11117e5445d16b6008841689076"
+      "size": 21700,
+      "sha256": "4ac6894e6746e0f03490bc5e8afaf7699cbf6041abd6bf1530980ae2d8b0be7e"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_lowering.cpp.o",
-      "size": 101308,
-      "sha256": "f8848838239ae13dd71a0a629ec43331efe143e423923e20396252774b44f59e"
+      "size": 113818,
+      "sha256": "0ec98c83298ec0fe1a3066ccc2e1668a78f9052cc68f2b45cec63eaf59eb39fc"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_metadata.cpp.o",
-      "size": 53095,
-      "sha256": "4c895624a3c5ecdd52338a6981843dfae67d6c6647f568a4d1351a605e3619b0"
+      "size": 55313,
+      "sha256": "bbf72ebfacbd47cfa4096b70bef5b86af4ade0bf1fbee9e126d3855f7a316328"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_places.cpp.o",
-      "size": 20678,
-      "sha256": "c3d89efcc633e1b99bbbf3e5246a7105823d8844666b9c88333c75e24f58f571"
+      "size": 20442,
+      "sha256": "58f9cfbe2a18a64ccb60b2e5039acdaa2b123a0667d2e652da2ecf442d127c10"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_reader.cpp.o",
-      "size": 107041,
-      "sha256": "d762e55dc86d06d04ef2ac35b2d4894d7ce38f026a89dbb7d7e25a973ded0ce7"
+      "size": 107859,
+      "sha256": "cbbe2f34fd1efd58a6f7725a456166cdf0382bf11d3530abb38f0f7d5fedd595"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_startup.cpp.o",
-      "size": 31238,
-      "sha256": "48f7899b9434cc47a65a3dddd778a6db4ad00c11ca49163ae15ea2d730507b7e"
+      "size": 38252,
+      "sha256": "0278cc46867ea37a81e08e76a0f99fd141aad707989a3c2db33934e1d3da3934"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_validation.cpp.o",
-      "size": 76293,
-      "sha256": "abb120c9b7b0748e6e3dcf472c4b8aef002901503fae4286eac30f4508fa9ddc"
+      "size": 78457,
+      "sha256": "fff2382a64a3884e9d090602ddfd848ab4b87af7d9d9ed3adf690e108a384b8c"
     },
     {
       "path": "inputs/w1/dev__src__wasm__object_writer.cpp.o",
-      "size": 52510,
-      "sha256": "804bd06fb9c63c7e673416bf7a71cf5f8040be6bcaab245b70561e125eaa4a0f"
+      "size": 53938,
+      "sha256": "8bd057cf012799c260139dccb9643fc15a84b3e1eb2c7371ec0473af08887381"
     },
     {
       "path": "inputs/w1/dev__src__wasm__runtime_inputs.cpp.o",
-      "size": 18411,
-      "sha256": "10bdec4a4a1826225bbcda9285232744636687ce97155a84452d170edb687f40"
+      "size": 18896,
+      "sha256": "6ecd6e2ab539d0686676f7cb164b024ceccff242140b12ec4d6a372ffe24732e"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_arithmetic.cpp.o",
-      "size": 24462,
-      "sha256": "0f28e35547d4423748bb9f2e49988b8d363d5ad75323a8a4361798f0bdef76ff"
+      "size": 25480,
+      "sha256": "f82ea3f62c568255d43edfae19d196ba5a3ede26d7d08a34da6ac013cd5684c7"
+    },
+    {
+      "path": "inputs/w1/dev__src__wasm__select_assembly.cpp.o",
+      "size": 33183,
+      "sha256": "dc6db9f8b3ba7e1b58c53d1b03409e108741b5110772dd8178f97a935a0dd714"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_atomics.cpp.o",
-      "size": 24531,
-      "sha256": "ff179f8d16f8a488b53d9f0dec9355d55582a470d4947d8d5c4fcbec2b6d1369"
+      "size": 25688,
+      "sha256": "828d4c4ebda50e1f39ff844ead9950fd90343d8d59ce83c94c5b1165c63229b7"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_builtins.cpp.o",
-      "size": 20046,
-      "sha256": "3822b54c2d8d737b3cdbbf8ee58a19a1c60d19e2267e33ccc4adbec084b2cfca"
+      "size": 21256,
+      "sha256": "6628f3cb8ce9590c9a086796ecc13d6adede159d65928b0b9e44bb1c9514a8a0"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_calls.cpp.o",
-      "size": 22538,
-      "sha256": "501dd276d01825ab56e6a317791b54713df92785eef87cd1f6ffb4a107f36745"
+      "size": 23568,
+      "sha256": "a05331676850c45e0a8f41b3a3bec39839fef1ef6a7d1823642442cb869c0234"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_exceptions.cpp.o",
-      "size": 21791,
-      "sha256": "92ebcd91942183a38dfe4d27bc38c404067cde9e35a6279912b5ecb1abe0b4f7"
+      "size": 24611,
+      "sha256": "40aee0f71c960087d666aebb96111365c46119ba917cda7851c7b7d975a8bf1e"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_instructions.cpp.o",
-      "size": 34596,
-      "sha256": "ad5d3ecb2738cb2aa6e4e9f2b9492e6b0a052fd9ed79ddbdbbfd0ce3d8af8c81"
+      "size": 36052,
+      "sha256": "8888c5407bd48b946007d761226ae918195fccdac45e0c3deb7be6b46d636176"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_objects.cpp.o",
-      "size": 15209,
-      "sha256": "a676a79b89b17652fc2fd107a768c15bf95287ef111f7c2b38bb34401e501da4"
+      "size": 16066,
+      "sha256": "44c81b1c8fefd48dd41454c9382e14f380756ec058d99eefaf7f607e3381043a"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_switch.cpp.o",
-      "size": 29691,
-      "sha256": "44d21460d8cd33c0ea6277b59d99e1822124dd6c385cde2665fd4a20bbc14f8f"
+      "size": 30377,
+      "sha256": "4ac54945cda6c3cc1fba36c4a8c17f65ceca46987be15e8055ad30c1d39ec8f8"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_varargs.cpp.o",
-      "size": 24665,
-      "sha256": "d2fa1313a0a4921e4b4c022e2402cc64932f91b6d636614085beffc4fe1801f6"
+      "size": 25980,
+      "sha256": "9400d4cef78519d9a169efb85678665772eb31cf963a4684ca3c5c9b54415d91"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_vectors.cpp.o",
-      "size": 34096,
-      "sha256": "69a0095062983f5f13ee2a6211c9aed8a40501336c4c59e115e94b05baac7b69"
+      "size": 34959,
+      "sha256": "227b410aa6a2da176dba46fab65e7ad3e8c81ed2173f5aa39f0fda552a1de2ca"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_wide.cpp.o",
-      "size": 21649,
-      "sha256": "0b1d9b002180c3ccdb0052c64c4a547c3d1f2e85d7ccf2511e4bdafb0877300a"
+      "size": 22516,
+      "sha256": "32f97df59717b9fc3141dd764374248239c6fdd1bf67aae57c8152047aafcce2"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_wide_arithmetic.cpp.o",
-      "size": 17929,
-      "sha256": "fd481ff371fd28932e57cd270ff5f38752699d326891e48636f0fa11e4e6af27"
+      "size": 18794,
+      "sha256": "ec82462f56003fdbbad5f1f0d1be1b4c87d9cd29e271a835c184afc4fc530cbd"
     },
     {
       "path": "inputs/w1/dev__src__wasm__select_wide_shift.cpp.o",
-      "size": 13675,
-      "sha256": "ef470ba40eb91c91f1d0760c422672e97fbed525e7cd909e7454915503b22987"
+      "size": 14536,
+      "sha256": "54c78486310b9fd5392d7f2698a38fb53b7ef04d5e691252702a00bea3bba506"
     },
     {
       "path": "inputs/w1/dev__src__wasm__selector.cpp.o",
-      "size": 48721,
-      "sha256": "790f009cbecd69b229492d663944ec143148e5e6935f2f062af34c2ecf3951f2"
+      "size": 51095,
+      "sha256": "646b5f6d66deb81a91969bd1026393acf93dbdab226a7eaeb263aaf067f19bd3"
+    },
+    {
+      "path": "inputs/w1/dev__src__wasm__source_assembly.cpp.o",
+      "size": 101969,
+      "sha256": "236359782017ced94b523e66a5fb6b5e7a85fc1784594a5945b9a9f9072e1849"
     },
     {
       "path": "inputs/w1/dev__src__wasm__validation.cpp.o",
-      "size": 113230,
-      "sha256": "57f8da42c4d7c39db6fafa0f7b231b2b69db8663d04b4ad57b88af56f4ddf2b2"
+      "size": 113742,
+      "sha256": "8e07182cc7eac0dbc0cb0c99c1a82bd56dc4455f5c85d6d14bcf53c20d958959"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_carryless.cpp.o",
-      "size": 14835,
-      "sha256": "73c2732af2f6a7b66954803f9f530dfddf8a90fc7424ad7da7e81bf9f41fb0b8"
+      "size": 15696,
+      "sha256": "0e2c495001582c5a90a43e0bbaa70413d66c818f6608593077cbf5c7fe776f00"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_compare.cpp.o",
-      "size": 13920,
-      "sha256": "4333de05e2990494776164081ef1fd129dc37a776fd6190ac07d213481bbbf8e"
+      "size": 14799,
+      "sha256": "d2bef37be8dc243a3301ca671784b63a996bd95aa638e07b4d76bb784ee53e6b"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_convert.cpp.o",
-      "size": 14465,
-      "sha256": "25cec10398ccfd774b10d01d31f193b32df66cb64f4ce8b5802fe14c13d5dfc8"
+      "size": 15368,
+      "sha256": "37afdcce1bad08f1f58f070dac55e0a408817b5db16b1e23dbec5ef60c6e144f"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_float.cpp.o",
-      "size": 29391,
-      "sha256": "7900309994e0b2b00ee246ab17c18190fe87359b60463867b3ce114641109db5"
+      "size": 30263,
+      "sha256": "0ae6c1a4bededc536bb7d508307ce94e89ddc60c85a49fcf47c788e0cce47e38"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_horizontal.cpp.o",
-      "size": 13119,
-      "sha256": "8905eaf787271ddb46dda113151d90b9adde211ba11efacbd5262396f5c9bbca"
+      "size": 13980,
+      "sha256": "dc9da4d3cfcc26974add8eb3ced7fa0e0d5451724a0a4535bed9e2a1b5e3fcd4"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_integer_math.cpp.o",
-      "size": 16420,
-      "sha256": "edf6a4dce97a2832ce48eb2a9a14b938d9c20dec47e1c657f45b8c53fa3f786d"
+      "size": 17320,
+      "sha256": "03cad8b82c933d84c246181bde456c196a593f2cb03ce4ffa310d756b9191f7d"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_permute.cpp.o",
-      "size": 21941,
-      "sha256": "6fc8d00cb6de4e45b2751ca95d7b0fef1bd2ea06d3de73116b2260e3141917d3"
+      "size": 22783,
+      "sha256": "027af7fc3242160d3fa39da53c41d1ae75a7ef908cd62a0bc619ab1551695d7e"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_reciprocal.cpp.o",
-      "size": 14362,
-      "sha256": "a147e22ed78befe4d0d2e1088be03b1798f26b9cfa5d14b7835ca10bcc6f5484"
+      "size": 15222,
+      "sha256": "d7485cd8149a557bd5038c6ecef3bef69d622cf818e4877fdeea68e9394db3b6"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_reductions.cpp.o",
-      "size": 15323,
-      "sha256": "2190de032e7124697e07b227502174a52f4827ef68616873005ef8dd8adb5052"
+      "size": 16214,
+      "sha256": "b066e04c7bdfbc51834955b7dd5ddf85fd20de22142468dce5f8f74792879562"
     },
     {
       "path": "inputs/w1/dev__src__wasm__vector_shift.cpp.o",
-      "size": 13480,
-      "sha256": "0b67032b4353958e16eea443d1d44ec53d1e1569ee3215e237cd401187057b9e"
-    },
-    {
-      "path": "inputs/w1/dev__src__wasm__wide_helpers.cpp.o",
-      "size": 26309,
-      "sha256": "808f27c6f39c5179ad1164f208d06d005f6d34ef9e9a6769e30d02435a08c39a"
+      "size": 14356,
+      "sha256": "e68794ea05c9f6c5a5e4038905b01e01fdfef930cba3da2981d658007650f726"
     },
     {
       "path": "inputs/w1/dev__src__wasm__wide_locals.cpp.o",
-      "size": 12512,
-      "sha256": "0f5cc43f439793c84bc3a1e6870a8ead06d713fbe1ccdbf2cd23ea8ed0da7817"
+      "size": 13345,
+      "sha256": "c44353479aa3a09a048f6fff5fa77e7b47f1333fe20eaf105d69a260fbc2cd71"
     },
     {
       "path": "inputs/w1/wasi_stack.S.o",
@@ -2755,12 +3155,12 @@
     {
       "path": "llvm/manifest.json",
       "size": 5559009,
-      "sha256": "f778b4aa4102ad9658cc8fbc4b12a987967ab935e0fe3bed6cf971ecd3ed1e27"
+      "sha256": "f16454c2cb3b3d8e89449b37ebeace1bdb185dcfa771f0ccd2f4071365da493d"
     },
     {
       "path": "llvm/manifest.sha256",
       "size": 65,
-      "sha256": "50c07c2b478c348ea0ee189042155651f6d06a8bddb959380d543c1bd5dfce2f"
+      "sha256": "1c6e0539412f40a1070b9bddea1f00c8a3460e79a04ef8b05244bdea0862b8f3"
     },
     {
       "path": "llvm/transport.json",
@@ -2769,13 +3169,13 @@
     },
     {
       "path": "manifest.json",
-      "size": 3704926,
-      "sha256": "c24e76d6dfc23eeec97393ccd813ea437da335ee0271c40e854f71154a8e2121"
+      "size": 3743420,
+      "sha256": "443f6714d296cf1664eba4f066cd594ce10df4be6ed87d5149f13015f6ad502f"
     },
     {
       "path": "manifest.sha256",
       "size": 65,
-      "sha256": "dda2d38daf27799b856a5dba7b8e18fd21949d017de8dbce0c6fb6bd1b13bc02"
+      "sha256": "522e165805068a1cdf87e46643697f915d5d3aa92d6898b2476f14bada3d47c1"
     },
     {
       "path": "projects/doom/assets/demo00/part.0000.bin",
@@ -2949,13 +3349,13 @@
     },
     {
       "path": "projects/doom/manifest.json",
-      "size": 2910018,
-      "sha256": "f5b76237f613b8bf78af55583dddd6b240f1735cf90f802dd276d2b68c210624"
+      "size": 2846219,
+      "sha256": "9558fc7a276a1ae4d096dcd2130a0fc355ecb9a4d55fad75d27d6c15231d3d8d"
     },
     {
       "path": "projects/doom/manifest.sha256",
       "size": 65,
-      "sha256": "007a8dc436b679013e37c1d6d9fdbb5f45c870fc022ed5684c3225047615b633"
+      "sha256": "caae8dfb90cf4fa7f1c8fd4afec1c7938f21db0813c0aa4308fe45523b15af85"
     },
     {
       "path": "projects/doom/player/factory.a054d4a29e1bc39c.mjs",
@@ -3108,14 +3508,19 @@
       "sha256": "65bbc0ddf631d8d7633a57c3803c8460e6b250a8eb53a7a5ac3f3a5550c39e46"
     },
     {
+      "path": "projects/godot/chunks/bundle.0028.bin",
+      "size": 231,
+      "sha256": "ae1d147b018433fa0da4078c281cf4f14b859642e9387a30c90d587ee226fa48"
+    },
+    {
       "path": "projects/godot/manifest.json",
-      "size": 10691665,
-      "sha256": "d63b81a28fcbf22388d695619198330d926efc0e5140a3658afad39bccf07320"
+      "size": 10421490,
+      "sha256": "7af61a8166de3ca652a226327064b4e90a69632c0830c47578b57d49e91487ad"
     },
     {
       "path": "projects/godot/manifest.sha256",
       "size": 65,
-      "sha256": "9f1723c6ca413cd15c3d1f07e0e7763ac236e9ee8ddec0aa6d27482b55b76572"
+      "sha256": "6d04abdec60aa9717bc08f7d7140dd79f04ada4f03a441061eaa7c1b3d6db992"
     },
     {
       "path": "projects/godot/player/engine.2f0d2ac899d5ea86.mjs",
@@ -3139,8 +3544,8 @@
     },
     {
       "path": "projects/godot/transport.json",
-      "size": 5379,
-      "sha256": "8824e565a4a92857c6df611ed418d08e8c4dfea107b5d28084be35ddf37e7312"
+      "size": 5561,
+      "sha256": "16cd6207fe7040aab2092a9314e59bbadbd358255d14ffbcb60189286aa79bb9"
     },
     {
       "path": "projects/lara/assets/asset00/part.0000.bin",
@@ -3194,13 +3599,13 @@
     },
     {
       "path": "projects/lara/manifest.json",
-      "size": 1674357,
-      "sha256": "20d5aa7b387036318ad33f43f031a2db1700c2c88db1a6a709bda728c1af8ef3"
+      "size": 1647873,
+      "sha256": "6123d8cb75ee4732c3e709792d3a52311ba91d5092b1a37112213c62470c9f8f"
     },
     {
       "path": "projects/lara/manifest.sha256",
       "size": 65,
-      "sha256": "45d99bbb2dea3ec9aa5a57c66c681d6b78b6ba69578b78f1046ff05023010eea"
+      "sha256": "4ca64699ccd10b8bb06946af0e8cd5dc485633ef68c308a02dfa2a6c71cbaea6"
     },
     {
       "path": "projects/lara/player/runtime.6a66792ded444ca9.mjs",
@@ -3215,7 +3620,7 @@
     {
       "path": "release-origin.json",
       "size": 366,
-      "sha256": "2d1d79935953968172780ef8ecb1dc985b733bbaa5093206a975f6542d2e5818"
+      "sha256": "86e92ae105ae1ec33e41c2012e8c1c1d46bd29be1d063e0a997b3abce427a6a9"
     },
     {
       "path": "shim/LICENSE-APACHE",
@@ -3280,7 +3685,7 @@
     {
       "path": "transport.json",
       "size": 2930,
-      "sha256": "fca7432158266c3bd6bebd6f4ff760ec4432598d682634655c6bf3f444c63121"
+      "sha256": "7215f338cf72436df0d5688db446ee0dab458e8c883f3be84e393569cc7d5ad7"
     },
     {
       "path": "transport_bytes.mjs",
@@ -3289,8 +3694,8 @@
     },
     {
       "path": "w1-complete.json",
-      "size": 381239,
-      "sha256": "3816a71393297a80d603e2328114a1fc771d98b236ab28f4795e766084783d4b"
+      "size": 445899,
+      "sha256": "56845ff0e55f5fb151659eea396aa297d13dea2f922704551e29d89aa7694f03"
     },
     {
       "path": "wasi_browser.html",

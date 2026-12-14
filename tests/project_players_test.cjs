@@ -1,10 +1,11 @@
 // Recheck runtime changes using saved, hash-verified browser compilation outputs.
-const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict'),crypto=require('node:crypto'),{chromium}=require('playwright');
+const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict'),crypto=require('node:crypto');
 const root=path.resolve(process.argv[2]||'dist'),target=process.argv[3]||'godot',built=path.resolve(process.argv[4]||'build/project-results'),out=path.resolve(process.argv[5]||built);
+const compilers=process.env.GAME_TEST_CPPGM_ONLY==='1'?['cppgm']:['cppgm','clang'];
 fs.mkdirSync(out,{recursive:true});
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'projects',target,'manifest.json'))),compiled=JSON.parse(fs.readFileSync(path.join(built,target+'-compiled-manifest.json'))),report=JSON.parse(fs.readFileSync(path.join(built,target+'-compiled-report.json')));
 const contract=({player,...source})=>source;assert.deepEqual(contract(manifest),contract(compiled),'compiler inputs changed; rebuild before testing the player');
-for(const compiler of ['cppgm','clang'])assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(built,`browser-${target}-${compiler}.wasm`))).digest('hex'),report[compiler].sha256,'saved browser output changed');
+for(const compiler of compilers)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(built,`browser-${target}-${compiler}.wasm`))).digest('hex'),report[compiler].sha256,'saved browser output changed');
 const server=http.createServer((req,res)=>{
  const route=req.url.split('?')[0];let file=path.resolve(root,'.'+decodeURIComponent(route));
  const fixture=route.match(/^\/qualified\/(cppgm|clang)\.wasm$/);if(fixture)file=path.join(built,`browser-${target}-${fixture[1]}.wasm`);else if(!file.startsWith(root+'/'))return res.writeHead(403).end();
@@ -14,9 +15,9 @@ const server=http.createServer((req,res)=>{
 });
 (async()=>{
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
- const browser=await chromium.launch({headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-angle=swiftshader','--site-per-process']});
+ const browser=await require('./project_browser.cjs').launch();
  try{
-  for(const compiler of ['cppgm','clang']){
+  for(const compiler of compilers){
   const page=await browser.newPage({viewport:{width:1379,height:994},deviceScaleFactor:2}),errors=[];page.setDefaultTimeout(180000);
   if (target === 'godot') {
     // Headless Chromium can emulate the top-level viewport without changing
@@ -64,6 +65,6 @@ const server=http.createServer((req,res)=>{
    await page.close();
    console.log('PASS:',target,compiler,target==='godot'?'browser-built module, import/create clicks, editor restart and fitted viewport':'browser-built module opens and closes');
   }
-  fs.writeFileSync(path.join(out,target+'-players-report.json'),JSON.stringify({passed:true,sourceContractUnchanged:true,cppgm:report.cppgm.sha256,clang:report.clang.sha256},null,2));
+  fs.writeFileSync(path.join(out,target+'-players-report.json'),JSON.stringify({passed:true,sourceContractUnchanged:true,...Object.fromEntries(compilers.map(name=>[name,report[name].sha256]))},null,2));
  }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;}).finally(()=>server.close());

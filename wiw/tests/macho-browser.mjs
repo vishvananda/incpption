@@ -8,6 +8,7 @@ import {join} from 'node:path';
 const require = createRequire(import.meta.url);
 const playwright = require(process.env.PLAYWRIGHT_PATH || 'playwright');
 const base = process.env.WILLITWASM_URL || 'http://127.0.0.1:8327/';
+const release = JSON.parse(await readFile(new URL('../config/macos-arm64.json', import.meta.url)));
 const engine = playwright[process.env.WILLITWASM_BROWSER || 'chromium'];
 const browser = await engine.launch({headless:true, args:engine.name() === 'chromium' ? ['--no-sandbox'] : []});
 
@@ -57,7 +58,7 @@ try {
   const plan = await readFile(await (await exported).path());
   assert.equal(JSON.parse(plan).kind, 'macho');
   await page.locator('#plan-file').setInputFiles({name:'inih-macos-arm64.json', mimeType:'application/json', buffer:plan});
-  await page.getByText(/Plan file.*cppgm v0\.9\.7/).waitFor();
+  await page.getByText(`Plan file · cppgm ${release.version} ·`).waitFor();
 
   if (process.platform === 'darwin' && process.arch === 'arm64') {
     const temp = await mkdtemp(join(tmpdir(), 'wiw-macho-'));

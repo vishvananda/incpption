@@ -38,6 +38,11 @@
       "archive": "libcompiler_rt-legacysjlj.a"
     },
     {
+      "site_source": "third_party/runtime/wasm_void_typeinfo.c",
+      "member": "wasm_void_typeinfo.o",
+      "archive": "libc++abi-debug-noexcept.a"
+    },
+    {
       "source": "system/lib/libc/musl/src/math/exp2.c",
       "member": "exp2.o"
     }

@@ -1,5 +1,5 @@
 // Real browser compilation/linking of every application and supporting unit.
-const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict'),{chromium}=require('playwright');
+const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),assert=require('node:assert/strict');
 const root=path.resolve(process.argv[2]||'dist'),targets=(process.argv[3]||'all')==='all'?['lara','doom','godot']:[process.argv[3]],out=path.resolve(process.argv[4]||'build/project-results');
 fs.mkdirSync(out,{recursive:true});
 const playNow=process.env.GAME_TEST_PLAY_NOW==='1',cppgmOnly=playNow||process.env.GAME_TEST_CPPGM_ONLY==='1',compilers=cppgmOnly?['cppgm']:['cppgm','clang'];
@@ -12,7 +12,7 @@ const requests=[],server=http.createServer((req,res)=>{
 });
 (async()=>{
  await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
- const browser=await chromium.launch({headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader','--use-angle=swiftshader','--site-per-process']});
+ const browser=await require('./project_browser.cjs').launch();
  try{for(const target of targets){
   const touch=process.env.GAME_TEST_TOUCH==='1'&&target==='lara';
   const phone=touch||playNow,page=await browser.newPage({viewport:phone?{width:390,height:844}:{width:1440,height:1000},hasTouch:phone,isMobile:phone}),errors=[];let timer;
@@ -25,6 +25,10 @@ const requests=[],server=http.createServer((req,res)=>{
    assert.equal(await page.locator('#build-target').inputValue(),'lara');
    await page.locator('#build-target').selectOption(target);
    const manifest=JSON.parse(fs.readFileSync(path.join(root,'projects',target,'manifest.json'))),units=manifest.commands.length+manifest.archives.length+1;
+   // Use the last optimization flag, including for Godot's ThorVG rasterizer.
+   for(const row of manifest.commands){
+    assert.equal(row.args.findLast(arg=>arg.startsWith('-O')),'-O3',row.source);
+   }
    await page.locator('[data-phase=game]').click();
    timer=setInterval(async()=>{try{const status=await page.evaluate(()=>({event:window.lastWorkflowEvent?.kind,phase:window.lastWorkflowEvent?.phase,status:document.getElementById('status').textContent,cppgm:document.getElementById('completed').textContent,clang:document.getElementById('completed-clang').textContent,time:document.getElementById('workflow-time').textContent}));console.log(target,JSON.stringify(status));fs.appendFileSync(path.join(out,target+'-progress.jsonl'),JSON.stringify(status)+'\n');}catch{}},15000);
    await page.waitForFunction(only=>window.lastWorkflowEvent?.kind==='error'||window.lastGameBuild?.kind==='complete'&&(only||window.lastClangGameBuild?.kind==='complete'),cppgmOnly,{timeout:target==='godot'?10800000:5400000});

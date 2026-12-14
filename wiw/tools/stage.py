@@ -99,10 +99,7 @@ def main():
     for field in ('headers', 'cxxHeaders', 'link', 'cxxLink'):
         path = profile[field]['path']
         link(replay / path, alpine / path)
-    if args.compiler:
-        compress(args.compiler, alpine / 'cppgm.bin')
-    else:
-        shutil.copyfile(replay / 'cppgm.bin', alpine / 'cppgm.bin')
+    compress(args.compiler or seed, alpine / 'cppgm.bin')
     data = (alpine / 'cppgm.bin').read_bytes()
     decoded = gzip.decompress(data) if data.startswith(b'\x1f\x8b') else data
     if not decoded.startswith(b'\x00asm'):

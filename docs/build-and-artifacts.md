@@ -146,14 +146,25 @@ longer. Run it locally with `npm run test:roundtrip`, or select `clang_roundtrip
 when starting the Browser demo workflow. No source or build results are sent to a build server.
 
 `npm run test:projects` compiles all three projects with both browser compilers
-and checks both players. Godot coverage creates a project and opens its editor
-after the runtime restarts; the home directory is persisted in IndexedDB.
+and checks both players. It checks that the last optimization flag for every
+source is `-O3`, including Godot’s ThorVG rasterizer. The Godot test creates a
+project and opens its editor after the runtime restarts. IndexedDB saves the
+home directory across that restart.
 `npm run test:players` rechecks saved browser outputs after host-only changes,
 verifies that compiler inputs are unchanged and checks closing a focused dialog.
 Deferred SDK focus callbacks are guarded after runtime shutdown. For a cppgm-only release check, `GAME_TEST_CPPGM_ONLY=1` stops the other
 comparison build after cppgm completes and checks only the cppgm output.
 This longer check is also a manual CI lane. Normal CI
 uses OpenLara for the comparison and phone checks, plus a full cppgm self-build.
+
+If the headless Chromium software renderer stalls on Godot, run the same
+project or player check with system OpenGL under Xvfb. To exercise the
+cppgm output saved by the release check, run
+
+```sh
+GAME_TEST_SYSTEM_GL=1 GAME_TEST_CPPGM_ONLY=1 LIBGL_ALWAYS_SOFTWARE=1 \
+  xvfb-run -a -s '-screen 0 1920x1200x24' npm run test:players
+```
 
 ## Deploy
 
